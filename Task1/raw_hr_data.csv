@@ -1,0 +1,1051 @@
+EmployeeID,FirstName,LastName,Gender,Age,Department,JobTitle,Location,HireDate,Education,Salary,PerformanceRating,TrainingHours,AbsenceDays,EmploymentStatus,Email,Phone
+E1398,Sneha,Patel,male,54,Human Resources,HR Manager,Delhi,08-16-2012,Bachelor's,1107654,5,30,8,Active,sneha.patel1398@company.com,80219 23592
+E1583, AARAV ,Desai,Male,53,Sales ,Sales Executive,Mumbai,15 Jul 2014,Master's,"₹806,555",3,9,5,Act,aarav.desai1583@company.com,7105989529
+E1390,Rahul,Nair,m,30,OPERATIONS,Operations Analyst,Chennai,06 Jul 2021,Bachelor's,"₹525,742",3,37,5,ACTIVE,rahul.nair1390@company.com,+91 8285164724
+E1362,Rahul,Johnson,Female,29,HR,HR Manager,Chennai,2016-05-31,Bachelor's,"₹1,084,814",3,24,12,ACTIVE,rahul.johnson1362@company.com,+91 8951196468
+E1899,Laura,Desai,f,41,FINANCE,Financial Analyst,Bengaluru,22/09/2018,Bachelor's,"₹828,876",2,10,1,Active,laura.desai1899@company.com,-
+E1590,Amit,Kapoor,female,41,sales,Sales Manager,Bengaluru,05-20-2013,Master's,"1,084,937",3,32,0,Act,amit.kapoor1590@company.com,+91-96825-62241
+E1744,Isha,brown,male,NA,finance,Finance Manager,Pune,05 Oct 2012,Bachelor's,1358667,2,21,0,Active,isha.brown1744@company.com,+91-82013-84697
+E1298,Pooja,Iyer,Male,28, Engineering ,Software Engineer,Chennai,2015-08-24,Master's,INR 1317081,4,11,9,resigned,pooja.iyer1298@company.com,9635979059
+E1433,David,Gupta,m,33,Operations,Operations Analyst,Bengaluru,07 Jul 2017,Bachelor's,"₹669,047",3,51,9,active,david.gupta1433@company.com,9906446315
+E1614,Jessica,bose,M,39,H.R.,Recruiter,Bengaluru,2012-05-28,,INR 860241,10,34,0,Act,jessica.bose1614@company.com,8472124901
+E1254, KAVYA ,smith,Female,30,HR,HR Executive,Delhi,2018-09-22,Bachelor's,"₹762,886",0,48,6,active,kavya.smith1254@company.com,9609820978
+E1903,Rahul,bose,female,48,MARKETING,Content Strategist,Bengaluru,27/05/2010,Bachelor's,"₹1,068,773",4,6,6,Active,rahul.bose1903@company.com,9975288354
+E1620,Vikram,bose,Male,39,Ops,Operations Analyst,null,2022-10-20,Bachelor's,563504,2,17,8,Active,vikram.bose1620@company.com,8076220647
+E1510,Rohan,Kulkarni,f,39,Fin,Accountant,Bengaluru,2021-09-05,Bachelor's,"₹880,300",3,11,0,Active,rohan.kulkarni1510@company.com,8436413877
+E1916,Vikram,Iyer,Female,44,Finance,Finance Manager,Chennai,07 May 2014,High School,"₹1,399,540",3,13,2,Active,vikram.iyer1916@company.com,93032 56695
+E1857,Nikhil,Taylor,Male,N/A,sales,Sales Executive,Mumbai,08-05-2016,Bachelor's,"₹907,208",2,16,9,active,nikhil.taylor1857@company.com,71748 34643
+E1010,Amit,joshi,f,39,H.R.,HR Manager,Pune,2019-06-13,Master's,"₹828,599",3,25,null,Act,amit.joshi1010@company.com,81426 82200
+E1612,Isha,Sharma,female,36,Human Resources,HR Manager,Pune,12/11/2024,Bachelor's,INR 852009,5,53,5,Act,isha.sharma1612@company.com,7165211500
+E1588,Isha,Reddy,f,44,Mktg,Content Strategist,Pune,2015-09-23,Master's,INR 1037613,2,18,1,Act,isha.reddy1588@company.com,9764582412
+E1368,Emily,Reddy,Male,32,Mktg,Content Strategist,Chennai,2023-09-17,PhD,"625,666",2,40,400,active,emily.reddy1368@company.com,9070542719
+E1187,Kavya,Iyer,m,41,Fin,Accountant,Hyderabad,15/07/2020,PhD,721822,2,40,8,active,kavya.iyer1187@company.com,+91 8339237205
+E1165,Rahul,mehta,FEMALE,48,Human Resources,HR Executive,Bengaluru,11-13-2017,Bachelor's,"₹697,876",2,32,1,ACTIVE,rahul.mehta1165@company.com,8164624351
+E1421,John,Nair,M,27,finance,Finance Manager,Mumbai,02 Jun 2018,High School,"₹1,342,090",3,2,7,Act,john.nair1421@company.com,8008020792
+E1473,James,Iyer,male,34,Human Resources,Recruiter,null,2014-10-09,Bachelor's,768684,Three,33,3,Act,james.iyer1473@company.com,7243033065
+E1415, KARAN ,Iyer,F,30,Operations,Operations Analyst,Hyderabad,22 Aug 2021,Bachelor's,"₹542,150",3,50,3,active,karan.iyer1415@company.com,7487191813
+E1035,Sarah,Singh,MALE,55,Sales,Account Manager,Bengaluru,01 Feb 2012,Bachelor's,INR 1320407,3,39,10,Resign,sarah.singh1035@company.com,70249 79986
+E1579,Meera,Sharma,m,27,marketing,Content Strategist,Hyderabad,12-31-2019,Master's,"890,159",2,20,11,active,meera.sharma1579@company.com,94233 93829
+E1524,Amit,Nair,Male,47,sales,Sales Manager,Delhi,11 Oct 2017,Bachelor's,INR 962423,2,30,1,Act,amit.nair1524@company.com,9363848577
+E1154,Priya,Brown,f,41,finance,Financial Analyst,Hyderabad,25/11/2024,High School,"₹800,284",3,10,0,Active,priya.brown1154@company.com,+91-70877-74925
+E1686,Manish,Kapoor,MALE,30,Operations,Operations Associate,Pune,10-17-2022,Master's,"590,717",,42,5,resigned,manish.kapoor1686@company.com,+91 7965938716
+E1865,Emma,Rao,Male,50,FINANCE,Accountant,Mumbai,2010-10-14,Bachelor's,"₹1,096,382",5,15,0,ACTIVE,emma.rao1865@company.com,
+E1870, NIKHIL ,Reddy,male,14,HR,HR Executive,Mumbai,2012-03-11,Bachelor's,INR 941434,2,38,0,ACTIVE,nikhil.reddy1870@company.com,8867377467
+E1467, ARJUN ,Kapoor,Male,44,OPERATIONS,Operations Analyst,Delhi,04 Dec 2019,Master's,INR 620638,3,36,0,active,arjun.kapoor1467@company.com,7181242842
+E1055,John,Brown,m,41,OPERATIONS,Operations Manager,Bengaluru,2014-12-18,Bachelor's,996052,2,15,2,Act,john.brown1055@company.com,9704037844
+E1386,Anjali,johnson,f,52,Sales,Account Manager,Bengaluru,16/04/2016,Bachelor's,INR 1154008,3,22,1,Act,anjali.johnson1386@company.com,7060459598
+E1654,Amit,Patel,f,43,marketing,Marketing Manager,Mumbai,12 Apr 2023,Master's,998702,3,38,5,Active,amit.patel1654@company.com,+91 9190276586
+E1687,Vikram,Patel,male,30,OPERATIONS,Operations Analyst,Mumbai,02-21-2013,Master's,715158,2,39,3,Active,vikram.patel1687@company.com,9345938779
+E1772,Divya,Smith,Non-binary,53,Sales,Sales Executive,Delhi,02 May 2013,Bachelor's,,3,50,3,ACTIVE,divya.smith1772@company.com,95267 56687
+E1829,Sneha,Smith,other,31,ENGINEERING,DevOps Engineer,Pune,25/07/2022,High School,"983,289",Two,19,400,Act,sneha.smith1829@company.com,+91 7548059984
+E1667, PRIYA ,Singh,MALE,35,Sales ,Sales Executive,Mumbai,26 Dec 2017,Bachelor's,"₹761,496",4,25,5,Act,priya.singh1667@company.com,7267980244
+E1114,Riya,Reddy,f,42,Mktg,Content Strategist,Delhi,2013-04-23,Bachelor's,"₹959,978",5,51,4,Active,riya.reddy1114@company.com,null
+E1205,Riya,Kulkarni,M,29,Finance,Accountant,Chennai,03/09/2024,Bachelor's,"₹766,371",3,31,6,Act,riya.kulkarni1205@company.com,9507825786
+E1285,Rahul,Rao,m,N/A,HR,HR Manager,Bengaluru,07 Aug 2019,Bachelor's,INR 728218,5,45,6,Act,rahul.rao1285@company.com,9322597582
+E1493,Amit,Taylor,male,24,Mktg,Marketing Executive,Delhi,11 Aug 2019,Bachelor's,INR 801726,2,null,7,Act,amit.taylor1493@company.com,9532756803
+E1197,Jessica,Nair,Female,-, Engineering ,QA Engineer,-,07 Dec 2011,Bachelor's,"1,113,668",4,25,6,ACTIVE,jessica.nair1197@company.com,9343765972
+E1501,Riya,Kulkarni,female,41,Ops,Operations Associate,Bengaluru,07-18-2017,Master's,"610,238",3,18,14,active,riya.kulkarni1501@company.com,9647699879
+E1172,Rohan,Joshi,F,38,engineering,Software Engineer,Bengaluru,18/02/2016,Bachelor's,INR 1339784,3,24,6,Act,rohan.joshi1172@company.com,8657685568
+E1737,Jessica,Kapoor,F,25, Engineering ,QA Engineer,Pune,23/10/2022,Master's,"₹1,075,445",3,25,10,active,jessica.kapoor1737@company.com,8298840140
+E1047,Isha,Rao,female,46,Engineering,Senior Software Engineer,Hyderabad,06 Jun 2011,Bachelor's,INR 1683803,3,42,1,active,isha.rao1047@company.com,9883836824
+E1348,Amit,Rao,male,47,finance,Accountant,Mumbai,19/08/2018,Master's,832073,3,46,13,Active,amit.rao1348@company.com,
+E1936,John,Patel,m,,HR,HR Manager,Mumbai,2021-12-10,Master's,INR 908106,3,64,11,Active,john.patel1936@company.com,7284946427
+E1424,Nikhil,Kapoor,Non-binary,33,Sales ,Sales Executive,Delhi,24/10/2019,Bachelor's,854579,3,NA,0,resigned,nikhil.kapoor1424@company.com,-
+E1418,Vikram,Taylor,f,27,Operations,Operations Manager,Delhi,2021-02-17,High School,"₹808,877",3,29,8,Active,vikram.taylor1418@company.com,9160189133
+E1147,Laura,Smith,M,38,sales,Account Manager,Mumbai,02-23-2015,,INR 965809,4,40,0,active,laura.smith1147@company.com,87132 13175
+E1759,Jessica,Desai,f,38,Fin,Financial Analyst,Delhi,11/06/2023,Bachelor's,"₹845,159",3,30,0,active,jessica.desai1759@company.com,7762527613
+E1642,Jessica,Patel,f,28,H.R.,HR Manager,Delhi,05-14-2021,Bachelor's,INR 979984,4,26,,active,jessica.patel1642@company.com,7312336400
+E1223,Pooja,Sharma,M,44,Operations,Operations Manager,Hyderabad,09 Aug 2020,Bachelor's,"787,315",3,34,4,Act,pooja.sharma1223@company.com,8030336380
+E1592,Laura,Johnson,m,35,HR,HR Executive,Pune,09-07-2023,Bachelor's,"₹588,348",3,27,6,active,laura.johnson1592@company.com,+91-93869-48285
+E1286,Michael,Verma,F,32,FINANCE,Accountant,Mumbai,05-01-2023,Master's,"₹873,913",2,N/A,4,ACTIVE,michael.verma1286@company.com,8635250921
+E1014,Sarah,Reddy,male,38,OPERATIONS,Operations Analyst,Bengaluru,2017-03-25,Master's,"₹720,671",3,4,7,ACTIVE,sarah.reddy1014@company.com,7222816374
+E1668,Priya,Singh,f,32,operations,Operations Associate,Delhi,05 Feb 2014,,"735,882",2,41,5,Active,priya.singh1668@company.com,7985731607
+E1838,Karan,Smith,FEMALE,38,Engg,Engineering Manager,Bengaluru,18 Oct 2013,Bachelor's,N/A,4,38,4,Active,karan.smith1838@company.com,+91 8620968591
+E1858,Karan,bose,f,44,finance,Accountant,Hyderabad,2015-03-16,Master's,INR 1039237,3,46,9,ACTIVE,karan.bose1858@company.com,N/A
+E1963,Michael,Patel,Female,30,Operations,Operations Associate,Chennai,03-22-2014,Bachelor's,"725,827",-,37,15,active,michael.patel1963@company.com,8940141248
+E1890,Arjun,Nair,Female,43,finance,Accountant,Delhi,02-25-2019,Bachelor's,INR 892436,,,1,ACTIVE,arjun.nair1890@company.com,7768714852
+E1645, MEERA ,Sharma,FEMALE,43,Mktg,Content Strategist,Bengaluru,21 Sep 2024,High School,"₹623,388",4,8,13,active,meera.sharma1645@company.com,8355077236
+E1468,Emma,Desai,F,41,marketing,Marketing Executive,Delhi,2018-12-03,Master's,"794,924",3,45,0,Act,emma.desai1468@company.com,7689688477
+E1832,Arjun,Joshi,m,37,finance,Financial Analyst,Pune,11-19-2018,Bachelor's,"₹839,968",3,30,8,Act,arjun.joshi1832@company.com,8923479187
+E1141,Emily,Kapoor,m,37,Operations,Operations Associate,Hyderabad,2021-01-01,Bachelor's,"₹668,981",Three,22,4,resigned,emily.kapoor1141@company.com,+91-89879-99866
+E1972,Priya,Kapoor,f,37,Ops,Operations Associate,Delhi,01-12-2017,Bachelor's,"₹795,699",2,20,8,Resigned,priya.kapoor1972@company.com,9118628367
+E1960,Priya,Kulkarni,male,27,operations,Operations Manager,Bengaluru,16/06/2023,Bachelor's,"853,041",4,40,9,ACTIVE,priya.kulkarni1960@company.com,+91-89209-42689
+E1005,Meera,Johnson,m,40,hr,HR Manager,Chennai,06-17-2011,Master's,1111835,4,38,6,Active,meera.johnson1005@company.com,9876661616
+E1260,Isha,Joshi,M,25,HR,HR Executive,Chennai,05 Aug 2020,Master's,"₹574,000",N/A,21,0,Act,isha.joshi1260@company.com,70327 29299
+E1337,James,Iyer,FEMALE,36,Engg,QA Engineer,Hyderabad,16 Mar 2014,Bachelor's,INR 1382936,4,30,4,Active,james.iyer1337@company.com,9547468758
+E1100,Neha,Gupta,MALE,40,HR,HR Manager,Pune,25/11/2022,Bachelor's,INR 766378,4,34,7,Active,neha.gupta1100@company.com,+91-98665-72807
+E1766,Anjali,Sharma,Female,50,engineering,DevOps Engineer,Delhi,25/12/2012,High School,"₹1,245,019",3,9,1,ACTIVE,anjali.sharma1766@company.com,72736 14825
+E1966,Nikhil,verma,male,30,Sales ,Sales Executive,Pune,21 Jul 2020,Master's,-,4,NA,8,Active,nikhil.verma1966@company.com,+91 8150922026
+E1622,James,Taylor,female,19,Human Resources,Recruiter,Hyderabad,2024-07-10,Bachelor's,INR 508029,5,28,5,TERMINATED,james.taylor1622@company.com,7012455755
+E1173,Laura,Iyer,f,48,Human Resources,Recruiter,Hyderabad,2011-03-29,Master's,"895,491",4,31,0,Resigned,laura.iyer1173@company.com,+91-91603-53649
+E1621,Michael,Brown,Female,35,Fin,Financial Analyst,Pune,06-08-2021,Bachelor's,null,2,22,13,ACTIVE,michael.brown1621@company.com,NA
+E1990,Isha,Bose,M,39,Sales ,Sales Manager,Chennai,15/07/2013,High School,"₹1,239,320",4,N/A,2,Resigned,isha.bose1990@company.com,8570482543
+E1962,Anjali,Rao,Male,45,Operations,Operations Manager,Delhi,21/04/2023,Master's,"₹781,850",4,28,0,ACTIVE,anjali.rao1962@company.com,+91 9394063031
+E1725,Sanjay,Kapoor,M,42,H.R.,Recruiter,Hyderabad,27 Dec 2021,Bachelor's,"₹687,310",4,35,9,Act,sanjay.kapoor1725@company.com,7549730469
+E1206,Kavya,Iyer,Male,48,marketing,Marketing Manager,Mumbai,30/11/2014,Bachelor's,"1,184,615",5,23,7,Resigned,kavya.iyer1206@company.com,+91 7019094394
+E1098,Michael,Brown,FEMALE,47,finance,Finance Manager,Hyderabad,2015-06-29,Bachelor's,,4,,5,ACTIVE,michael.brown1098@company.com,8557183278
+E1738,Arjun,rao,,46,SALES,Sales Manager,Delhi,24 Apr 2015,Bachelor's,INR 1279042,4,26,5,ACTIVE,arjun.rao1738@company.com,9674256064
+E1059,Aarav,Singh,MALE,38,Fin,Finance Manager,Hyderabad,2024-07-18,Bachelor's,INR 966042,4,32,0,ACTIVE,aarav.singh1059@company.com,+91-87650-97933
+E1841,Emily,Smith,male,49,H.R.,HR Executive,Mumbai,26/05/2014,Bachelor's,INR 895174,,25,8,Active,emily.smith1841@company.com,80742 72360
+E1492,Emma,Reddy,female,22,operations,Operations Associate,Bengaluru,2023-03-13,Bachelor's,543733,Three,40,3,active,emma.reddy1492@company.com,N/A
+E1756,Vikram,Gupta,Female,36,OPERATIONS,Operations Associate,Mumbai,31 Jan 2015,Bachelor's,INR 639197,4,31,7,ACTIVE,vikram.gupta1756@company.com,8422065151
+E1025,James,Singh,m,38,Sales ,Sales Executive,Bengaluru,28/11/2024,Bachelor's,"718,166",5,18,5,resigned,james.singh1025@company.com,9927679107
+E1171,Meera,Kapoor,Female,42,Sales ,Sales Executive,Chennai,01/02/2015,Master's,"₹979,819",3,22,1,Act,meera.kapoor1171@company.com,+91 8544351936
+E1853,Daniel,Johnson,MALE,42,Sales ,Account Manager,Mumbai,10/05/2011,Master's,"1,320,551",6,51,4,Act,daniel.johnson1853@company.com,null
+E1257,Amit,Gupta,FEMALE,49,Engg,QA Engineer,Delhi,08-11-2017,Bachelor's,"₹1,359,731",2,45,2,ACTIVE,amit.gupta1257@company.com,8259767176
+E1373,Rahul,Kapoor,M,38,HR,Recruiter,Delhi,2011-01-16,High School,INR 714902,Four,null,0,ACTIVE,rahul.kapoor1373@company.com,
+E1126,Sarah,Brown,m,47,hr,Recruiter,Chennai,30/01/2010,Bachelor's,INR 804672,4,24,4,Active,sarah.brown1126@company.com,7586384734
+E1109,Neha,Rao,f,29,Operations,Operations Manager,,15/01/2024,Master's,"₹776,857",,30,10,ACTIVE,neha.rao1109@company.com,9120230204
+E1095,Nikhil,Wilson,N/A,45,H.R.,Recruiter,Chennai,2014-04-22,Bachelor's,"804,954",3,26,5,Active,nikhil.wilson1095@company.com,84983 48538
+E1778,James,Singh,Male,31,Fin,Accountant,Mumbai,10/06/2012,Master's,"1,097,238",2,33,12,Resigned,james.singh1778@company.com,8866589434
+E1791,Jessica,Singh,F,42,Mktg,Content Strategist,Hyderabad,09-12-2015,Bachelor's,INR 1078434,3,21,3,active,jessica.singh1791@company.com,9450415893
+E1793,Pooja,Desai,MALE,38,HR,HR Executive,Hyderabad,2015-02-01,Master's,713392,4,50,8,ACTIVE,pooja.desai1793@company.com,73780 37068
+E1026,Rahul,Iyer,Male,-,hr,Recruiter,Pune,25/06/2012,High School,INR 838297,4,23,7,Active,rahul.iyer1026@company.com,8781428398
+E1409,Isha,Johnson,f,55,Finance,Finance Manager,Pune,2010-04-22,High School,"1,490,654",,35,400,Act,isha.johnson1409@company.com,8599626272
+E1135,Michael,Iyer,Male,55,operations,Operations Manager,Chennai,26 Mar 2013,Bachelor's,1119712,3,44,1,active,michael.iyer1135@company.com,8159460751
+E1484,Manish,Joshi,M,41,Fin,Financial Analyst,Chennai,29/07/2012,Master's,"1,070,197",Four,25,9,Act,manish.joshi1484@company.com,7863947604
+E1061,Aarav,Brown,FEMALE,40,OPERATIONS,Operations Manager,Bengaluru,07/06/2021,High School,null,3,47,4,active,aarav.brown1061@company.com,+91-75664-38909
+E1919,Riya,Patel,female,36,finance,Accountant,Pune,10-07-2019,Master's,0,4,17,0,ACTIVE,riya.patel1919@company.com,9388165164
+E1099,David,Patel,NA,38,Finance,Financial Analyst,Pune,2016-12-17,Master's,"953,282",4,-,11,Active,david.patel1099@company.com,9655986343
+E1801,Karan,Johnson,MALE,31,finance,Financial Analyst,Delhi,05-07-2021,Bachelor's,INR 751902,5,37,,ACTIVE,karan.johnson1801@company.com,9349932652
+E1863,Vikram,brown,FEMALE,44,Sales ,Sales Manager,Delhi,23/10/2021,Bachelor's,INR 849043,4,27,1,active,vikram.brown1863@company.com,+91 9570733033
+E1263,Karan,Brown,m,33,Finance,Finance Manager,Mumbai,06 Apr 2014,Bachelor's,1376072,3,30,6,Act,karan.brown1263@company.com,8165814924
+E1076,Vikram,Johnson,Female,51,Sales ,Account Manager,Delhi,15/04/2010,Bachelor's,INR 1184028,4,46,6,active,vikram.johnson1076@company.com,+91-88257-21882
+E1221,Sneha,Desai,male,34,Marketing,Marketing Manager,Delhi,12-20-2014,Bachelor's,1455515,4,33,7,Act,sneha.desai1221@company.com,NA
+E1658,Amit,Reddy,MALE,28,OPERATIONS,Operations Manager,Bengaluru,31/03/2018,Bachelor's,838646,3,34,3,active,amit.reddy1658@company.com,+91-87430-55048
+E1169,Anjali,Iyer,male,38,operations,Operations Manager,Bengaluru,03-19-2016,-,1007918,3,47,8,ACTIVE,anjali.iyer1169@company.com,8654126098
+E1743,Rahul,Mehta,Female,42,Engineering,Senior Software Engineer,Pune,11-30-2021,Bachelor's,INR 1293324,3,30,0,active,rahul.mehta1743@company.com,+91-84859-13980
+E1734,James,Bose,FEMALE,47,Marketing,Marketing Manager,Mumbai,09/04/2015,High School,0,Five,29,10,ACTIVE,james.bose1734@company.com,null
+E1684,ANJALI,Smith,f,49,engineering,Software Engineer,Hyderabad,30/04/2013,Bachelor's,"1,160,238",3,42,3,Act,anjali.smith1684@company.com,7672914470
+E1054,Jessica,Desai,F,51,Sales,Sales Executive,Hyderabad,08-27-2013,Master's,-,Four,17,8,Active,jessica.desai1054@company.com,9530559299
+E1929,Emily,Verma,m,43,engineering,Engineering Manager,Mumbai,02-14-2021,High School,1400518,4,31,9,active,emily.verma1929@company.com,+91 7507621073
+E1657,Jessica,Brown,FEMALE,38,OPERATIONS,Operations Manager,Delhi,2023-10-24,Bachelor's,"688,837",3,16,12,Act,jessica.brown1657@company.com,9565317070
+E1952,James,reddy,female,35,operations,Operations Associate,Pune,2015-12-11,Master's,622537,4,27,4,Active,james.reddy1952@company.com,+91 8558054894
+E1774,Laura,Iyer,female,30,hr,Recruiter,Hyderabad,2015-12-26,Master's,"934,061",5,14,7,Resign,laura.iyer1774@company.com,7987428036
+E1740,Emma,Taylor,M,44,H.R.,Recruiter,Delhi,17 Oct 2013,Master's,INR 861880,4,14,2,Active,emma.taylor1740@company.com,
+E1363,Riya,Kapoor,Male,40,Sales,Sales Executive,Bengaluru,10/12/2011,Bachelor's,null,2,40,3,Act,riya.kapoor1363@company.com,88362 83699
+E1651,Daniel,Kulkarni,MALE,47,engineering,Engineering Manager,Delhi,29/11/2020,Bachelor's,"1,328,132",5,43,3,Act,daniel.kulkarni1651@company.com,7554263257
+E1939, SARAH ,Bose,M,40,SALES,Sales Manager,Pune,08 Dec 2016,Master's,1255373,4,33,,Act,sarah.bose1939@company.com,+91-89106-11411
+E1541,Sanjay,Gupta,f,36,sales,Sales Manager,Mumbai,11/06/2024,High School,931034,3,31,3,Active,sanjay.gupta1541@company.com,null
+E1982,Riya,Rao,M,31, Engineering ,Software Engineer,Pune,15 Aug 2014,Master's,"1,583,932",4,39,9,Act,riya.rao1982@company.com,+91-91915-51037
+E1910,Isha,Sharma,f,35,Fin,Finance Manager,Mumbai,01-24-2011,Master's,"1,616,303",2,27,0,Act,isha.sharma1910@company.com,8200872544
+E1004,Divya,Smith,m,52,Marketing,Content Strategist,Mumbai,19 Nov 2014,Bachelor's,"985,280",3,,8,resigned,divya.smith1004@company.com,+91-89200-22501
+E1529,Rohan,Reddy,MALE,51,FINANCE,Finance Manager,Chennai,20/09/2016,Bachelor's,"1,220,536",4,36,5,Act,rohan.reddy1529@company.com,9250348255
+E1319,Sneha,Joshi,male,44,Sales ,Account Manager,Hyderabad,14 Feb 2014,Bachelor's,INR 1064920,0,24,8,ACTIVE,sneha.joshi1319@company.com,8101952930
+E1018,Daniel,Iyer,female,25,engineering,Engineering Manager,Mumbai,05-10-2023,Master's,1374256,4,35,12,Act,daniel.iyer1018@company.com,7990588703
+E1027,Michael,Brown,Female,29,FINANCE,Financial Analyst,-,06-01-2022,Bachelor's,"803,751",5,55,12,ACTIVE,michael.brown1027@company.com,+91-94461-27500
+E1795,Jessica,Brown,FEMALE,33,operations,Operations Manager,Chennai,06-20-2014,Bachelor's,897695,N/A,37,1,Resign,jessica.brown1795@company.com,+91 7171535872
+E1376,Vikram,Patel,female,43,SALES,Account Manager,Pune,19/06/2017,Bachelor's,"₹988,871",3,46,7,Act,vikram.patel1376@company.com,80191 29635
+E1942,Meera,singh,M,47,Finance,Accountant,Chennai,11-21-2016,High School,961695,Two,63,4,Active,meera.singh1942@company.com,9518016824
+E1695,Pooja,Singh,Male,34,engineering,Senior Software Engineer,Hyderabad,01-07-2021,PhD,1227089,5,35,5,Act,pooja.singh1695@company.com,9588037574
+E1380,Manish,Wilson,f,37,operations,Operations Analyst,Mumbai,2012-06-03,High School,INR 785204,2,37,6,ACTIVE,manish.wilson1380@company.com,9390158266
+E1729, AARAV ,Kulkarni,FEMALE,34,hr,Recruiter,Delhi,08-10-2018,,INR 734152,3,35,8,resigned,aarav.kulkarni1729@company.com,8331925823
+E1981,Divya,Reddy,F,40,SALES,Sales Manager,Hyderabad,10 May 2023,Master's,823628,4,32,,Act,divya.reddy1981@company.com,+91 9077648876
+E1855,Laura,Singh,M,29,Sales ,Account Manager,Delhi,16 Feb 2023,Bachelor's,N/A,2,10,6,active,laura.singh1855@company.com,+91-96476-86434
+E1535,Michael,Desai,Male,41,Sales ,Sales Executive,Bengaluru,2024-10-06,Bachelor's,"₹701,440",3,40,5,ACTIVE,michael.desai1535@company.com,9899870198
+E1455,Rohan,kulkarni,female,47,sales,Account Manager,Bengaluru,31 Jan 2017,Bachelor's,INR 966931,4,21,5,resigned,rohan.kulkarni1455@company.com,+91-82088-86295
+E1700, NIKHIL ,Gupta,m,46,Fin,Accountant,Mumbai,14 Jul 2021,Bachelor's,INR 820705,4,,8,Act,nikhil.gupta1700@company.com,9086387646
+E1369,Jessica,Taylor,Female,39,operations,Operations Analyst,Delhi,03-31-2017,Bachelor's,"₹691,319",3,34,7,Act,jessica.taylor1369@company.com,8561078103
+E1627, RIYA ,desai,FEMALE,25,HR,HR Manager,Bengaluru,15 Feb 2019,Bachelor's,INR 952584,5,38,6,Active,riya.desai1627@company.com,+91-94630-79644
+E1400,Anjali,Rao,m,35,Engg,Senior Software Engineer,Bengaluru,04-05-2020,Bachelor's,INR 1263591,3,42,2,Act,anjali.rao1400@company.com,8103374030
+E1986,Sanjay,Reddy,FEMALE,32,Sales ,Account Manager,Pune,06 Oct 2021,Bachelor's,"856,236",5,25,7,Resign,sanjay.reddy1986@company.com,+91 7664984925
+E1452,Meera,Smith,MALE,33,Human Resources,Recruiter,Pune,25 Jan 2010,High School,905572,3,36,3,terminated,meera.smith1452@company.com,8186256661
+E1799, EMMA ,taylor,m,31,H.R.,HR Manager,Chennai,11/06/2014,PhD,"1,003,784",3,23,,Resign,emma.taylor1799@company.com,80610 58013
+E1564,John,Brown,MALE,42,marketing,Marketing Executive,Pune,17/02/2011,Bachelor's,"₹926,364",,41,16,active,john.brown1564@company.com,76969 19829
+E1723,Arjun,Patel,male,40,hr,HR Manager,Chennai,08/01/2021,Master's,INR 886593,4,35,4,Active,arjun.patel1723@company.com,+91 9954588788
+E1563,Sarah,Bose,male,42,Sales,Sales Executive,Mumbai,24 Jan 2018,Bachelor's,"910,072",3,,4,Act,sarah.bose1563@company.com,9166414346
+E1075,Nikhil,Smith,female,43,Engg,Senior Software Engineer,Mumbai,01-02-2021,Bachelor's,INR 1326682,4,37,7,Active,nikhil.smith1075@company.com,null
+E1180,Aarav,Singh,FEMALE,29,engineering,Engineering Manager,Mumbai,2018-04-22,Bachelor's,"₹1,672,966",4,35,3,Active,aarav.singh1180@company.com,+91-71335-67214
+E1359,Kavya,Singh,male,47,MARKETING,Content Strategist,NA,2020-04-25,Bachelor's,"719,483",Four,27,5,ACTIVE,kavya.singh1359@company.com,8599750915
+E1072,KARAN,Mehta,male,31,finance,Finance Manager,Chennai,29 Mar 2020,Bachelor's,"₹1,188,924",4,30,8,Active,karan.mehta1072@company.com,9594172807
+E1770,Amit,Kapoor,male,46,hr,Recruiter,Hyderabad,01/04/2014,Bachelor's,INR 716164,3,9,5,Active,amit.kapoor1770@company.com,7123551626
+E1329,David,Kulkarni,m,14,Marketing,Marketing Executive,Delhi,03-30-2017,Bachelor's,"₹756,418",3,26,0,resigned,david.kulkarni1329@company.com,+91 9858168699
+E1306,Vikram,Wilson,male,27, Engineering ,Senior Software Engineer,Delhi,05 Jun 2020,Bachelor's,"1,293,048",3,,16,ACTIVE,vikram.wilson1306@company.com,91687 36246
+E1943,Isha,Joshi,FEMALE,25,OPERATIONS,Operations Manager,Chennai,2020-01-13,Master's,INR 911418,2,20,5,active,isha.joshi1943@company.com,7691175124
+E1378,Emma,Brown,Male,28,Marketing,Marketing Executive,Chennai,12-30-2016,High School,-,4,11,5,Active,emma.brown1378@company.com,NA
+E1326,Pooja,Desai,m,40,finance,Finance Manager,Hyderabad,2014-12-06,Bachelor's,"1,357,311",4,14,6,Active,pooja.desai1326@company.com,7789573932
+E1504,Jessica,Joshi,Male,46,MARKETING,Marketing Manager,Pune,07-05-2019,Bachelor's,INR 1052292,3,15,0,Active,jessica.joshi1504@company.com,8532788039
+E1499,Arjun,Wilson,Female,55,OPERATIONS,Operations Manager,Hyderabad,03/12/2011,Master's,"1,188,916",3,30,null,Active,arjun.wilson1499@company.com,+91 8912473776
+E1783,Meera,Nair,male,38,Fin,Accountant,Hyderabad,2017-10-26,Bachelor's,840176,,25,10,Active,meera.nair1783@company.com,7569682064
+E1786,Aarav,Wilson,F,37,Engg,Senior Software Engineer,Mumbai,27/09/2014,Master's,INR 1401259,2,13,9,ACTIVE,aarav.wilson1786@company.com,+91-76553-25362
+E1190,Jessica,Joshi,male,28,FINANCE,Financial Analyst,Chennai,09/01/2015,PhD,1024679,3,22,6,Act,jessica.joshi1190@company.com,9183423457
+E1652,Sneha,desai,f,33,Human Resources,HR Executive,Pune,25 Apr 2012,null,"₹926,626",4,28,4,Act,sneha.desai1652@company.com,9738849496
+E1864,Isha,Kulkarni,M,30,SALES,Sales Executive,Delhi,17 Apr 2016,Bachelor's,"853,730",3,26,3,resigned,isha.kulkarni1864@company.com,+91-82863-72113
+E1111,Nikhil,Verma,F,55,ENGINEERING,Software Engineer,Pune,23/12/2010,Bachelor's,1337742,5,30,6,active,nikhil.verma1111@company.com,8861520003
+E1531,Nikhil,kulkarni,f,33,Mktg,Content Strategist,Hyderabad,01 Jan 2011,Master's,INR 951659,4,23,6,active,nikhil.kulkarni1531@company.com,7404454836
+E1624,Aarav,Wilson,male,42,finance,Accountant,Mumbai,28/11/2015,Master's,"1,103,499",-,39,11,Active,aarav.wilson1624@company.com,+91 9270783072
+E1058,Daniel,Verma,Male,33,Human Resources,Recruiter,Delhi,21 Sep 2021,Bachelor's,"₹680,893",4,,1,Active,daniel.verma1058@company.com,9628780750
+E1761,Laura,Nair,f,43,SALES,Sales Manager,Chennai,14/06/2014,Master's,"₹1,113,846",2,17,1,Active,laura.nair1761@company.com,9482456491
+E1573,James,Singh,f,30,Finance,Accountant,Mumbai,2013-12-12,Master's,"1,085,125",N/A,,4,Act,james.singh1573@company.com,NA
+E1007, ROHAN ,Desai,Male,41,Engg,DevOps Engineer,Hyderabad,12 Aug 2018,Bachelor's,INR 1220601,4,27,0,Act,rohan.desai1007@company.com,7563282711
+E1559,Nikhil,Kapoor,f,33,Finance,Finance Manager,Hyderabad,05-11-2022,Bachelor's,1073549,4,-,7,ACTIVE,nikhil.kapoor1559@company.com,7271512310
+E1295,Rahul,Joshi,m,31,finance,Financial Analyst,Bengaluru,31/07/2016,Master's,"1,001,241",5,28,2,ACTIVE,rahul.joshi1295@company.com,73628 80151
+E1139,Manish,Joshi,f,46,Sales,Sales Manager,Mumbai,08 Nov 2011,Bachelor's,INR 1307972,4,37,8,Resigned,manish.joshi1139@company.com,+91-96649-25251
+E1164, ARJUN ,Iyer,F,40,HR,HR Executive,Bengaluru,06-13-2018,High School,,Three,40,3,Active,arjun.iyer1164@company.com,+91-93313-48230
+E1852,Nikhil,Bose,Male,54,operations,Operations Manager,Pune,10 Oct 2011,Master's,INR 1097792,3,25,10,resigned,nikhil.bose1852@company.com,+91-84336-40317
+E1319,Sneha,Joshi,male,44,Sales ,Account Manager,Hyderabad,14 Feb 2014,Bachelor's,INR 1064920,0,24,8,ACTIVE,sneha.joshi1319@company.com,8101952930
+E1327,James,Johnson,F,42,ENGINEERING,DevOps Engineer,Delhi,06-25-2020,High School,INR 1076177,3,37,4,resigned,james.johnson1327@company.com,+91 8207863635
+E1847,Karan,Bose,female,,sales,Sales Manager,Hyderabad,2020-03-03,Bachelor's,INR 827931,2,29,13,active,karan.bose1847@company.com,7521213157
+E1044,Meera,reddy,f,34,ENGINEERING,Senior Software Engineer,Hyderabad,09-09-2024,Bachelor's,1126463,N/A,25,0,Act,meera.reddy1044@company.com,+91 7959986959
+E1938,Daniel,Kapoor,F,52,operations,Operations Analyst,Hyderabad,15/08/2011,High School,INR 862364,5,22,7,Act,daniel.kapoor1938@company.com,99288 87481
+E1064,Sanjay,Singh,other,49,SALES,Account Manager,Hyderabad,11/06/2014,Master's,1170974,2,31,,ACTIVE,sanjay.singh1064@company.com,7978133880
+E1598,Arjun,Wilson,male,45,OPERATIONS,Operations Analyst,Mumbai,04 Aug 2020,Master's,"640,733",0,7,4,Resigned,arjun.wilson1598@company.com,8450765719
+E1843, MICHAEL ,Kulkarni,m,42,operations,Operations Analyst,Chennai,01-03-2014,Bachelor's,"811,000",3,23,0,Active,michael.kulkarni1843@company.com,+91-97914-24295
+E1039,Divya,Wilson,Female,42,HR,HR Manager,Delhi,01-24-2021,Master's,788549,4,31,9,Resigned,divya.wilson1039@company.com,+91 8590662029
+E1787, ARJUN ,Brown,m,21,Engineering,QA Engineer,Chennai,18 Dec 2023,Bachelor's,INR 911418,4,21,2,ACTIVE,arjun.brown1787@company.com,9200549067
+E1792,Isha,Gupta,MALE,-,Marketing,Marketing Executive,Chennai,07-13-2019,Bachelor's,"₹737,186",5,32,0,active,isha.gupta1792@company.com,+91 7360890833
+E1346,Jessica,Taylor,Male,41,finance,Accountant,Mumbai,14/09/2013,Bachelor's,"1,104,208",4,39,7,ACTIVE,jessica.taylor1346@company.com,7420233206
+E1995, POOJA ,kulkarni,Female,35,Sales ,Sales Executive,Chennai,2020-12-14,Bachelor's,"₹701,372",Four,45,7,Act,pooja.kulkarni1995@company.com,86560 59976
+E1568,Meera,Verma,M,34,Operations,Operations Analyst,Pune,,Master's,-,5,35,14,ACTIVE,meera.verma1568@company.com,80280 30726
+E1217,Arjun,Brown,f,,Finance,Finance Manager,Pune,08-22-2014,Bachelor's,"₹1,259,600",,20,0,Active,arjun.brown1217@company.com,+91 9410732458
+E1271,Meera,Bose,male,44,MARKETING,Marketing Executive,Mumbai,2018-01-14,-,"₹803,129",Four,,8,ACTIVE,meera.bose1271@company.com,7663434564
+E1907,Daniel,Smith,male,41,MARKETING,Marketing Manager,Delhi,03-11-2010,High School,1410660,3,27,13,Active,daniel.smith1907@company.com,90530 12406
+E1819,Divya,Reddy,Non-binary,32,Engineering,QA Engineer,Bengaluru,2022-08-17,High School,INR 998691,10,23,6,active,divya.reddy1819@company.com,7896225541
+E1340,Divya,Rao,Male,46, Engineering ,Engineering Manager,Delhi,01-01-2022,Master's,"1,595,077",2,36,0,ACTIVE,divya.rao1340@company.com,9314836607
+E1697,Arjun,Reddy,Female,50,Ops,Operations Manager,Chennai,01/08/2016,Master's,INR 849524,3,null,1,resigned,arjun.reddy1697@company.com,7754564386
+E1685,Aarav,Iyer,Other,45,Engg,Senior Software Engineer,Pune,09/12/2016,Bachelor's,"₹1,459,549",4,41,null,Active,aarav.iyer1685@company.com,+91 8193226699
+E1138,Manish,Kapoor,M,43,SALES,Account Manager,Chennai,01-01-2022,High School,"821,664",5,41,9,ACTIVE,manish.kapoor1138@company.com,9131513124
+E1345, RIYA ,Reddy,MALE,NA, Engineering ,Senior Software Engineer,null,10/12/2013,Bachelor's,"1,503,162",Four,,0,active,riya.reddy1345@company.com,+91 9449742396
+E1548,Meera,Singh,MALE,46,MARKETING,Marketing Manager,Delhi,03-03-2022,Bachelor's,"₹1,060,604",3,30,6,resigned,meera.singh1548@company.com,86754 26361
+E1307,Meera,Wilson,MALE,30,marketing,Marketing Executive,Mumbai,16 Sep 2017,Bachelor's,"861,974",Four,19,3,active,meera.wilson1307@company.com,7067331772
+E1186,Nikhil,Patel,FEMALE,23,Ops,Operations Associate,Chennai,20 Jul 2024,Bachelor's,"552,319",3,42,4,active,nikhil.patel1186@company.com,7667013003
+E1931,Isha,Desai,female,35,Operations,Operations Associate,Bengaluru,05/12/2024,Bachelor's,INR 463638,4,28,9,Act,isha.desai1931@company.com,+91-90443-41790
+E1514,Laura,Sharma,MALE,37,marketing,Marketing Executive,Bengaluru,03 Apr 2022,Master's,"₹818,623",3,46,8,Resigned,laura.sharma1514@company.com,+91-85829-24104
+E1596, RIYA ,Kulkarni,m,NA,finance,Accountant,Chennai,01-22-2022,Bachelor's,"766,393",,22,2,Active,riya.kulkarni1596@company.com,+91 7582330455
+E1109,Neha,Rao,f,29,Operations,Operations Manager,,15/01/2024,Master's,"₹776,857",,30,10,ACTIVE,neha.rao1109@company.com,9120230204
+E1897,Sneha,kapoor,Female,34,OPERATIONS,Operations Manager,Chennai,2018-03-27,Bachelor's,INR 741035,3,N/A,7,Act,sneha.kapoor1897@company.com,8406966165
+E1751,Karan,Verma,Female,32,Operations,Operations Associate,Pune,2020-12-04,Master's,-45000,3,36,6,active,karan.verma1751@company.com,8702213190
+E1866,Arjun,Rao,male,37,marketing,Marketing Executive,Bengaluru,29 Jul 2024,Bachelor's,"639,153",3,43,11,Active,arjun.rao1866@company.com,8024585370
+E1527,Manish,Bose,m,44,SALES,Sales Executive,Delhi,2023-11-09,Master's,"704,546",4,35,5,Resigned,manish.bose1527@company.com,+91 9210056795
+E1062,John,Smith,female,32,Fin,Finance Manager,Bengaluru,2017-09-18,Master's,1305584,Two,1,12,Resign,john.smith1062@company.com,+91 9713954812
+E1878,James,Kulkarni,male,34,HR,HR Manager,Bengaluru,2023-11-18,Bachelor's,"697,931",4,42,3,Active,james.kulkarni1878@company.com,96181 68746
+E1229,Arjun,Kulkarni,f,42,H.R.,HR Manager,Chennai,01/02/2018,Bachelor's,899452,NA,25,2,Resigned,arjun.kulkarni1229@company.com,7115273239
+E1315,Sarah,Rao,Female,29,Finance,Accountant,Hyderabad,25 Nov 2014,,"₹1,050,007",4,43,5,Act,sarah.rao1315@company.com,98427 19370
+E1715,Sneha,singh,M,43,Sales,Sales Manager,Pune,23/03/2023,Master's,"₹823,305",3,30,4,Terminated,sneha.singh1715@company.com,+91-78770-67795
+E1602,Daniel,Kapoor,male,56,OPERATIONS,Operations Analyst,Bengaluru,08/12/2011,Bachelor's,"₹869,463",3,44,9,active,daniel.kapoor1602@company.com,+91-76683-94603
+E1519,Divya,Nair,M,22,Human Resources,HR Manager,Pune,19/05/2021,Master's,,-,23,6,Act,divya.nair1519@company.com,+91-96830-65135
+E1552,Rahul,Joshi,Female,45,Mktg,Content Strategist,,22 Jan 2020,High School,"946,127",2,26,10,Active,rahul.joshi1552@company.com,+91 9081487554
+E1603,Neha,Reddy,male,35,HR,HR Executive,Hyderabad,07 Jun 2015,Master's,"₹781,974",3,30,,resigned,neha.reddy1603@company.com,+91 8081455150
+E1917,Jessica,Iyer,M,34,Fin,Accountant,Pune,17/07/2023,Bachelor's,"₹779,214",3,60,9,Active,jessica.iyer1917@company.com,91414 56796
+E1591,Neha,Taylor,Female,35,sales,Sales Manager,Bengaluru,21/02/2012,Bachelor's,1361468,NA,21,3,Active,neha.taylor1591@company.com,+91 8008355723
+E1245,Amit,Patel,Male,28,Engg,Engineering Manager,Bengaluru,09-17-2015,Bachelor's,"₹1,468,006",4,23,10,ACTIVE,amit.patel1245@company.com,+91 9797349007
+E1515,Rohan,Singh,F,-,Mktg,Marketing Executive,Pune,10 Sep 2010,Master's,1033127,2,33,8,Active,rohan.singh1515@company.com,9755048930
+E1717,Laura,smith,f,NA,Engineering,Senior Software Engineer,Chennai,30/03/2020,Bachelor's,"₹1,331,561",5,12,,Active,laura.smith1717@company.com,+91 8333398878
+E1967, MANISH ,Patel,male,45,Finance,Finance Manager,,2016-09-13,Bachelor's,1241637,3,43,5,active,manish.patel1967@company.com,71051 87410
+E1868,Emma,Sharma,Female,45,engineering,QA Engineer,Bengaluru,07-13-2023,High School,null,4,16,7,terminated,emma.sharma1868@company.com,9339343055
+E1110,Rohan,Mehta,m,32,marketing,Marketing Executive,Pune,01 Jan 2018,Master's,888836,Three,26,13,Act,rohan.mehta1110@company.com,7246079875
+E1511, DIVYA ,Bose,MALE,37,H.R.,Recruiter,Hyderabad,08-20-2014,Bachelor's,INR 870962,4,24,4,Act,divya.bose1511@company.com,+91-97718-83444
+E1503,Rahul,Kapoor,Male,25,marketing,Content Strategist,Pune,29 Nov 2024,High School,INR 719105,Four,36,11,Act,rahul.kapoor1503@company.com,8504863136
+E1849,Anjali,Taylor,female,24,ENGINEERING,Senior Software Engineer,Mumbai,2021-05-30,Bachelor's,"1,267,577",4,27,0,active,anjali.taylor1849@company.com,+91 7450086293
+E1922,Daniel,Kapoor,f,49,H.R.,HR Executive,Pune,12-19-2019,,"734,584",2,32,0,Act,daniel.kapoor1922@company.com,7904653826
+E1708, AARAV ,Singh,F,51,OPERATIONS,Operations Analyst,Pune,18/12/2013,PhD,"₹714,706",4,21,4,active,aarav.singh1708@company.com,9553824719
+E1543, LAURA ,Kapoor,F,26,Finance,Finance Manager,Pune,30 Mar 2021,Bachelor's,1276815,2,27,6,resigned,laura.kapoor1543@company.com,7014930055
+E1233,Sarah,Kapoor,female,47,hr,HR Manager,Pune,11-02-2012,Bachelor's,"1,070,129",4,25,0,Active,sarah.kapoor1233@company.com,7046575399
+E1420,Isha,Johnson,m,null,Engineering,Software Engineer,Delhi,07-30-2015,Bachelor's,1153634,3,31,4,Resigned,isha.johnson1420@company.com,+91 9395076793
+E1965,Priya,Verma,m,42,Human Resources,Recruiter,Chennai,07-30-2019,Bachelor's,"751,254",3,21,5,Active,priya.verma1965@company.com,77705 68746
+E1149,Isha,Iyer,Male,24,marketing,Content Strategist,Bengaluru,25/05/2021,Bachelor's,"759,169",Four,16,14,ACTIVE,isha.iyer1149@company.com,+91 9882398613
+E1726,James,Verma,other,NA,Ops,Operations Associate,Chennai,23/12/2013,Master's,728323,5,26,6,Resigned,james.verma1726@company.com,+91 9915646335
+E1692,Daniel,Sharma,male,52,Mktg,Content Strategist,Bengaluru,02 Aug 2012,High School,INR 1032369,Four,27,4,Act,daniel.sharma1692@company.com,+91 9346622099
+E1485,Neha,desai,FEMALE,32,Fin,Financial Analyst,Hyderabad,05-24-2018,Bachelor's,"₹891,087",Two,35,2,active,neha.desai1485@company.com,8823644791
+E1159,Manish,Singh,female,48,HR,HR Executive,Pune,2011-06-26,Master's,INR 879503,4,30,5,Active,manish.singh1159@company.com,
+E1656,Nikhil,Brown,FEMALE,42,sales,Sales Executive,Mumbai,29 Jul 2023,Bachelor's,INR 756804,NA,54,6,ACTIVE,nikhil.brown1656@company.com,7343681336
+E1309,David,Joshi,Female,49,FINANCE,Accountant,Mumbai,2014-02-19,High School,908468,Three,21,4,active,david.joshi1309@company.com,72438 51745
+E1672,Priya,Wilson,male,38,SALES,Sales Manager,Hyderabad,01-21-2014,Bachelor's,INR 1216589,4,,4,active,priya.wilson1672@company.com,9323630640
+E1809, AMIT ,Bose,FEMALE,50,Human Resources,HR Manager,Bengaluru,2031-05-14,Master's,"₹1,089,024",5,3,13,Active,amit.bose1809@company.com,9459848514
+E1024,Daniel,Reddy,male,48, Engineering ,DevOps Engineer,Bengaluru,31/01/2019,Bachelor's,"1,352,202",,8,null,Active,daniel.reddy1024@company.com,9349995417
+E1750,Nikhil,Smith,Female,30,OPERATIONS,Operations Manager,Mumbai,2014-06-09,Bachelor's,825558,Four,37,0,active,nikhil.smith1750@company.com,7499119562
+E1129, KAVYA ,Iyer,female,33,Fin,Finance Manager,Hyderabad,28/12/2010,Master's,INR 1557832,3,11,6,active,kavya.iyer1129@company.com,9452025837
+E1320,Vikram,Rao,MALE,-,Fin,Finance Manager,Bengaluru,27/10/2022,Master's,"₹1,059,961",5,41,-,Resigned,vikram.rao1320@company.com,9912432079
+E1317,Anjali,Singh,MALE,43,SALES,Account Manager,Bengaluru,13/02/2021,Master's,INR 998676,4,26,5,Active,anjali.singh1317@company.com,86143 38117
+E1431,Arjun,Bose,M,34,engineering,DevOps Engineer,,02/12/2016,Bachelor's,1121057,3,27,0,Act,arjun.bose1431@company.com,7704861389
+E1532, JESSICA ,Wilson,MALE,29,ENGINEERING,Software Engineer,Pune,2016-08-08,Bachelor's,"1,427,354",3,1,5,ACTIVE,jessica.wilson1532@company.com,+91-82665-24924
+E1616,Arjun,Taylor,m,31,hr,HR Executive,Hyderabad,03-29-2012,Bachelor's,INR 993898,4,null,10,Act,arjun.taylor1616@company.com,9660676192
+E1250,Manish,Gupta,Male,34,hr,HR Manager,Bengaluru,04-23-2023,Bachelor's,847517,5,18,9,Act,manish.gupta1250@company.com,8833439667
+E1669,Divya,Iyer,M,41,Human Resources,HR Executive,Bengaluru,12-21-2015,Bachelor's,696429,3,35,2,active,divya.iyer1669@company.com,9346027998
+E1016,Sneha,Wilson,male,30,ENGINEERING,Engineering Manager,Mumbai,10 Jul 2021,Bachelor's,"₹1,375,330",5,NA,9,active,sneha.wilson1016@company.com,7665475785
+E1160,Michael,Kulkarni,Male,25,Operations,Operations Associate,Pune,04-20-2022,Bachelor's,INR 552814,3,44,5,active,michael.kulkarni1160@company.com,95346 79556
+E1458,Rohan,Johnson,M,44,operations,Operations Manager,Pune,23 May 2022,Master's,"₹781,994",3,32,10,Act,rohan.johnson1458@company.com,7110176475
+E1049,Daniel,Johnson,Male,36,Marketing,Content Strategist,Pune,17/08/2010,Bachelor's,"₹1,105,591",3,41,0,ACTIVE,daniel.johnson1049@company.com,7722767097
+E1821,Manish,Smith,Female,34,finance,Finance Manager,Bengaluru,24/10/2012,Bachelor's,"₹1,254,827",null,31,6,resigned,manish.smith1821@company.com,+91-97977-47457
+E1483,John,Sharma,Female,44,operations,Operations Manager,Delhi,-,Bachelor's,1060816,4,34,7,Resigned,john.sharma1483@company.com,+91 9678048842
+E1779,Daniel,patel,F,42,Sales ,Account Manager,Mumbai,2018-08-03,Bachelor's,INR 876418,4,42,7,active,daniel.patel1779@company.com,7394837550
+E1839,Vikram,Brown,Male,42,MARKETING,Content Strategist,Pune,15/06/2017,High School,914361,3,30,9,Active,vikram.brown1839@company.com,9783020838
+E1683,SARAH,Singh,FEMALE,32,sales ,Sales Executive,Delhi,14 Aug 2016,High School,INR 797044,4,36,13,Active,sarah.singh1683@company.com,8933371533
+E1351,Emma,Bose,m,38,finance,Finance Manager,Pune,04-25-2011,Bachelor's,"₹1,603,544",4,22,2,Resigned,emma.bose1351@company.com,+91-96965-21141
+E1128,Manish,Taylor,Male,37,HR,Recruiter,Bengaluru,21/09/2024,Bachelor's,635084,4,21,7,ACTIVE,manish.taylor1128@company.com,8369954775
+E1463,Emma,Reddy,Male,31, Engineering ,DevOps Engineer,Hyderabad,20/08/2022,Master's,INR 804634,3,14,5,Resign,emma.reddy1463@company.com,8995750384
+E1397,Neha,Patel,F,32,Ops,Operations Associate,Chennai,2012-07-02,Master's,"₹696,962",4,27,8,Resigned,neha.patel1397@company.com,-
+E1238,Priya,Bose,FEMALE,50,FINANCE,Finance Manager,Chennai,02-26-2014,Bachelor's,"₹1,452,991",4,22,0,active,priya.bose1238@company.com,7528826483
+E1168,Rohan,Verma,female,21,sales,Sales Executive,Delhi,02/11/2024,Master's,"₹632,762",9,28,5,active,rohan.verma1168@company.com,99953 71294
+E1923, MICHAEL ,Mehta,F,46,operations,Operations Manager,Bengaluru,22/10/2010,Master's,1069990,4,20,3,Active,michael.mehta1923@company.com,+91-84755-10327
+E1453,James,Brown,MALE,45,Operations,Operations Manager,Delhi,17 Apr 2013,Bachelor's,"₹1,082,841",3,36,6,active,james.brown1453@company.com,8310051013
+E1081,John,Gupta,Female,53,Mktg,Marketing Executive,Chennai,2015-05-24,Bachelor's,"890,125",1,7,6,Act,john.gupta1081@company.com,9853466080
+E1505,Sanjay,Nair,FEMALE,35,SALES,Sales Manager,Mumbai,29 Mar 2014,Master's,"₹1,153,463",3,36,3,Act,sanjay.nair1505@company.com,8335263037
+E1992,James,Johnson,Female,34,hr,HR Manager,Chennai,29 Sep 2016,Bachelor's,"958,376",4,34,5,active,james.johnson1992@company.com,null
+E1948,Karan,Gupta,m,34,finance,Accountant,Chennai,08/12/2024,Master's,725303,4,15,5,Act,karan.gupta1948@company.com,+91 7628515354
+E1031,John,Taylor,m,37,sales,Sales Manager,Delhi,2013-07-13,Bachelor's,INR 1340225,5,35,9,Act,john.taylor1031@company.com,7136744042
+E1243,Manish,Bose,Female,20,Sales,Account Manager,Mumbai,2023-02-01,Bachelor's,"992,486",3,22,12,Act,manish.bose1243@company.com,7936157374
+E1937,Divya,Singh,F,34,Operations,Operations Manager,Chennai,2017-08-04,Bachelor's,"₹803,269",0,20,0,active,divya.singh1937@company.com,8934314946
+E1748,Emma,Bose,f,52,H.R.,HR Executive,Bengaluru,06 Jun 2015,-,INR 793240,5,27,11,resigned,emma.bose1748@company.com,8905747175
+E1325,Daniel,Brown,F,41,MARKETING,Marketing Executive,Bengaluru,2015-04-16,Bachelor's,"₹860,355",3,0,3,Active,daniel.brown1325@company.com,+91 9834993623
+E1940, LAURA ,Desai,FEMALE,39,sales,Account Manager,Delhi,01 Aug 2020,Bachelor's,"852,767",4,40,0,Act,laura.desai1940@company.com,85539 90862
+E1768,Emily,Taylor,male,49,Operations,Operations Manager,Chennai,09-04-2018,Bachelor's,993949,3,43,3,Active,emily.taylor1768@company.com,+91-94045-13635
+E1713,Riya,Nair,female,36,Engineering,Software Engineer,Mumbai,01-06-2013,Bachelor's,-45000,3,25,4,Active,riya.nair1713@company.com,+91 9094188851
+E1028,Divya,Brown,FEMALE,33,ENGINEERING,Senior Software Engineer,Pune,09-27-2010,High School,"1,701,620",4,9,9,Resign,divya.brown1028@company.com,7555589178
+E1358,Arjun,Kapoor,female,31,Human Resources,Recruiter,Pune,2021-11-17,PhD,"709,849",Two,45,2,active,arjun.kapoor1358@company.com,9920952696
+E1123,Divya,Joshi,Male,46,Mktg,Content Strategist,Pune,14/05/2014,High School,INR 897188,3,41,6,active,divya.joshi1123@company.com,9283959527
+E1873,Neha,Nair,MALE,53,Ops,Operations Manager,Hyderabad,19/03/2010,Bachelor's,1065583,4,55,7,Act,neha.nair1873@company.com,8746714792
+E1946, PRIYA ,Nair,male,42,SALES,Account Manager,Pune,14 Jan 2013,,"1,281,226",4,10,0,Act,priya.nair1946@company.com,85740 61989
+E1446,Anjali,Reddy,FEMALE,38,OPERATIONS,Operations Analyst,Hyderabad,05-31-2016,Bachelor's,"733,600",4,,8,Active,anjali.reddy1446@company.com,7691843998
+E1138,MANISH,Kapoor,M,43,sales,Account Manager,Chennai,01-01-2022,High School,"821,664",5,41,9,ACTIVE,manish.kapoor1138@company.com,9131513124
+E1569,Nikhil,Singh,M,20,operations,Operations Manager,Chennai,N/A,Master's,INR 735828,5,43,10,resigned,nikhil.singh1569@company.com,+91 9221177581
+E1887,Nikhil,Wilson,m,39,engineering,Engineering Manager,Pune,02-06-2018,Bachelor's,"₹1,740,722",3,25,10,Resigned,nikhil.wilson1887@company.com,9055240723
+E1659,MICHAEL,Smith,Male,41,ops,Operations Associate,Delhi,08/11/2017,PhD,INR 644421,4,28,8,ACTIVE,michael.smith1659@company.com,8050068056
+E1272,Sneha,Bose,f,48,finance,Financial Analyst,Hyderabad,2016-03-21,High School,"₹1,041,940",5,7,7,ACTIVE,sneha.bose1272@company.com,+91-77290-66769
+E1352,Emma,Brown,F,46, Engineering ,Software Engineer,Chennai,15/05/2021,Master's,"1,070,621",4,44,3,active,emma.brown1352@company.com,9936180661
+E1983,Manish,taylor,f,32,HR,Recruiter,Hyderabad,12-07-2012,Bachelor's,INR 856396,3,9,9,Act,manish.taylor1983@company.com,+91-91413-75997
+E1278,Amit,Verma,m,37, Engineering ,QA Engineer,Hyderabad,26/10/2018,Bachelor's,"₹1,057,869",Three,36,0,Active,amit.verma1278@company.com,9503737000
+E1856,Divya,nair,female,36,MARKETING,Content Strategist,Hyderabad,15 Nov 2024,Master's,INR 571037,5,43,5,TERMINATED,divya.nair1856@company.com,7992838911
+E1918,Sneha,Desai,F,37,ENGINEERING,QA Engineer,Chennai,2014-08-08,Bachelor's,INR 1323948,3,34,1,active,sneha.desai1918@company.com,99920 52320
+E1447,Michael,Reddy,FEMALE,-,Mktg,Marketing Executive,Delhi,04-09-2016,Bachelor's,894561,3,31,13,ACTIVE,michael.reddy1447@company.com,+91 8285633685
+E1464,Arjun,Brown,FEMALE,40,Sales ,Sales Manager,Mumbai,11-17-2021,Master's,"₹879,329",2,,13,active,arjun.brown1464@company.com,7391943277
+E1749,Jessica,Johnson,f,41,SALES,Account Manager,Pune,30/07/2018,Bachelor's,INR 1039667,9,24,5,Active,jessica.johnson1749@company.com,98981 47352
+E1148,Laura,Kapoor,Female,23,Sales ,Account Manager,Hyderabad,2021-06-10,PhD,"₹1,058,217",1,27,5,Act,laura.kapoor1148@company.com,+91 7931173844
+E1300,James,patel,FEMALE,22,Sales ,Sales Manager,Delhi,21 Sep 2024,Master's,INR 861831,Four,20,13,ACTIVE,james.patel1300@company.com,8120490548
+E1419, NEHA ,Nair,Male,35,H.R.,Recruiter,Hyderabad,2013-08-06,Bachelor's,"775,730",3,42,7,Resigned,neha.nair1419@company.com,76644 97170
+E1412,Anjali,Bose,m,35,SALES,Account Manager,Hyderabad,06-23-2022,Master's,"1,032,526",2,null,9,Act,anjali.bose1412@company.com,8697741471
+E1977,Manish,Sharma,Male,54,Fin,Financial Analyst,Hyderabad,12 Nov 2010,Bachelor's,1193633,3,19,1,Active,manish.sharma1977@company.com,9478658947
+E1554,Aarav,Kulkarni,F,23,OPERATIONS,Operations Manager,Pune,12 Dec 2022,Bachelor's,INR 756943,4,39,6,Active,aarav.kulkarni1554@company.com,+91-80879-53112
+E1052,Nikhil,Johnson,M,43,ENGINEERING,Engineering Manager,Chennai,2024-10-29,Bachelor's,INR 1181621,3,47,6,active,nikhil.johnson1052@company.com,90159 97208
+E1888,Kavya,Joshi,m,8,Marketing,Marketing Executive,Delhi,03/03/2017,,"₹893,889",3,44,4,ACTIVE,kavya.joshi1888@company.com,9423313499
+E1811, RIYA ,Reddy,F,43,Mktg,Marketing Manager,Pune,27 Jan 2013,Bachelor's,1280960,2,24,6,Resign,riya.reddy1811@company.com,8571671180
+E1023,Sanjay,Iyer,f,55,ENGINEERING,QA Engineer,Chennai,20 Sep 2012,Bachelor's,INR 1346346,3,22,0,Active,sanjay.iyer1023@company.com,9863194066
+E1803,Daniel,Kulkarni,FEMALE,33,Engineering,DevOps Engineer,Chennai,08/02/2015,,"1,224,912",4,37,2,Active,daniel.kulkarni1803@company.com,9094373552
+E1682,Sarah,Wilson,Female,51,HR,Recruiter,Hyderabad,16/09/2017,High School,"₹705,455",4,14,6,active,sarah.wilson1682@company.com,+91 9572060509
+E1361,Manish,Taylor,FEMALE,44,Engg,Software Engineer,Chennai,10-15-2016,Bachelor's,"1,236,116",5,32,8,Active,manish.taylor1361@company.com,78612 96380
+E1210,Meera,Reddy,Female,38,SALES,Sales Manager,Bengaluru,12-26-2024,High School,"930,552",5,9,3,Act,meera.reddy1210@company.com,NA
+E1789,KARAN,Verma,female,29,marketing,Marketing Manager,Delhi,11-02-2023,High School,"855,245",4,34,5,Active,karan.verma1789@company.com,7815696406
+E1143,Divya,Verma,female,36,Finance,Financial Analyst,Bengaluru,24 Dec 2018,Bachelor's,"₹967,459",2,31,10,active,divya.verma1143@company.com,+91-72270-65066
+E1051,Michael,Nair,f,39,Mktg,Marketing Executive,,07-21-2021,Bachelor's,INR 669997,4,38,3,Resign,michael.nair1051@company.com,+91 8323016494
+E1167,Anjali,Taylor,f,35,Operations,Operations Analyst,null,05/12/2011,Bachelor's,"718,142",2,42,0,Active,anjali.taylor1167@company.com,+91-77230-33867
+E1674,Pooja,Johnson,male,41,H.R.,HR Manager,Chennai,12-15-2024,Bachelor's,"₹879,286",3,29,4,Act,pooja.johnson1674@company.com,7020953886
+E1572, KAVYA ,Johnson,MALE,39,Sales ,Sales Manager,Bengaluru,2024-12-09,Bachelor's,"833,377",3,19,8,Resigned,kavya.johnson1572@company.com,95303 91526
+E1082,Michael,Verma,FEMALE,28,Ops,Operations Analyst,Delhi,01/10/2017,Bachelor's,"₹522,791",3,20,2,Active,michael.verma1082@company.com,+91 8606236545
+E1404,David,Rao,M,42,ENGINEERING,QA Engineer,Hyderabad,03-31-2014,Master's,"₹1,214,710",4,30,3,Resign,david.rao1404@company.com,+91 7912633392
+E1322,Michael,Brown,M,39,Operations,Operations Analyst,Pune,05 Jun 2010,Master's,INR 885156,9,39,9,Act,michael.brown1322@company.com,9215870976
+E1968,David,Verma,MALE,46,Marketing,Marketing Manager,Bengaluru,2013-09-27,Bachelor's,"₹1,401,901",Three,47,0,active,david.verma1968@company.com,8305961879
+E1975,Manish,Desai,Non-binary,33,SALES,Sales Executive,Mumbai,11-12-2010,Master's,INR 828297,4,31,0,active,manish.desai1975@company.com,+91 9790763368
+E1432,Emma,Sharma,Female,39,Fin,Financial Analyst,Mumbai,19 Jul 2020,Bachelor's,"810,214",4,29,10,ACTIVE,emma.sharma1432@company.com,9043556507
+E1067,Anjali,Gupta,f,27,engineering,Senior Software Engineer,,24 Oct 2022,Bachelor's,"1,244,962",4,27,9,active,anjali.gupta1067@company.com,7987349998
+E1335, RAHUL ,Smith,MALE,37,Engg,QA Engineer,Delhi,01-20-2010,Bachelor's,"₹1,702,900",3,27,9,resigned,rahul.smith1335@company.com,+91-73073-10093
+E1396,Riya,Gupta,MALE,43,FINANCE,Financial Analyst,Delhi,10-11-2024,Master's,"₹712,422",Two,24,9,Act,riya.gupta1396@company.com,7207140404
+E1884,Karan,Sharma,m,30,marketing,Content Strategist,Hyderabad,14 Jul 2022,Master's,"₹745,595",,27,4,ACTIVE,karan.sharma1884@company.com,75786 83429
+E1290,Arjun,Gupta,m,46,Ops,Operations Analyst,Pune,2019-03-19,NA,INR 708079,5,37,12,Resign,arjun.gupta1290@company.com,+91-88625-99605
+E1721, AMIT ,Patel,FEMALE,26,Mktg,Marketing Executive,Hyderabad,28/02/2020,High School,"754,033",2,28,,Resigned,amit.patel1721@company.com,77544 61979
+E1643,Rahul,Iyer,M,36,operations,Operations Associate,Pune,2017-04-22,Master's,INR 649392,4,38,8,ACTIVE,rahul.iyer1643@company.com,9501074581
+E1284,David,Taylor,Female,46, Engineering ,DevOps Engineer,Hyderabad,08/11/2021,Bachelor's,"1,124,646",3,21,9,ACTIVE,david.taylor1284@company.com,7622072550
+E1509,Michael,Rao,Male,43,engineering,DevOps Engineer,Hyderabad,23 Oct 2017,Bachelor's,1185523,2,35,1,Active,michael.rao1509@company.com,9880043717
+E1558,Aarav,Reddy,f,34,Engineering,QA Engineer,Pune,14 Sep 2022,Bachelor's,"1,044,893",3,53,4,Act,aarav.reddy1558@company.com,+91 8058374541
+E1065,Amit,Mehta,male,41,MARKETING,Marketing Executive,Mumbai,19/07/2011,Bachelor's,"935,205",,26,0,Active,amit.mehta1065@company.com,7026630826
+E1701,Emily,Patel,Female,40,HR,HR Executive,Hyderabad,25/02/2022,Master's,"688,571",5,30,13,Active,emily.patel1701@company.com,+91-92982-35623
+E1265,Karan,Wilson,F,24,H.R.,HR Manager,Pune,20/08/2020,Bachelor's,INR 817414,3,18,5,terminated,karan.wilson1265@company.com,8329855578
+E1456,Aarav,Rao,Female,27,Marketing,Content Strategist,Hyderabad,01 Jun 2016,Bachelor's,"₹976,767",Two,33,8,Active,aarav.rao1456@company.com,
+E1586,Anjali,smith,MALE,53,Finance,Accountant,Pune,2012-01-15,Master's,"1,044,317",Three,NA,13,ACTIVE,anjali.smith1586@company.com,+91-89955-16464
+E1771,Pooja,Wilson,Female,49,FINANCE,Financial Analyst,Hyderabad,16 Oct 2017,Bachelor's,INR 766731,3,27,8,ACTIVE,pooja.wilson1771@company.com,9204424176
+E1021,Rohan,Rao,male,41,MARKETING,Marketing Executive,Bengaluru,16 Dec 2022,Master's,INR 782507,3,26,10,active,rohan.rao1021@company.com,9000720677
+E1814,Michael,Brown,male,30,hr,HR Manager,Pune,02/05/2013,Master's,1131802,3,10,10,Act,michael.brown1814@company.com,8337823376
+E1830,Anjali,Gupta,female,24,Human Resources,HR Executive,Delhi,02-17-2020,Bachelor's,"621,273",Two,35,0,ACTIVE,anjali.gupta1830@company.com,72956 95241
+E1881,Laura,Desai,Male,37,FINANCE,Accountant,Mumbai,01-23-2020,Master's,INR 862982,3,35,8,Act,laura.desai1881@company.com,71468 76090
+E1297,Neha,Taylor,m,150,Human Resources,HR Manager,Delhi,12-27-2020,Master's,"₹859,810",4,59,6,active,neha.taylor1297@company.com,7713787129
+E1508,Daniel,Mehta,f,32,Mktg,Marketing Manager,Bengaluru,06-30-2023,Master's,"₹1,030,991",4,31,18,ACTIVE,daniel.mehta1508@company.com,9843971029
+E1578,Sneha,Taylor,Male,NA,H.R.,HR Executive,Hyderabad,2024-09-08,Bachelor's,INR 667190,4,48,7,ACTIVE,sneha.taylor1578@company.com,+91 7906532500
+E1262, RIYA ,Kapoor,Male,37,engineering,QA Engineer,Pune,14 Nov 2017,null,1110390,4,32,5,Resigned,riya.kapoor1262@company.com,9022873597
+E1450,Amit,Johnson,female,26,engineering,Senior Software Engineer,Chennai,10 Dec 2017,Bachelor's,INR 1024391,5,22,9,active,amit.johnson1450@company.com,7392887685
+E1706,Aarav,Sharma,Female,28,engineering,QA Engineer,Mumbai,13 Apr 2024,Bachelor's,"841,643",3,42,13,active,aarav.sharma1706@company.com,7882585135
+E1545,Michael,iyer,Male,44,Sales,Sales Executive,Pune,14/11/2014,High School,INR 880267,4,0,8,active,michael.iyer1545@company.com,+91-99069-81103
+E1490,Anjali,Mehta,M,52,Finance,Finance Manager,Mumbai,2010-09-14,Bachelor's,1656654,N/A,25,6,ACTIVE,anjali.mehta1490@company.com,8858196085
+E1901,Laura,Desai,M,34,OPERATIONS,Operations Associate,Pune,02 Apr 2022,Master's,"₹555,984",3,38,,Terminated,laura.desai1901@company.com,9312456732
+E1494,Divya,Joshi,m,33,Engg,QA Engineer,Mumbai,2016-09-22,Bachelor's,1284097,-,17,2,active,divya.joshi1494@company.com,70604 30507
+E1704,Emily,rao,Female,43,marketing,Marketing Manager,Pune,11 Apr 2022,Bachelor's,INR 974297,4,52,7,active,emily.rao1704@company.com,+91 9740349068
+E1998,Laura,desai,f,37,Human Resources,HR Executive,Pune,07-13-2021,Master's,"634,840",5,30,8,ACTIVE,laura.desai1998@company.com,+91 9954539997
+E1189,Nikhil,Gupta,M,50,Engg,Senior Software Engineer,Delhi,05 Jun 2011,Bachelor's,INR 1352570,3,54,6,Act,nikhil.gupta1189@company.com,9606462701
+E1252,Meera,Mehta,f,23,FINANCE,Financial Analyst,Bengaluru,02-28-2021,Bachelor's,918193,3,46,-,ACTIVE,meera.mehta1252@company.com,9836841050
+E1072,Karan,Mehta,male,31,FINANCE,Finance Manager,Chennai,29 Mar 2020,Bachelor's,"₹1,188,924",4,30,8,Active,karan.mehta1072@company.com,9594172807
+E1102,Daniel,nair,F,46,Human Resources,Recruiter,-,12-31-2015,Master's,830778,3,41,8,Act,daniel.nair1102@company.com,null
+E1443,Sanjay,Singh,MALE,26,engineering,DevOps Engineer,Delhi,03-01-2020,Master's,837142,-,28,12,Terminated,sanjay.singh1443@company.com,9879984375
+E1410,Laura,Kapoor,male,26,hr,Recruiter,Chennai,2022-08-05,Bachelor's,"₹683,046",5,37,6,Act,laura.kapoor1410@company.com,8242986233
+E1969,David,sharma,FEMALE,20,HR,HR Manager,Pune,03 Sep 2024,PhD,"₹769,768",4,,1,Act,david.sharma1969@company.com,9714420035
+E1427,Sneha,Joshi,F,25,finance,Financial Analyst,Delhi,11-23-2022,Master's,"₹781,749",2,47,5,Act,sneha.joshi1427@company.com,8719786762
+E1571,Divya,Brown,female,29,SALES,Sales Executive,Mumbai,20 Feb 2014,Bachelor's,968647,,35,6,ACTIVE,divya.brown1571@company.com,7040413183
+E1675,Rahul,Rao,MALE,28,Mktg,Marketing Manager,Hyderabad,28 Jun 2018,Master's,"926,099",4,47,1,Active,rahul.rao1675@company.com,7164134249
+E1263,Karan,Brown,m,33,Finance,Finance Manager,Mumbai,06 Apr 2014,Bachelor's,1376072,3,30,6,Act,karan.brown1263@company.com,8165814924
+E1898,Daniel,Bose,M,22,Sales,Account Manager,Pune,2024-03-12,High School,"801,437",2,N/A,0,Act,daniel.bose1898@company.com,81440 21153
+E1331,Kavya,Kapoor,M,19,sales,Account Manager,Hyderabad,2031-05-14,Master's,INR 697661,3,31,9,Active,kavya.kapoor1331@company.com,7356696786
+E1460,Manish,Desai,m,44,Sales,Account Manager,Mumbai,10/12/2016,Master's,"₹1,079,546",3,33,null,Active,manish.desai1460@company.com,9731564985
+E1105,Vikram,Johnson,M,41,Mktg,Marketing Executive,Delhi,03/08/2010,Bachelor's,1088942,3,10,2,active,vikram.johnson1105@company.com,+91-78856-98708
+E1385,Karan,Singh,f,26,finance,Finance Manager,Hyderabad,04-15-2021,Master's,"₹1,030,139",3,33,7,Act,karan.singh1385@company.com,8209946416
+E1987,Nikhil,Nair,other,29,H.R.,HR Manager,Mumbai,2024-03-16,Bachelor's,"₹758,330",3,1,13,Act,nikhil.nair1987@company.com,7599699399
+E1366,Aarav,Sharma,Female,47,hr,HR Executive,Bengaluru,17 Jan 2017,Bachelor's,"779,593",4,29,0,active,aarav.sharma1366@company.com,+91-71130-44509
+E1282,Arjun,Reddy,female,37,HR,HR Manager,Pune,2012-09-30,Bachelor's,INR 1098897,2,36,4,active,arjun.reddy1282@company.com,7648912990
+E1875,Karan,Mehta,M,44,OPERATIONS,Operations Analyst,Hyderabad,12-18-2015,Master's,620183,5,16,3,Resigned,karan.mehta1875@company.com,9017410476
+E1565,Rahul,Nair,m,44,ENGINEERING,Senior Software Engineer,Delhi,03-23-2015,PhD,"1,505,856",4,,5,active,rahul.nair1565@company.com,+91-85377-72159
+E1971,Isha,Mehta,Female,37,Engineering,QA Engineer,Mumbai,26 Jun 2013,-,"1,410,059",3,18,6,Active,isha.mehta1971@company.com,89204 48799
+E1735,John,Wilson,F,32,Mktg,Marketing Executive,Chennai,13/09/2013,Bachelor's,,5,18,10,Active,john.wilson1735@company.com,null
+E1472,Pooja,Desai,F,34,Finance,Accountant,Mumbai,09 Aug 2014,Bachelor's,INR 1026110,3,15,6,Active,pooja.desai1472@company.com,+91-74765-29402
+E1408,Amit,Sharma,FEMALE,29,MARKETING,Content Strategist,Hyderabad,19 Apr 2018,Master's,826873,3,28,null,resigned,amit.sharma1408@company.com,+91 8796460482
+E1208,Sneha,Nair,Male,150,Engineering,Software Engineer,Delhi,12-08-2023,Bachelor's,"1,005,045",6,25,6,Active,sneha.nair1208@company.com,9881457076
+E1807,Riya,Mehta,MALE,43,Operations,Operations Associate,Mumbai,08-04-2024,Bachelor's,INR 477934,3,43,5,Active,riya.mehta1807@company.com,8247850892
+E1219,Nikhil,Kulkarni,F,40,Ops,Operations Analyst,Hyderabad,2011-05-21,PhD,INR 813335,3,31,,ACTIVE,nikhil.kulkarni1219@company.com,7441815521
+E1240,Laura,Taylor,F,56,sales,Account Manager,Delhi,2012-04-06,Bachelor's,1313692,4,39,4,resigned,laura.taylor1240@company.com,9237435388
+E1566,Riya,Singh,female,31,Human Resources,HR Manager,Hyderabad,27 May 2012,Bachelor's,INR 1145270,NA,47,8,active,riya.singh1566@company.com,null
+E1356,Meera,Iyer,M,38,operations,Operations Associate,Mumbai,2021-04-06,Master's,"512,210",4,6,0,Active,meera.iyer1356@company.com,NA
+E1570,Daniel,Singh,male,48,Engineering,DevOps Engineer,Chennai,2011-12-29,Bachelor's,INR 1492154,4,27,9,ACTIVE,daniel.singh1570@company.com,94550 28031
+E1193,Manish,Verma,Male,45,OPERATIONS,Operations Analyst,Chennai,28 Jan 2013,Bachelor's,740864,,36,6,Active,manish.verma1193@company.com,7305252888
+E1281,Riya,Wilson,M,46,Sales ,Sales Executive,Delhi,17 Mar 2020,Bachelor's,699767,3,39,3,Active,riya.wilson1281@company.com,9140634084
+E1192,Divya,Smith,male,31, Engineering ,DevOps Engineer,Pune,18/03/2019,Bachelor's,1214919,4,32,3,active,divya.smith1192@company.com,9323189702
+E1413,Laura,Bose,Other,NA,H.R.,HR Manager,Chennai,24 Aug 2020,Bachelor's,"₹874,824",null,21,4,ACTIVE,laura.bose1413@company.com,7342178745
+E1796,Jessica,Patel,Male,,FINANCE,Financial Analyst,Pune,20/02/2024,Master's,INR 685940,3,19,13,active,jessica.patel1796@company.com,7978968387
+E1811, RIYA ,Reddy,F,43,Mktg,Marketing Manager,Pune,27 Jan 2013,Bachelor's,1280960,2,24,6,Resign,riya.reddy1811@company.com,8571671180
+E1133,Sarah,Kulkarni,M,34,ENGINEERING,Engineering Manager,Mumbai,01-23-2023,Bachelor's,99999999,3,34,1,active,sarah.kulkarni1133@company.com,+91-89156-78989
+E1955,MEERA,Wilson,FEMALE,22,operations,Operations Manager,Bengaluru,2024-05-15,Master's,"605,258",4,-,4,Resigned,meera.wilson1955@company.com,+91-89208-82663
+E1436,Emma,nair,MALE,36,Operations,Operations Analyst,Delhi,11-02-2023,Master's,553706,2,NA,3,Resign,emma.nair1436@company.com,+91-87339-48771
+E1253,Divya,Brown,M,43,hr,HR Executive,Delhi,29 Sep 2012,Bachelor's,INR 774741,4,22,4,Act,divya.brown1253@company.com,7321874033
+E1862,Arjun,Patel,f,47,Finance,Accountant,Bengaluru,2015-06-21,Bachelor's,"881,302",4,6,4,Act,arjun.patel1862@company.com,8256280955
+E1557,Divya,Sharma,m,47,Marketing,Marketing Manager,Bengaluru,04 Sep 2020,Master's,INR 936507,4,43,2,active,divya.sharma1557@company.com,7306036320
+E1264,Sneha,Mehta,M,52,FINANCE,Financial Analyst,Bengaluru,03/10/2011,Master's,"₹1,114,306",Three,-,2,Act,sneha.mehta1264@company.com,92976 81935
+E1071,Aarav,joshi,m,,ENGINEERING,Software Engineer,Hyderabad,01 Sep 2011,Master's,"1,278,241",3,43,0,ACTIVE,aarav.joshi1071@company.com,9595334128
+E1273,Vikram,kulkarni,female,25,Operations,Operations Associate,Hyderabad,2023-03-16,Bachelor's,539699,Two,39,9,Act,vikram.kulkarni1273@company.com,7320571770
+E1113,Jessica,Singh,F,43,Engg,Engineering Manager,Mumbai,12-01-2010,Bachelor's,"2,098,047",3,47,0,Act,jessica.singh1113@company.com,70111 64436
+E1328, AARAV ,Reddy,F,20,hr,HR Executive,Bengaluru,12/07/2023,High School,620098,4,29,3,Act,aarav.reddy1328@company.com,7997469131
+E1116,John,nair,MALE,41,finance,Financial Analyst,Pune,16/06/2018,Master's,,4,37,5,Active,john.nair1116@company.com,7019278784
+E1324,Karan,patel,M,NA,H.R.,Recruiter,Delhi,28/06/2014,Master's,INR 698604,4,12,5,Act,karan.patel1324@company.com,9371682851
+E1375,John,Singh,MALE,55,engineering,QA Engineer,Bengaluru,09/01/2013,Bachelor's,"1,412,734",2,24,1,ACTIVE,john.singh1375@company.com,+91-80898-98886
+E1719,Meera,Brown,Other,46,engineering,Engineering Manager,Delhi,13/07/2010,High School,1848411,4,32,6,Active,meera.brown1719@company.com,9424386395
+E1474, SARAH ,Johnson,M,43,hr,Recruiter,-,03/08/2016,Bachelor's,INR 770710,4,12,1,Active,sarah.johnson1474@company.com,+91-89696-94230
+E1678,Nikhil,Gupta,Female,43,Marketing,Content Strategist,Hyderabad,13 Dec 2012,Master's,INR 967313,3,17,6,ACTIVE,nikhil.gupta1678@company.com,+91 8403958934
+E1709,Arjun,Sharma,MALE,36,OPERATIONS,Operations Associate,Hyderabad,30 Oct 2020,Bachelor's,INR 611914,,26,0,TERMINATED,arjun.sharma1709@company.com,8990759644
+E1835,Emily,Wilson,Male,50, Engineering ,DevOps Engineer,Hyderabad,29 Oct 2017,High School,"1,176,276",2,27,11,ACTIVE,emily.wilson1835@company.com,8139794784
+E1762,Daniel,Gupta,f,37,Ops,Operations Manager,Mumbai,2020-08-21,Master's,INR 808886,4,27,,Active,daniel.gupta1762@company.com,7199676248
+E1413,LAURA,Bose,Other,NA,h.r.,HR Manager,Chennai,24 Aug 2020,Bachelor's,"₹874,824",null,21,4,ACTIVE,laura.bose1413@company.com,7342178745
+E1542, DAVID ,Smith,M,45,Ops,Operations Manager,Hyderabad,29/04/2023,Master's,"₹751,153",4,33,5,ACTIVE,david.smith1542@company.com,7456741885
+E1681,Daniel,Sharma,Non-binary,40,sales,Sales Manager,Chennai,28 Sep 2021,Bachelor's,1006129,3,36,5,Active,daniel.sharma1681@company.com,80776 22299
+E1526,Riya,Brown,Male,36,H.R.,Recruiter,Mumbai,08-22-2012,Master's,841166,3,42,15,Act,riya.brown1526@company.com,
+E1661, ROHAN ,Reddy,FEMALE,26,engineering,Software Engineer,Mumbai,07-20-2018,null,"1,163,046",5,42,7,Resign,rohan.reddy1661@company.com,7459251679
+E1279,Vikram,Wilson,m,26,Finance,Accountant,Pune,2031-05-14,Bachelor's,771393,4,33,9,Act,vikram.wilson1279@company.com,7989428724
+E1273,VIKRAM,kulkarni,female,25,operations,Operations Associate,Hyderabad,2023-03-16,Bachelor's,539699,Two,39,9,Act,vikram.kulkarni1273@company.com,7320571770
+E1702,Anjali,Bose,F,45,hr,HR Executive,Bengaluru,08-02-2011,Bachelor's,"896,274",2,35,9,resigned,anjali.bose1702@company.com,8052796523
+E1003,John,smith,Male,57,finance,Financial Analyst,Bengaluru,01-07-2011,High School,"1,105,643",4,35,14,terminated,john.smith1003@company.com,7389597483
+E1230,Anjali,Johnson,f,34,Mktg,Marketing Manager,Pune,-,Master's,1361234,Four,null,6,active,anjali.johnson1230@company.com,8984519129
+E1512,Vikram,Verma,M,32,FINANCE,Financial Analyst,Delhi,26 Apr 2015,Master's,919611,3,20,9,Active,vikram.verma1512@company.com,7888814668
+E1819,Divya,Reddy,Non-binary,32,Engineering,QA Engineer,Bengaluru,2022-08-17,High School,INR 998691,10,23,6,active,divya.reddy1819@company.com,7896225541
+E1877,Emily,Smith,f,,Mktg,Marketing Manager,Pune,15 Jul 2014,Bachelor's,INR 1204562,Four,42,3,ACTIVE,emily.smith1877@company.com,90410 48159
+E1925,Sanjay,gupta,male,39,Sales,Account Manager,Bengaluru,04-10-2022,Bachelor's,"₹974,553",4,27,11,Act,sanjay.gupta1925@company.com,8803037531
+E1871,Neha,Mehta,FEMALE,35,Finance,Finance Manager,Pune,08 Jul 2024,Bachelor's,null,3,16,6,ACTIVE,neha.mehta1871@company.com,8062611917
+E1200,Emily,Bose,m,27,Marketing,Marketing Executive,Chennai,03 Feb 2019,Bachelor's,"757,064",4,26,5,ACTIVE,emily.bose1200@company.com,+91 9792899040
+E1372,Nikhil,rao,null,38,Human Resources,HR Executive,Delhi,09/02/2013,,INR 852368,3,13,5,active,nikhil.rao1372@company.com,7283095289
+E1927,Nikhil,Kapoor,F,N/A,Ops,Operations Associate,Pune,09-04-2012,Bachelor's,INR 805827,2,39,0,Active,nikhil.kapoor1927@company.com,7917499777
+E1789,Karan,Verma,female,29,Marketing,Marketing Manager,Delhi,11-02-2023,High School,"855,245",4,34,5,Active,karan.verma1789@company.com,7815696406
+E1438,Daniel,Kapoor,F,-,Engineering,DevOps Engineer,Hyderabad,07-29-2019,NA,"₹973,953",4,28,6,Act,daniel.kapoor1438@company.com,+91 9041096857
+E1663,Isha,Sharma,F,26,HR,Recruiter,Delhi,01-24-2018,PhD,INR 804726,3,26,8,Active,isha.sharma1663@company.com,9562054158
+E1066,Rahul,Nair,m,50,marketing,Content Strategist,Mumbai,2018-02-09,Master's,INR 849571,3,0,9,Act,rahul.nair1066@company.com,8536175234
+E1308,Nikhil,Reddy,FEMALE,54,marketing,Marketing Executive,Delhi,21/09/2011,Bachelor's,INR 1077483,2,40,6,Active,nikhil.reddy1308@company.com,9225388304
+E1041, RAHUL ,Johnson,MALE,39,Fin,Financial Analyst,Delhi,09 Sep 2024,Master's,INR 649296,4,43,11,ACTIVE,rahul.johnson1041@company.com,7519571454
+E1597,Priya,Rao,MALE,49,Engg,DevOps Engineer,Mumbai,09-13-2016,PhD,"₹1,441,536",4,22,6,ACTIVE,priya.rao1597@company.com,95182 11581
+E1802,Aarav,Desai,f,N/A,ENGINEERING,Engineering Manager,Delhi,25/02/2022,Master's,NA,3,27,,Act,aarav.desai1802@company.com,7987022618
+E1818, RIYA ,Kapoor,Non-binary,NA,Engineering,QA Engineer,Chennai,24/11/2016,Bachelor's,"1,297,232",2,,10,active,riya.kapoor1818@company.com,+91-92726-24870
+E1976,Kavya,Johnson,m,40,FINANCE,Finance Manager,-,06/02/2022,High School,"1,043,026",2,18,0,Resign,kavya.johnson1976@company.com,7892986397
+E1755,Michael,Mehta,FEMALE,53,Marketing,Marketing Manager,Hyderabad,2015-12-26,Master's,"₹1,213,235",3,47,2,active,michael.mehta1755@company.com,+91 9982429581
+E1703,Riya,Singh,NA,41,operations,Operations Manager,Bengaluru,2018-08-14,High School,"806,741",3,46,1,resigned,riya.singh1703@company.com,9369893837
+E1874,Sarah,sharma,M,25,finance,Accountant,Mumbai,29/03/2020,High School,811404,Three,58,11,Act,sarah.sharma1874@company.com,7188290832
+E1610,Rahul,Taylor,m,24,finance,Financial Analyst,Bengaluru,2021-05-27,Master's,792484,2,7,0,Act,rahul.taylor1610@company.com,79109 68294
+E1274,Aarav,Nair,M,40,Engineering,Senior Software Engineer,Pune,04-29-2013,Bachelor's,1644028,NA,53,0,TERMINATED,aarav.nair1274@company.com,94570 70731
+E1752,Daniel,Kapoor,FEMALE,31,Sales,Sales Manager,Chennai,16/03/2019,,INR 951622,3,36,0,Active,daniel.kapoor1752@company.com,+91 7355732005
+E1680,Riya,Iyer,female,45,Fin,Accountant,Mumbai,2012-06-11,Bachelor's,,4,20,6,resigned,riya.iyer1680@company.com,+91-91726-15578
+E1694,Arjun,Bose,FEMALE,49,SALES,Sales Executive,Chennai,08-19-2019,Bachelor's,"₹747,413",3,39,8,active,arjun.bose1694@company.com,7694946670
+E1956,Amit,Kulkarni,m,28,Ops,Operations Analyst,Mumbai,11-25-2022,Master's,INR 469173,4,22,5,Act,amit.kulkarni1956@company.com,9741785792
+E1178,Emma,Taylor,F,33,Ops,Operations Manager,Chennai,04 Aug 2016,Bachelor's,863883,2,34,8,active,emma.taylor1178@company.com,8157729316
+E1301,Nikhil,Wilson,FEMALE,41,Sales ,Sales Manager,Bengaluru,15 Nov 2019,Master's,1170957,4,29,6,Resign,nikhil.wilson1301@company.com,9659730679
+E1038,Isha,Verma,m,44,Operations,Operations Associate,Pune,30 Oct 2011,,754736,2,10,2,ACTIVE,isha.verma1038@company.com,8785091688
+E1354,Isha,Rao,M,42,Ops,Operations Analyst,Chennai,07/08/2018,Master's,"₹627,632",4,40,8,Active,isha.rao1354@company.com,9808843918
+E1203,Michael,Johnson,Female,53,Ops,Operations Associate,Mumbai,02 Jul 2010,Master's,INR 822621,4,40,2,ACTIVE,michael.johnson1203@company.com,+91 7205522342
+E1707,Meera,Reddy,MALE,40,marketing,Content Strategist,Bengaluru,12/09/2016,Bachelor's,"₹830,645",3,31,3,active,meera.reddy1707@company.com,7828742515
+E1237,Emma,Desai,-,42,operations,Operations Manager,Delhi,20 Dec 2023,Bachelor's,"₹763,199",3,24,9,Resign,emma.desai1237@company.com,99606 19389
+E1150,Jessica,Bose,FEMALE,23,Marketing,Marketing Executive,Chennai,20 Nov 2021,Bachelor's,700587,4,28,11,Resigned,jessica.bose1150@company.com,86070 33224
+E1732,Kavya,Desai,female,-,sales,Sales Executive,Delhi,08 Aug 2016,Master's,INR 869773,5,24,7,active,kavya.desai1732@company.com,7414441383
+E1448, LAURA ,Kapoor,f,39, Engineering ,Software Engineer,Mumbai,2014-09-29,Master's,"₹1,478,405",null,,5,Active,laura.kapoor1448@company.com,+91-89039-99554
+E1218,Priya,Kapoor,male,47,sales,Account Manager,Pune,26/06/2014,Master's,1033350,2,28,NA,active,priya.kapoor1218@company.com,+91 7247863505
+E1730,Meera,Desai,M,33,MARKETING,Marketing Manager,Chennai,12/07/2021,Bachelor's,"910,450",5,33,0,Active,meera.desai1730@company.com,9636219431
+E1958,Daniel,iyer,FEMALE,51, Engineering ,Senior Software Engineer,Bengaluru,29 Sep 2015,Bachelor's,"1,637,955",4,34,,active,daniel.iyer1958@company.com,8003648508
+E1790, KAVYA ,Singh,M,44, Engineering ,DevOps Engineer,Delhi,28 Dec 2012,Master's,INR 1256771,4,27,3,Act,kavya.singh1790@company.com,9530915642
+E1660,Emily,Sharma,m,22,Sales,Sales Manager,Chennai,13 Oct 2021,Master's,INR 889130,3,30,,Active,emily.sharma1660@company.com,+91 9742583951
+E1488,Karan,Nair,male,42,Ops,Operations Manager,Pune,2017-02-07,Bachelor's,"1,006,839",4,20,0,Resigned,karan.nair1488@company.com,7362488467
+E1303,Karan,Kapoor,male,44,Human Resources,HR Executive,Mumbai,2013-09-03,High School,"₹739,133",NA,36,5,Resign,karan.kapoor1303@company.com,92748 86492
+E1994, SANJAY ,Iyer,Male,33,hr,HR Executive,Mumbai,10 Jun 2012,Master's,818896,5,51,3,active,sanjay.iyer1994@company.com,7100569793
+E1989,Vikram,Sharma,Female,45,Fin,Financial Analyst,Delhi,12-18-2023,Master's,null,3,26,7,active,vikram.sharma1989@company.com,7583691174
+E1724,Sarah,Gupta,f,27,sales,Sales Executive,Pune,2021-06-02,Bachelor's,INR 720954,5,37,1,Act,sarah.gupta1724@company.com,8722610973
+E1997,Rahul,Desai,male,29,OPERATIONS,Operations Manager,Pune,2020-02-23,Bachelor's,"₹916,947",3,24,0,Active,rahul.desai1997@company.com,+91-98925-78719
+E1389,James,Rao,FEMALE,NA,Mktg,Marketing Executive,Hyderabad,2014-09-13,Bachelor's,"963,140",5,41,4,active,james.rao1389@company.com,99873 46007
+E1479, NIKHIL ,Gupta,MALE,34,FINANCE,Financial Analyst,Chennai,2024-09-05,Bachelor's,778199,3,28,13,Active,nikhil.gupta1479@company.com,86674 35290
+E1500,Emily,Joshi,Other,45,finance,Finance Manager,Mumbai,31/08/2012,Bachelor's,"₹1,506,372",2,49,6,active,emily.joshi1500@company.com,7331938019
+E1423,Amit,Bose,other,24,Human Resources,HR Executive,Chennai,20/12/2022,Master's,N/A,3,28,8,Act,amit.bose1423@company.com,N/A
+E1388,Karan,Mehta,F,34,hr,Recruiter,Hyderabad,17/10/2012,Master's,900697,3,26,7,active,karan.mehta1388@company.com,9320792155
+E1581,John,Gupta,male,24,hr,HR Executive,Delhi,01-06-2023,Bachelor's,568066,2,32,5,ACTIVE,john.gupta1581@company.com,9523762955
+E1391,David,Iyer,FEMALE,27,Mktg,Marketing Manager,Hyderabad,02 Mar 2019,NA,1169856,3,21,5,active,david.iyer1391@company.com,8291435127
+E1816,Sanjay,Mehta,M,26,hr,Recruiter,Hyderabad,30 Jul 2023,High School,"₹660,878",4,50,10,Act,sanjay.mehta1816@company.com,+91 9873580791
+E1353,Emily,Johnson,null,45,Human Resources,Recruiter,Chennai,20 Feb 2020,Bachelor's,664640,5,28,3,resigned,emily.johnson1353@company.com,8878665571
+E1194,Rahul,Verma,FEMALE,45,marketing,Marketing Executive,Hyderabad,14/06/2021,PhD,786910,3,22,7,Act,rahul.verma1194@company.com,8189476972
+E1236,David,Johnson,f,28,SALES,Sales Executive,Delhi,2015-01-27,Bachelor's,869310,2,18,7,ACTIVE,david.johnson1236@company.com,9931096152
+E1777,Sarah,Johnson,m,45,FINANCE,Finance Manager,Chennai,2012-06-16,Bachelor's,"1,543,822",4,32,6,Act,sarah.johnson1777@company.com,99308 51423
+E1900,David,Verma,female,30,HR,HR Executive,Chennai,02/10/2013,Bachelor's,"₹759,112",,29,3,ACTIVE,david.verma1900@company.com,
+E1481,Sanjay,Desai,MALE,NA, Engineering ,Senior Software Engineer,Bengaluru,09-15-2023,Master's,INR 1048256,3,31,4,Resigned,sanjay.desai1481@company.com,7154541066
+E1056,Manish,Sharma,m,36,Operations,Operations Manager,Bengaluru,2023-10-02,High School,"₹690,634",3,36,6,Active,manish.sharma1056@company.com,91601 72824
+E1117,Amit,Mehta,,45,FINANCE,Financial Analyst,Bengaluru,2022-08-07,Master's,"842,931",5,17,0,ACTIVE,amit.mehta1117@company.com,+91-93476-46692
+E1097,Emma,Kulkarni,Female,40, Engineering ,DevOps Engineer,Delhi,13 Oct 2024,,INR 991477,3,24,9,Resign,emma.kulkarni1097@company.com,8376884793
+E1142,Sarah,Iyer,Female,43,operations,Operations Manager,Hyderabad,09-19-2019,Bachelor's,943791,5,34,9,TERMINATED,sarah.iyer1142@company.com,70589 74785
+E1753,Arjun,Gupta,f,46,Sales ,Sales Executive,Delhi,23/03/2014,Master's,"₹844,450",5,17,N/A,Active,arjun.gupta1753@company.com,8589453031
+E1497,John,Johnson,Male,32,engineering,QA Engineer,Hyderabad,2016-04-01,Bachelor's,INR 1399271,3,30,6,active,john.johnson1497@company.com,-
+E1587, RAHUL ,Singh,female,43,Mktg,Content Strategist,Bengaluru,2014-08-24,Bachelor's,993936,3,19,6,Active,rahul.singh1587@company.com,+91-80104-73769
+E1604,Sneha,Nair,Male,32,finance,Financial Analyst,Mumbai,18 Feb 2014,Bachelor's,INR 1106054,4,28,13,Active,sneha.nair1604@company.com,+91 8605729859
+E1747,Emily,Kapoor,female,28,Fin,Finance Manager,Bengaluru,2022-12-03,PhD,"1,013,455",2,,10,Act,emily.kapoor1747@company.com,+91-97814-96084
+E1121,David,Nair,F,54,Human Resources,Recruiter,Bengaluru,2014-05-06,Bachelor's,811991,4,48,,ACTIVE,david.nair1121@company.com,7033460517
+E1794,Nikhil,Brown,f,42,HR,HR Executive,Chennai,2018-02-04,Bachelor's,"733,363",4,9,7,Resigned,nikhil.brown1794@company.com,74060 63731
+E1780,Priya,Singh,F,28,Operations,Operations Analyst,Pune,2015-11-13,Master's,684912,5,46,4,active,priya.singh1780@company.com,8415566477
+E1611,Pooja,Rao,M,25,ENGINEERING,DevOps Engineer,Pune,22/10/2023,Master's,"₹1,101,947",5,8,4,ACTIVE,pooja.rao1611@company.com,74618 64970
+E1063,Sneha,Reddy,Female,38,Operations,Operations Associate,Chennai,2031-05-14,High School,INR 592131,4,12,8,terminated,sneha.reddy1063@company.com,8533683467
+E1710, MANISH ,Singh,F,40,finance,Finance Manager,Hyderabad,09-19-2022,High School,INR 1181898,null,43,6,Resigned,manish.singh1710@company.com,99532 54045
+E1454,Pooja,Wilson,M,32,FINANCE,Finance Manager,Mumbai,27/04/2024,Master's,"₹1,072,892",3,22,3,ACTIVE,pooja.wilson1454@company.com,7494959759
+E1516,Meera,Sharma,Female,42,Fin,Finance Manager,Hyderabad,01-21-2018,Bachelor's,"₹1,247,388",Four,36,7,Active,meera.sharma1516@company.com,+91-91736-87317
+E1224,Emma,Desai,Male,49,Ops,Operations Associate,Delhi,07-04-2017,Bachelor's,683865,3,35,7,Act,emma.desai1224@company.com,+91-86770-30616
+E1222,Divya,Bose,Male,41,H.R.,HR Executive,Pune,06 Jan 2023,High School,"663,477",4,24,10,ACTIVE,divya.bose1222@company.com,+91 7070836186
+E1859,Jessica,Singh,M,34,OPERATIONS,Operations Analyst,Chennai,11-22-2021,High School,"₹650,246",4,13,4,ACTIVE,jessica.singh1859@company.com,+91-92003-14553
+E1466,Rahul,Bose,M,49,Sales ,Account Manager,Bengaluru,2012-05-31,Bachelor's,INR 1248727,5,22,3,active,rahul.bose1466@company.com,+91 9012822007
+E1053, NEHA ,Taylor,Male,23,MARKETING,Content Strategist,Hyderabad,11/10/2023,Bachelor's,654511,3,43,0,active,neha.taylor1053@company.com,7249290349
+E1486,Karan,Nair,Male,48,Engineering,Engineering Manager,Chennai,2012-08-17,High School,"₹1,654,276",3,N/A,3,active,karan.nair1486@company.com,9268396769
+E1979, KARAN ,Iyer,f,44,Marketing,Content Strategist,Delhi,2013-11-21,Master's,INR 909660,2,25,2,active,karan.iyer1979@company.com,8294827050
+E1716,James,Mehta,M,27,SALES,Sales Executive,Bengaluru,2019-09-30,PhD,"₹762,272",3,21,7,active,james.mehta1716@company.com,7708555015
+E1156,Michael,Kulkarni,Male,25,FINANCE,Finance Manager,Bengaluru,09/12/2020,Bachelor's,INR 1239212,5,36,6,Resign,michael.kulkarni1156@company.com,88899 94696
+E1714,Daniel,Bose,m,,operations,Operations Manager,Mumbai,09/02/2010,Master's,"1,065,124",4,37,0,Resigned,daniel.bose1714@company.com,+91-99390-76122
+E1690, EMMA ,Sharma,F,40,Human Resources,Recruiter,Pune,N/A,Bachelor's,"₹669,048",2,34,5,Act,emma.sharma1690@company.com,+91 8041715626
+E1249,Laura,desai,male,33,Operations,Operations Manager,Delhi,,Bachelor's,"₹1,052,426",4,57,8,ACTIVE,laura.desai1249@company.com,-
+E1442,Sanjay,Taylor,female,27,HR,Recruiter,Bengaluru,09-07-2018,Bachelor's,755958,4,21,7,Active,sanjay.taylor1442@company.com,+91-85658-11837
+E1914,Neha,Verma,F,37,finance,Financial Analyst,Pune,21 May 2021,PhD,INR 734112,4,19,3,TERMINATED,neha.verma1914@company.com,7822358003
+E1118,Vikram,Gupta,Male,33,sales,Account Manager,Mumbai,08-22-2012,High School,1178116,5,33,9,Act,vikram.gupta1118@company.com,7841622802
+E1844,Aarav,bose,m,29,SALES,Account Manager,Bengaluru,2021-03-15,Master's,INR 908272,5,30,0,Active,aarav.bose1844@company.com,7774216673
+E1733,Anjali,Taylor,F,49,hr,HR Manager,Chennai,01 Sep 2016,Master's,990755,5,36,0,ACTIVE,anjali.taylor1733@company.com,+91-70148-11264
+E1292, AMIT ,Patel,M,37,MARKETING,Marketing Executive,Hyderabad,05 Aug 2023,Bachelor's,"₹600,059",Five,25,4,active,amit.patel1292@company.com,7152230936
+E1382,Kavya,Smith,F,30,Operations,Operations Analyst,Hyderabad,2023-07-27,Bachelor's,"613,601",4,38,10,Act,kavya.smith1382@company.com,8548056191
+E1644,Rahul,singh,M,47,OPERATIONS,Operations Manager,Pune,07-08-2012,Bachelor's,"952,222",3,18,0,Terminated,rahul.singh1644@company.com,7627070668
+E1201,Neha,Sharma,MALE,56,Marketing,Marketing Executive,Delhi,07/02/2011,Bachelor's,INR 1021047,NA,14,5,Active,neha.sharma1201@company.com,8534188208
+E1769,David,Reddy,m,N/A,Ops,Operations Manager,Mumbai,2010-04-02,-,1167837,3,12,8,Act,david.reddy1769@company.com,8258023198
+E1973, ANJALI ,Joshi,f,41,Sales ,Sales Manager,Hyderabad,04-11-2014,Bachelor's,1188812,3,34,7,Active,anjali.joshi1973@company.com,7906496495
+E1506,Isha,nair,F,38,finance,Financial Analyst,Pune,09 Jan 2023,,"821,026",4,42,7,Act,isha.nair1506@company.com,9007759746
+E1822,Pooja,Bose,FEMALE,null,sales,Sales Manager,Pune,02 Aug 2017,Bachelor's,1072404,4,54,7,active,pooja.bose1822@company.com,8210270826
+E1861,NEHA,Rao,F,32,marketing,Marketing Executive,Chennai,04/10/2024,Bachelor's,"₹721,546",4,45,5,Terminated,neha.rao1861@company.com,+91 8482812308
+E1341,Pooja,Wilson,M,47,Marketing,Marketing Manager,Delhi,03 Jul 2018,Bachelor's,1128905,3,37,3,Active,pooja.wilson1341@company.com,+91 8855926392
+E1155,Michael,Brown,FEMALE,35,SALES,Sales Executive,Delhi,2018-06-17,PhD,INR 694340,4,33,6,active,michael.brown1155@company.com,89951 44056
+E1926,Laura,Johnson,Male,47,Human Resources,Recruiter,Pune,30/03/2013,High School,INR 691671,4,6,NA,active,laura.johnson1926@company.com,+91-94796-34416
+E1601,Daniel,Iyer,NA,39,Engineering,DevOps Engineer,Bengaluru,18 Nov 2015,Bachelor's,1320337,5,20,6,active,daniel.iyer1601@company.com,+91-79604-45781
+E1784,James,Rao,f,46,ENGINEERING,Engineering Manager,Pune,2021-02-19,Bachelor's,"1,531,575",3,23,null,active,james.rao1784@company.com,8383066835
+E1846,Sarah,Taylor,F,44,sales,Sales Executive,Pune,20 Jun 2021,Bachelor's,INR 659518,4,35,6,Act,sarah.taylor1846@company.com,8804821898
+E1323,Sanjay,Verma,male,55,Mktg,Marketing Manager,Chennai,01 Oct 2010,Bachelor's,1336609,Three,30,4,Active,sanjay.verma1323@company.com,88262 12129
+E1650, KARAN ,Taylor,M,31,Engineering,Software Engineer,Pune,04-02-2015,Master's,"1,286,852",5,44,4,Active,karan.taylor1650@company.com,8631076623
+E1631,Priya,Singh,m,37,HR,Recruiter,Chennai,03-17-2017,High School,"₹710,148",3,34,5,Active,priya.singh1631@company.com,+91-98143-18240
+E1083,Karan,Wilson,MALE,46,Engg,Senior Software Engineer,Delhi,17/06/2016,Master's,INR 1391472,4,34,18,Act,karan.wilson1083@company.com,96442 12715
+E1628, KARAN ,Rao,Male,36,Sales ,Sales Manager,Hyderabad,07/04/2022,High School,"866,007",3,27,3,ACTIVE,karan.rao1628@company.com,9182838116
+E1465,Priya,nair,f,25,MARKETING,Marketing Executive,Chennai,2021-12-23,Master's,"798,820",4,24,4,Act,priya.nair1465@company.com,9115632810
+E1595,Rahul,Joshi,Female,35,sales,Account Manager,Hyderabad,12/09/2021,Master's,"868,955",4,53,5,ACTIVE,rahul.joshi1595@company.com,9538663977
+E1648,Sanjay,Sharma,m,35,sales,Account Manager,Bengaluru,19/08/2020,Bachelor's,"962,752",5,51,5,Resigned,sanjay.sharma1648@company.com,8667414897
+E1334,Divya,Wilson,Male,47,HR,HR Manager,Bengaluru,2011-08-24,Bachelor's,"₹1,174,812",3,41,3,Active,divya.wilson1334@company.com,+91-93590-82251
+E1011,Rohan,patel,Female,33,Sales,Sales Manager,Pune,29 Oct 2021,Bachelor's,INR 929654,4,32,3,resigned,rohan.patel1011@company.com,+91-71980-50949
+E1471,Priya,Iyer,M,35,finance,Finance Manager,Delhi,2023-10-09,Master's,1009918,3,10,null,Active,priya.iyer1471@company.com,+91 9753076521
+E1033,James,Wilson,FEMALE,50,H.R.,HR Executive,Bengaluru,04 Nov 2017,Master's,725526,3,17,6,Act,james.wilson1033@company.com,7542570963
+E1619,Priya,Rao,M,19,Engineering,Engineering Manager,Mumbai,15 Jun 2024,Bachelor's,1365148,10,23,7,Active,priya.rao1619@company.com,+91-96574-26054
+E1944,Emma,wilson,Female,42,Engineering,DevOps Engineer,Hyderabad,07/03/2010,Master's,"₹1,554,518",3,,14,ACTIVE,emma.wilson1944@company.com,9734779383
+E1383,John,Singh,female,31, Engineering ,Engineering Manager,Delhi,03 Jun 2023,Bachelor's,1334395,3,30,0,resigned,john.singh1383@company.com,+91 8699394978
+E1653,David,Johnson,Other,45,engineering,QA Engineer,Hyderabad,2019-09-16,Master's,"1,287,372",5,20,11,active,david.johnson1653@company.com,7116878141
+E1599,Rahul,Verma,male,40,FINANCE,Financial Analyst,Chennai,02 Dec 2013,Bachelor's,"₹974,451",4,,4,active,rahul.verma1599@company.com,7697487812
+E1969,David,sharma,FEMALE,20,HR,HR Manager,Pune,03 Sep 2024,PhD,"₹769,768",4,,1,Act,david.sharma1969@company.com,9714420035
+E1985,Amit,Rao,Male,25,Ops,Operations Analyst,Hyderabad,20/01/2020,,"₹608,746",3,42,7,Active,amit.rao1985@company.com,9249863383
+E1379,Riya,Rao,male,31,operations,Operations Analyst,Chennai,07/10/2020,Bachelor's,"₹553,955",3,14,0,Active,riya.rao1379@company.com,7922072026
+E1090,Meera,Brown,FEMALE,28,ENGINEERING,DevOps Engineer,Delhi,03-14-2016,Master's,"1,190,401",3,36,11,Active,meera.brown1090@company.com,8346095396
+E1214,Isha,Reddy,Female,35,SALES,Sales Executive,Hyderabad,2031-05-14,Master's,"₹920,950",4,24,9,TERMINATED,isha.reddy1214@company.com,7814194611
+E1902,Laura,Iyer,MALE,28,ENGINEERING,Senior Software Engineer,Chennai,27 May 2017,Master's,"₹1,124,218",3,56,12,active,laura.iyer1902@company.com,null
+E1134,Emily,Singh,FEMALE,23,OPERATIONS,Operations Manager,Chennai,01-01-2023,Master's,"664,338",3,34,8,Act,emily.singh1134@company.com,+91 7008911581
+E1347,Laura,Taylor,f,26,FINANCE,Finance Manager,Mumbai,11/01/2018,Bachelor's,INR 1057035,4,54,6,Active,laura.taylor1347@company.com,+91-89733-80990
+E1677,Sneha,Gupta,Female,45,Marketing,Marketing Manager,Bengaluru,13 Dec 2022,Bachelor's,"₹940,487",Two,38,3,Active,sneha.gupta1677@company.com,-
+E1008,Rahul,Kulkarni,Female,55,Engg,Engineering Manager,Hyderabad,2010-11-16,Master's,"₹1,972,239",Four,26,7,Act,rahul.kulkarni1008@company.com,84027 65467
+E1665,Meera,Singh,MALE,29,FINANCE,Accountant,Hyderabad,01-12-2019,Bachelor's,"1,013,150",5,30,4,Act,meera.singh1665@company.com,9757757584
+E1321,Nikhil,Bose,female,38,MARKETING,Marketing Manager,Chennai,2019-12-21,Bachelor's,INR 1150448,Three,31,10,terminated,nikhil.bose1321@company.com,7659115959
+E1840,Emily,Johnson,M,29,finance,Financial Analyst,Hyderabad,2017-05-11,Bachelor's,1026862,4,26,0,Active,emily.johnson1840@company.com,9418116949
+E1188,James,Patel,female,42,Sales,Sales Manager,Mumbai,12-14-2016,Bachelor's,"₹1,217,234",2,21,2,Resigned,james.patel1188@company.com,+91-75535-48056
+E1553,Riya,Desai,male,27,Sales ,Account Manager,Pune,29 Jan 2024,Master's,888103,4,0,7,TERMINATED,riya.desai1553@company.com,8549091565
+E1305,Jessica,Rao,,34,Operations,Operations Manager,Hyderabad,2024-08-14,Bachelor's,"701,473",3,34,9,active,jessica.rao1305@company.com,93034 15436
+E1032, RAHUL ,Sharma,Female,25,SALES,Sales Manager,Mumbai,28 Jun 2019,Master's,"₹1,101,768",3,44,9,Active,rahul.sharma1032@company.com,76757 37180
+E1659,Michael,Smith,Male,41,Ops,Operations Associate,Delhi,08/11/2017,PhD,INR 644421,4,28,8,ACTIVE,michael.smith1659@company.com,8050068056
+E1241,Pooja,Sharma,Male,51,Operations,Operations Analyst,Mumbai,08-13-2012,Bachelor's,765452,5,29,9,active,pooja.sharma1241@company.com,+91-75992-68410
+E1782,Arjun,Joshi,f,50,Operations,Operations Manager,Chennai,2015-03-28,Bachelor's,INR 980830,5,NA,-,resigned,arjun.joshi1782@company.com,8467925452
+E1175, EMMA ,Gupta,Female,23,hr,HR Manager,Chennai,2020-08-20,Bachelor's,"₹878,181",4,26,4,active,emma.gupta1175@company.com,7978691041
+E1246,Daniel,Brown,male,38,Engineering,Engineering Manager,Pune,2021-07-04,Master's,"1,413,287",2,-,8,Resign,daniel.brown1246@company.com,7134578434
+E1057, KAVYA ,Kapoor,Other,34,H.R.,HR Executive,Delhi,24 Mar 2016,Bachelor's,"709,911",3,34,0,TERMINATED,kavya.kapoor1057@company.com,8741385002
+E1972,Priya,Kapoor,f,37,Ops,Operations Associate,Delhi,01-12-2017,Bachelor's,"₹795,699",2,20,8,Resigned,priya.kapoor1972@company.com,9118628367
+E1806,Emma,Nair,F,47,HR,HR Executive,Pune,2015-06-26,Master's,INR 824917,3,36,5,Active,emma.nair1806@company.com,9291040321
+E1146,Arjun,Desai,f,42,ENGINEERING,Software Engineer,Delhi,01-18-2011,Bachelor's,"1,475,391",3,22,11,active,arjun.desai1146@company.com,8442256736
+E1091,Aarav,Smith,Male,57,SALES,Sales Executive,Mumbai,07-20-2010,Bachelor's,INR 980052,Four,27,6,ACTIVE,aarav.smith1091@company.com,
+E1393, SARAH ,Kulkarni,MALE,33,marketing,Marketing Executive,Chennai,2010-11-24,Bachelor's,"997,475",4,38,8,Active,sarah.kulkarni1393@company.com,9825429789
+E1311,Vikram,Joshi,M,43,H.R.,HR Manager,Hyderabad,2012-09-10,High School,INR 1109817,4,42,3,ACTIVE,vikram.joshi1311@company.com,9341996589
+E1360,Riya,Kapoor,m,38,finance,Accountant,Bengaluru,16 Oct 2019,High School,"₹906,753",3,19,9,Active,riya.kapoor1360@company.com,8275694350
+E1094,Amit,Taylor,Female,37,SALES,Sales Manager,Bengaluru,10-20-2023,Bachelor's,INR 831029,3,34,12,Resign,amit.taylor1094@company.com,8814518738
+E1745,Sneha,Reddy,MALE,58,engineering,DevOps Engineer,,2010-07-29,Master's,1363628,4,41,3,Active,sneha.reddy1745@company.com,+91 9721096563
+E1805,Rahul,Wilson,m,42,Sales ,Sales Executive,Pune,03-28-2014,Master's,882873,,35,7,Act,rahul.wilson1805@company.com,+91 8354736291
+E1377,Emma,bose,Male,27,Operations,Operations Associate,Hyderabad,14 Oct 2019,Bachelor's,INR 575299,2,1,1,ACTIVE,emma.bose1377@company.com,+91 9839026877
+E1244,Aarav,Kapoor,F,28,HR,HR Executive,Delhi,12-03-2024,Bachelor's,546754,2,27,13,active,aarav.kapoor1244@company.com,9784965007
+E1883,Divya,bose,Female,28,Mktg,Marketing Executive,Bengaluru,08-31-2024,Bachelor's,,2,34,3,ACTIVE,divya.bose1883@company.com,9297642222
+E1088, NIKHIL ,Patel,Male,34,engineering,DevOps Engineer,Mumbai,31/03/2019,Master's,INR 1105805,3,19,7,ACTIVE,nikhil.patel1088@company.com,9635636354
+E1215,Aarav,Singh,F,35,Finance,Financial Analyst,Pune,2010-04-14,N/A,1061008,Two,31,2,ACTIVE,aarav.singh1215@company.com,8187988144
+E1445,Neha,Verma,Female,37,Marketing,Marketing Manager,Bengaluru,2016-04-16,Bachelor's,"1,343,802",2,24,9,Act,neha.verma1445@company.com,7370094305
+E1174,Arjun,verma,MALE,40,H.R.,Recruiter,Bengaluru,05-25-2017,Bachelor's,INR 804847,2,29,7,Active,arjun.verma1174@company.com,+91-90028-93681
+E1426,Arjun,Patel,Male,26,HR,HR Manager,Delhi,07/03/2017,Bachelor's,"911,050",2,14,5,Active,arjun.patel1426@company.com,8840160900
+E1831,Rohan,Bose,MALE,37,Marketing,Marketing Manager,Chennai,18 Jan 2012,Master's,"1,169,692",5,37,3,Act,rohan.bose1831@company.com,7716877453
+E1119,Michael,Singh,MALE,57,finance,Finance Manager,Bengaluru,2010-06-26,Bachelor's,1206598,5,29,11,Act,michael.singh1119@company.com,80197 70267
+E1120,Priya,Patel,female,30,hr,HR Executive,Mumbai,12-09-2024,Bachelor's,597340,4,23,1,active,priya.patel1120@company.com,9174526315
+E1988, ARJUN ,Joshi,male,42,Human Resources,HR Manager,Delhi,2014-02-13,Bachelor's,"1,082,901",3,34,7,Act,arjun.joshi1988@company.com,+91 9120439026
+E1001, ROHAN ,Bose,Male,35,Engineering,DevOps Engineer,Hyderabad,2019-10-24,Master's,INR 1190157,3,29,2,Active,rohan.bose1001@company.com,7763971550
+E1395,Riya,Iyer,f,29,FINANCE,Accountant,Mumbai,29 Oct 2024,PhD,-,3,NA,3,active,riya.iyer1395@company.com,9723462041
+E1402, ARJUN ,Verma,male,24,engineering,Engineering Manager,Delhi,2022-05-31,Master's,"₹1,399,791",3,47,7,ACTIVE,arjun.verma1402@company.com,+91 7996520617
+E1405,James,Brown,Male,21, Engineering ,Senior Software Engineer,Hyderabad,02-23-2023,High School,"₹1,184,160",2,58,5,Resigned,james.brown1405@company.com,8199190643
+E1664,Emma,Taylor,MALE,32,SALES,Account Manager,Bengaluru,16 Oct 2024,Bachelor's,935554,5,29,0,Resign,emma.taylor1664@company.com,null
+E1959,Daniel,Singh,m,49,OPERATIONS,Operations Associate,Mumbai,2015-09-25,High School,"₹635,701",4,35,2,active,daniel.singh1959@company.com,9137486221
+E1163,Neha,Smith,Male,150,HR,HR Manager,Mumbai,13 Mar 2017,Master's,INR 1040068,3,26,0,ACTIVE,neha.smith1163@company.com,79561 85196
+E1115, RAHUL ,Kulkarni,FEMALE,40,Ops,Operations Analyst,Pune,2015-07-30,NA,701835,4,34,7,Act,rahul.kulkarni1115@company.com,73471 86239
+E1151,Karan,Gupta,Male,33,Marketing,Content Strategist,Delhi,28 Nov 2024,Master's,INR 708242,3,13,3,Active,karan.gupta1151@company.com,84326 51711
+E1633,Emily,Joshi,Male,39,Operations,Operations Manager,Bengaluru,07-12-2015,Bachelor's,986568,4,48,0,Active,emily.joshi1633@company.com,9867443902
+E1913,Kavya,Bose,Female,40,Engg,Engineering Manager,Bengaluru,05-03-2023,Bachelor's,"₹1,299,910",3,19,4,Act,kavya.bose1913@company.com,+91 8414198921
+E1781,Priya,Patel,female,47,H.R.,HR Manager,Bengaluru,23 Feb 2010,NA,INR 1337258,2,37,11,active,priya.patel1781@company.com,null
+E1369,Jessica,Taylor,Female,39,operations,Operations Analyst,Delhi,03-31-2017,Bachelor's,"₹691,319",3,34,7,Act,jessica.taylor1369@company.com,8561078103
+E1544,Rohan,Taylor,FEMALE,36,Operations,Operations Analyst,Chennai,2020-03-12,PhD,INR 581970,3,28,5,Active,rohan.taylor1544@company.com,+91-75490-17620
+E1478,Vikram,Johnson,male,46,ENGINEERING,Engineering Manager,Mumbai,06-14-2022,Bachelor's,INR 1553462,5,36,4,Act,vikram.johnson1478@company.com,7354830723
+E1533,Riya,joshi,MALE,43,Marketing,Marketing Manager,Delhi,06/04/2019,Bachelor's,"₹1,060,464",One,16,3,Act,riya.joshi1533@company.com,98565 42674
+E1626,Rahul,Sharma,male,29,Ops,Operations Analyst,Bengaluru,13/02/2022,Master's,"576,587",3,null,11,active,rahul.sharma1626@company.com,77522 65456
+E1513,Priya,Nair,MALE,N/A,Marketing,Marketing Executive,Chennai,29/11/2011,Master's,null,3,37,7,Resigned,priya.nair1513@company.com,+91-90904-70506
+E1636,Priya,Singh,f,36,MARKETING,Marketing Executive,Delhi,03/11/2015,Master's,"₹902,041",3,45,8,active,priya.singh1636@company.com,8572243434
+E1073,David,Sharma,M,32,ENGINEERING,Engineering Manager,Delhi,05-07-2011,Bachelor's,NA,4,17,0,active,david.sharma1073@company.com,74060 78338
+E1259, DANIEL ,Sharma,M,41,SALES,Sales Executive,Mumbai,05-24-2012,Bachelor's,906390,3,35,5,Active,daniel.sharma1259@company.com,+91 9320282475
+E1625,Sanjay,Verma,M,44,Sales,Sales Executive,Mumbai,06-25-2017,Bachelor's,"798,569",,47,9,active,sanjay.verma1625@company.com,9916521570
+E1908,Amit,Verma,FEMALE,52,Finance,Accountant,Hyderabad,09-19-2012,Bachelor's,INR 1118172,-,33,3,Resigned,amit.verma1908@company.com,9329712535
+E1136,Laura,Patel,MALE,32,Marketing,Marketing Manager,Pune,09-08-2016,Bachelor's,1346672,5,37,N/A,resigned,laura.patel1136@company.com,7010625609
+E1617,Rahul,Sharma,Male,56,Engineering,Senior Software Engineer,Mumbai,02-27-2012,Bachelor's,"₹1,652,794",5,17,2,Act,rahul.sharma1617@company.com,7652920812
+E1993,Jessica,Smith,female,24,finance,Accountant,Bengaluru,28/08/2023,High School,"679,865",3,36,7,active,jessica.smith1993@company.com,9723029713
+E1683,Sarah,Singh,FEMALE,32,Sales ,Sales Executive,Delhi,14 Aug 2016,High School,INR 797044,4,36,13,Active,sarah.singh1683@company.com,8933371533
+E1593,Vikram,Johnson,Male,49,finance,Financial Analyst,Mumbai,19 Jul 2015,Bachelor's,INR 888365,4,41,4,active,vikram.johnson1593@company.com,null
+E1854, AARAV ,nair,female,45,Ops,Operations Associate,Bengaluru,2031-05-14,-,"503,919",-,39,1,resigned,aarav.nair1854@company.com,7883577970
+E1502,Nikhil,Smith,M,51,Finance,Finance Manager,Delhi,22 May 2011,High School,INR 1288806,3,65,1,active,nikhil.smith1502@company.com,7519575858
+E1539,Vikram,Rao,male,43, Engineering ,Software Engineer,Mumbai,2013-08-14,Master's,"₹1,201,087",2,20,8,Active,vikram.rao1539@company.com,9558116946
+E1703,Riya,Singh,NA,41,operations,Operations Manager,Bengaluru,2018-08-14,High School,"806,741",3,46,1,resigned,riya.singh1703@company.com,9369893837
+E1582,Emily,Reddy,Male,41,engineering,DevOps Engineer,Delhi,08/10/2023,Bachelor's,"1,023,089",4,10,8,Act,emily.reddy1582@company.com,9489010804
+E1344,Riya,Mehta,f,46,Sales,Sales Executive,Pune,30 Jan 2020,Bachelor's,INR 703530,4,21,1,resigned,riya.mehta1344@company.com,+91 7871090637
+E1641,RAHUL,Nair,MALE,39,engineering,QA Engineer,Hyderabad,10/01/2013,,1248695,Three,29,10,Active,rahul.nair1641@company.com,8011032345
+E1670, MANISH ,Gupta,Male,54,Ops,Operations Manager,Delhi,13/02/2013,Bachelor's,INR 1027053,4,55,0,resigned,manish.gupta1670@company.com,9048152676
+E1294,Divya,Taylor,MALE,40,Operations,Operations Associate,Chennai,03/04/2011,PhD,"795,763",4,28,8,ACTIVE,divya.taylor1294@company.com,7597640183
+E1365,James,Nair,m,37,ENGINEERING,Senior Software Engineer,Bengaluru,2017-12-06,Bachelor's,1402224,4,41,9,Act,james.nair1365@company.com,7772428926
+E1935,Aarav,Taylor,FEMALE,45,Sales,Sales Manager,Delhi,2018-06-27,High School,"1,124,915",3,23,3,Active,aarav.taylor1935@company.com,+91 8669461275
+E1015,Amit,Johnson,f,32,hr,Recruiter,Hyderabad,27/09/2022,Bachelor's,"₹614,734",2,24,-3,Act,amit.johnson1015@company.com,7754290806
+E1087,Manish,Wilson,FEMALE,NA,Sales ,Sales Manager,Hyderabad,2021-08-01,Bachelor's,1025338,5,24,0,Resigned,manish.wilson1087@company.com,+91-90293-81603
+E1371,Sanjay,verma,f,35,SALES,Account Manager,Bengaluru,04-08-2018,Bachelor's,INR 1032589,NA,18,14,Resign,sanjay.verma1371@company.com,96112 97334
+E1166,Michael,Singh,MALE,33,FINANCE,Accountant,Bengaluru,12 Jul 2019,Bachelor's,INR 897919,4,28,3,active,michael.singh1166@company.com,71294 38160
+E1434,Sarah,Rao,F,40,Ops,Operations Manager,Chennai,29/02/2020,Master's,INR 798190,3,35,6,Resign,sarah.rao1434@company.com,76535 22270
+E1336,Pooja,Kulkarni,Non-binary,33,Human Resources,Recruiter,Bengaluru,05-18-2013,Bachelor's,INR 736220,2,47,9,active,pooja.kulkarni1336@company.com,+91 7739457430
+E1060,Rohan,verma,null,38,Finance,Accountant,Delhi,24 Nov 2021,Master's,INR 773925,4,null,8,Active,rohan.verma1060@company.com,8666667316
+E1355,Sneha,Rao,m,-, Engineering ,Engineering Manager,Chennai,23/01/2022,Bachelor's,INR 1621839,3,33,5,Act,sneha.rao1355@company.com,7494792689
+E1425,Michael,Reddy,FEMALE,49,HR,HR Executive,Chennai,2014-11-28,Master's,0,2,49,6,active,michael.reddy1425@company.com,7112089561
+E1293,Michael,Verma,f,25,Human Resources,HR Executive,Bengaluru,10 Dec 2023,-,"565,246",2,15,12,ACTIVE,michael.verma1293@company.com,9301154639
+E1042,Sneha,Verma,f,32,Fin,Financial Analyst,Delhi,2013-01-09,Master's,"₹1,054,947",3,12,2,ACTIVE,sneha.verma1042@company.com,9078531343
+E1330,Nikhil,Joshi,F,27,hr,HR Executive,Delhi,22 Dec 2023,Bachelor's,"₹560,655",4,50,7,Active,nikhil.joshi1330@company.com,9762493852
+E1615,Daniel,Taylor,male,40,HR,HR Manager,Delhi,11/10/2023,Bachelor's,"753,944",Four,27,8,ACTIVE,daniel.taylor1615@company.com,7733318815
+E1430,Amit,Gupta,Other,33,Human Resources,HR Manager,Pune,14/02/2012,Bachelor's,-,3,33,0,ACTIVE,amit.gupta1430@company.com,9135097750
+E1080, KAVYA ,sharma,FEMALE,51,MARKETING,Marketing Executive,Delhi,14 Apr 2016,Bachelor's,887969,3,33,4,Act,kavya.sharma1080@company.com,82762 30079
+E1029,Manish,Kapoor,F,49,Sales ,Sales Manager,Delhi,22 Oct 2014,Bachelor's,"₹1,197,371",4,47,-3,Active,manish.kapoor1029@company.com,7343222772
+E1255,Michael,Bose,Male,41,H.R.,HR Executive,,30 Sep 2021,Master's,"719,026",3,30,10,Resign,michael.bose1255@company.com,9834675216
+E1447,Michael,Reddy,FEMALE,-,Mktg,Marketing Executive,Delhi,04-09-2016,Bachelor's,894561,3,31,13,ACTIVE,michael.reddy1447@company.com,+91 8285633685
+E1459,Sanjay,Singh,F,28, Engineering ,Senior Software Engineer,Pune,2018-11-13,Master's,INR 1295509,Three,29,2,resigned,sanjay.singh1459@company.com,+91 7220435683
+E1384,Nikhil,Bose,FEMALE,27,marketing,Marketing Executive,Delhi,2020-01-11,Bachelor's,"751,856",3,27,2,terminated,nikhil.bose1384@company.com,+91-94740-64259
+E1314,James,Verma,female,35,Sales,Sales Executive,Hyderabad,27/01/2011,Bachelor's,"₹921,083",4,16,10,active,james.verma1314@company.com,8335112048
+E1085,Anjali,Patel,Female,57,ENGINEERING,Senior Software Engineer,Hyderabad,10 May 2010,Bachelor's,"₹1,550,472",4,13,4,Act,anjali.patel1085@company.com,89589 19233
+E1575,Riya,Nair,m,45,ENGINEERING,Engineering Manager,Pune,11-03-2011,Bachelor's,"1,900,124",4,37,0,ACTIVE,riya.nair1575@company.com,79387 33880
+E1137,Amit,gupta,M,39,operations,Operations Manager,Pune,2010-08-11,Bachelor's,1062250,4,37,5,Active,amit.gupta1137@company.com,8256635144
+E1112,Meera,Kulkarni,male,40,Engg,QA Engineer,Mumbai,03-31-2021,Master's,-,4,35,4,ACTIVE,meera.kulkarni1112@company.com,8499552281
+E1195,Rohan,Iyer,f,57,Fin,Financial Analyst,Hyderabad,2011-05-18,Bachelor's,1101079,5,37,,Resigned,rohan.iyer1195@company.com,76164 53629
+E1179,David,Joshi,Male,37,H.R.,Recruiter,Hyderabad,08/03/2016,Bachelor's,"856,515",2,14,0,ACTIVE,david.joshi1179@company.com,9747284096
+E1949,Amit,Brown,F,49,Operations,Operations Associate,Delhi,07/11/2019,Bachelor's,INR 667437,4,10,3,active,amit.brown1949@company.com,9388875455
+E1497,John,Johnson,Male,32,engineering,QA Engineer,Hyderabad,2016-04-01,Bachelor's,INR 1399271,3,30,6,active,john.johnson1497@company.com,-
+E1130,Karan,Desai,M,50,Engg,Engineering Manager,Mumbai,30 Oct 2017,High School,"1,596,082",4,33,7,Terminated,karan.desai1130@company.com,+91 8024565320
+E1338,David,Sharma,Female,27,HR,HR Executive,Bengaluru,08-04-2024,Bachelor's,621596,3,27,1,Active,david.sharma1338@company.com,7407674547
+E1609, JOHN ,Taylor,F,44,Ops,Operations Manager,Delhi,2013-09-02,Bachelor's,INR 834064,4,14,10,active,john.taylor1609@company.com,7929863294
+E1125,Manish,Sharma,f,35,ENGINEERING,Engineering Manager,Chennai,24/10/2023,High School,INR 1323783,4,3,0,Active,manish.sharma1125@company.com,+91 8355170981
+E1196,Kavya,verma,FEMALE,50,Sales,Sales Manager,Bengaluru,26 Dec 2013,Bachelor's,1135894,3,31,5,Resigned,kavya.verma1196@company.com,9549351847
+E1227,Amit,Smith,M,33,MARKETING,Marketing Manager,Hyderabad,07/08/2011,Bachelor's,"₹1,546,663",3,27,3,active,amit.smith1227@company.com,8304162673
+E1269,Amit,Kapoor,FEMALE,51,Human Resources,Recruiter,Bengaluru,01-11-2013,Bachelor's,873861,4,24,7,ACTIVE,amit.kapoor1269@company.com,7742575211
+E1153,John,Reddy,Female,44,Human Resources,HR Executive,Hyderabad,2010-01-30,Bachelor's,785897,2,14,6,ACTIVE,john.reddy1153@company.com,9604945141
+E1585, MANISH ,Bose,M,32,engineering,Software Engineer,Pune,2024-08-05,Master's,INR 927526,3,13,0,Resign,manish.bose1585@company.com,8260380910
+E1104,Riya,Joshi,F,-,Operations,Operations Manager,Mumbai,08 Aug 2013,Bachelor's,1042932,5,24,10,Active,riya.joshi1104@company.com,+91-91043-53243
+E1594,Karan,gupta,M,40,ENGINEERING,Senior Software Engineer,Delhi,25 Nov 2020,Master's,1295002,3,32,9,resigned,karan.gupta1594@company.com,7627992872
+E1915,Nikhil,Singh,Female,38,hr,HR Manager,,04-26-2018,Bachelor's,"₹948,339",3,37,4,resigned,nikhil.singh1915@company.com,8333645448
+E1599,Rahul,Verma,male,40,FINANCE,Financial Analyst,Chennai,02 Dec 2013,Bachelor's,"₹974,451",4,,4,active,rahul.verma1599@company.com,7697487812
+E1228,Isha,bose,F,40,ENGINEERING,Senior Software Engineer,Delhi,29 Apr 2018,Master's,1419979,1,31,7,Active,isha.bose1228@company.com,+91 9171837141
+E1980,Karan,Nair,m,51,Marketing,Content Strategist,Bengaluru,02-27-2011,PhD,"986,867",4,29,9,ACTIVE,karan.nair1980@company.com,-
+E1302,Arjun,Sharma,MALE,150, Engineering ,DevOps Engineer,Pune,09 Nov 2013,Master's,INR 1250161,4,,8,Active,arjun.sharma1302@company.com,+91 7219056890
+E1276, PRIYA ,Nair,f,34,Marketing,Marketing Executive,Hyderabad,07-05-2024,Bachelor's,"₹729,045",3,,9,ACTIVE,priya.nair1276@company.com,8600345191
+E1127,Sarah,Brown,MALE,55,Sales,Account Manager,Chennai,-,Master's,INR 1058777,,37,9,ACTIVE,sarah.brown1127@company.com,95849 49147
+E1406,Laura,desai,f,54,Fin,Finance Manager,Chennai,05/05/2012,High School,1376160,4,17,11,Act,laura.desai1406@company.com,
+E1684,Anjali,Smith,f,49,ENGINEERING,Software Engineer,Hyderabad,30/04/2013,Bachelor's,"1,160,238",3,42,3,Act,anjali.smith1684@company.com,7672914470
+E1953,Manish,Rao,M,29,Sales ,Account Manager,Chennai,2018-06-14,Bachelor's,INR 1117594,4,26,3,ACTIVE,manish.rao1953@company.com,8073024774
+E1037,Manish,Iyer,M,43,Sales ,Account Manager,Hyderabad,24 Mar 2024,Master's,881431,N/A,36,15,Active,manish.iyer1037@company.com,9097949663
+E1140,Sneha,Verma,m,52,finance,Finance Manager,Hyderabad,2012-10-25,Bachelor's,"1,254,469",1,15,10,Act,sneha.verma1140@company.com,+91-83218-98795
+E1304,Riya,johnson,m,14,hr,HR Manager,Bengaluru,28 Sep 2023,High School,"₹852,875",3,-,11,Active,riya.johnson1304@company.com,7427343964
+E1268,James,Taylor,MALE,55,sales,Account Manager,Delhi,,Bachelor's,"₹1,133,701",3,,13,ACTIVE,james.taylor1268@company.com,7402164596
+E1534,Priya,Gupta,F,35,Sales ,Sales Executive,Bengaluru,30/08/2020,Master's,"656,696",3,11,3,Act,priya.gupta1534@company.com,7122349866
+E1546,Amit,Johnson,female,40,Engineering,Engineering Manager,Delhi,03-29-2019,Bachelor's,"1,201,237",Four,43,7,Active,amit.johnson1546@company.com,+91-98210-31643
+E1213,Riya,Nair,male,35,OPERATIONS,Operations Associate,Delhi,2017-01-11,Bachelor's,"₹681,384",3,20,3,Active,riya.nair1213@company.com,7580137578
+E1469,James,Mehta,f,45,H.R.,HR Executive,Hyderabad,28 Feb 2023,Bachelor's,572695,4,34,6,ACTIVE,james.mehta1469@company.com,+91-81347-47692
+E1199,Sanjay,Joshi,M,35,Engineering,QA Engineer,Hyderabad,2013-12-26,Bachelor's,1343393,5,34,8,Resigned,sanjay.joshi1199@company.com,9977332481
+E1673,Meera,Bose,M,48,Finance,Finance Manager,Mumbai,08 Dec 2018,Bachelor's,"1,203,186",4,44,13,Act,meera.bose1673@company.com,9611741833
+E1528,Sneha,Desai,FEMALE,29,Sales,Sales Manager,Delhi,2014-11-20,Master's,INR 1278803,5,31,5,ACTIVE,sneha.desai1528@company.com,90245 19611
+E1676,Michael,Joshi,F,37,Marketing,Marketing Executive,-,02-01-2015,Master's,"1,040,192",Two,36,8,Act,michael.joshi1676@company.com,+91-91499-60456
+E1850,Rahul,Patel,m,35,hr,HR Manager,Pune,22/03/2021,Master's,"₹802,922",NA,31,0,Act,rahul.patel1850@company.com,7758056302
+E1242,Rahul,Mehta,f,53,H.R.,Recruiter,Bengaluru,17/10/2014,PhD,INR 866032,3,44,8,active,rahul.mehta1242@company.com,8851772153
+E1343,Rahul,wilson,f,32,Marketing,Content Strategist,Mumbai,15/04/2015,Bachelor's,INR 963549,3,32,7,resigned,rahul.wilson1343@company.com,+91-88701-92736
+E1550,Kavya,Kapoor,FEMALE,43,Human Resources,Recruiter,Delhi,04-26-2021,Bachelor's,INR 635855,4,-,3,Active,kavya.kapoor1550@company.com,80564 80292
+E1387,Daniel,Taylor,F,40,sales,Sales Manager,Pune,08-08-2011,High School,"1,305,451",3,null,null,Resigned,daniel.taylor1387@company.com,+91 7757389752
+E1921, AMIT ,kapoor,F,24,HR,Recruiter,Mumbai,2019-08-24,Bachelor's,"664,662",3,23,4,ACTIVE,amit.kapoor1921@company.com,7679437153
+E1207,Arjun,Wilson,Female,48,Operations,Operations Associate,Pune,14/01/2020,Bachelor's,N/A,4,33,11,ACTIVE,arjun.wilson1207@company.com,7836283465
+E1296,Rahul,Taylor,Male,54,Finance,Finance Manager,Mumbai,21 Jan 2014,Bachelor's,"1,450,641",4,18,2,ACTIVE,rahul.taylor1296@company.com,9828519523
+E1696,Rahul,Desai,Female,,Engg,Senior Software Engineer,Bengaluru,2012-02-13,Master's,"₹1,653,208",4,22,8,active,rahul.desai1696@company.com,+91 9264218255
+E1826,Arjun,Patel,female,47,operations,Operations Analyst,Mumbai,03/09/2015,Bachelor's,"695,534",4,32,6,active,arjun.patel1826@company.com,7131223967
+E1074,Manish,Brown,f,34,H.R.,HR Executive,Delhi,17/10/2022,Bachelor's,null,3,,14,terminated,manish.brown1074@company.com,9161751039
+E1800,Nikhil,Iyer,F,42,engineering,QA Engineer,Hyderabad,2019-10-31,Master's,INR 1055566,4,29,6,active,nikhil.iyer1800@company.com,7978340027
+E1105,Vikram,Johnson,M,41,Mktg,Marketing Executive,Delhi,03/08/2010,Bachelor's,1088942,3,10,2,active,vikram.johnson1105@company.com,+91-78856-98708
+E1741,Neha,Reddy,FEMALE,,MARKETING,Marketing Manager,Bengaluru,31 Dec 2014,Bachelor's,"1,402,569",3,29,-3,Act,neha.reddy1741@company.com,7566340665
+E1951,Michael,Rao,other,24,marketing,Marketing Executive,Delhi,2019-11-19,Bachelor's,"801,400",3,25,9,Resigned,michael.rao1951@company.com,7794531765
+E1120,Priya,Patel,female,30,hr,HR Executive,Mumbai,12-09-2024,Bachelor's,597340,4,23,1,active,priya.patel1120@company.com,9174526315
+E1017,Laura,Reddy,female,31,Sales ,Sales Manager,Mumbai,08 Jul 2019,High School,INR 1007274,2,14,6,active,laura.reddy1017@company.com,8278178427
+E1440,Rahul,Bose,m,42,FINANCE,Financial Analyst,Chennai,08-02-2010,Bachelor's,"₹1,031,418",2,18,NA,ACTIVE,rahul.bose1440@company.com,+91-86608-31824
+E1092,Arjun,Singh,F,21,marketing,Marketing Executive,Pune,04-10-2024,NA,-,3,N/A,9,resigned,arjun.singh1092@company.com,7357453686
+E1089,Priya,mehta,f,51,Operations,Operations Analyst,Bengaluru,31/08/2011,Master's,"₹777,428",Two,30,1,Act,priya.mehta1089@company.com,7224078132
+E1451,Vikram,Kulkarni,male,49,Ops,Operations Analyst,Hyderabad,03-19-2017,Bachelor's,"672,537",4,35,4,Act,vikram.kulkarni1451@company.com,+91-77701-91994
+E1718,David,Mehta,female,-,MARKETING,Content Strategist,Hyderabad,2023-07-30,Bachelor's,679769,3,24,9,TERMINATED,david.mehta1718@company.com,8662996323
+E1103,James,Taylor,f,27,FINANCE,Financial Analyst,Chennai,2022-02-17,Master's,773552,3,31,15,Active,james.taylor1103@company.com,9079788594
+E1239,Aarav,Mehta,female,50,finance,Accountant,Chennai,2014-10-03,Bachelor's,INR 1002289,5,37,,Resign,aarav.mehta1239@company.com,8755948703
+E1776,Amit,Reddy,male,45, Engineering ,DevOps Engineer,Chennai,18 Dec 2015,PhD,1276293,4,43,12,Active,amit.reddy1776@company.com,9616284274
+E1247,Emily,Smith,M,38,MARKETING,Content Strategist,Pune,16/07/2022,Bachelor's,INR 786594,Two,35,0,Resigned,emily.smith1247@company.com,8381313788
+E1882,Vikram,Wilson,N/A,40,Operations,Operations Associate,null,03-27-2014,Bachelor's,"767,330",4,19,0,Active,vikram.wilson1882@company.com,96391 48906
+E1158,Riya,Gupta,f,51,Ops,Operations Associate,Mumbai,05/06/2012,Master's,"818,447",1,49,7,Resigned,riya.gupta1158@company.com,87499 12488
+E1480,Kavya,Kulkarni,male,35,SALES,Account Manager,Bengaluru,02-21-2014,Bachelor's,1274838,2,43,14,ACTIVE,kavya.kulkarni1480@company.com,
+E1646, NEHA ,reddy,male,27,Human Resources,Recruiter,Bengaluru,09 Apr 2019,High School,"657,903",3,19,,ACTIVE,neha.reddy1646@company.com,
+E1906,Vikram,iyer,M,40,Human Resources,HR Executive,Pune,04-28-2018,Master's,"686,184",2,39,11,Act,vikram.iyer1906@company.com,96726 19368
+E1880,Divya,Johnson,m,44,Engineering,Senior Software Engineer,Hyderabad,10-24-2021,Bachelor's,"₹1,056,412",2,23,0,active,divya.johnson1880@company.com,90457 88631
+E1019,Rohan,Johnson,male,25, Engineering ,Engineering Manager,,03-16-2024,Bachelor's,"₹1,474,134",2,19,8,terminated,rohan.johnson1019@company.com,8112481240
+E1758,Emily,Desai,Male,26,OPERATIONS,Operations Analyst,Hyderabad,2021-06-14,Bachelor's,"540,739",4,24,14,active,emily.desai1758@company.com,7139939358
+E1122,Sanjay,Johnson,Female,45, Engineering ,QA Engineer,Hyderabad,2015-05-18,Master's,INR 1389620,3,11,9,Active,sanjay.johnson1122@company.com,8742298260
+E1984,John,Iyer,M,34,operations,Operations Associate,NA,21/09/2021,High School,"563,444",3,29,4,terminated,john.iyer1984@company.com,
+E1757,Sanjay,Johnson,FEMALE,41,Engineering,DevOps Engineer,Mumbai,05 Mar 2016,Master's,"1,325,343",4,46,6,ACTIVE,sanjay.johnson1757@company.com,7821826308
+E1275,Daniel,Kapoor,Male,53,FINANCE,Accountant,Pune,11-16-2015,Master's,1059845,4,44,6,active,daniel.kapoor1275@company.com,7403954369
+E1434,Sarah,Rao,F,40,Ops,Operations Manager,Chennai,29/02/2020,Master's,INR 798190,3,35,6,Resign,sarah.rao1434@company.com,76535 22270
+E1961, AARAV ,Singh,F,37,Engineering,QA Engineer,Chennai,2015-04-27,Master's,"1,297,656",4,32,5,Act,aarav.singh1961@company.com,
+E1312,Sanjay,Singh,m,27,H.R.,HR Executive,Bengaluru,06-03-2019,Master's,,4,NA,10,Terminated,sanjay.singh1312@company.com,80647 36926
+E1813,Riya,kulkarni,MALE,36,SALES,Sales Manager,Chennai,09-26-2024,High School,"835,528",4,16,9,Active,riya.kulkarni1813@company.com,78292 74471
+E1895,Sneha,Reddy,male,50,Mktg,Marketing Manager,Bengaluru,2031-05-14,Bachelor's,1187973,4,23,8,active,sneha.reddy1895@company.com,
+E1547,Divya,Wilson,Non-binary,46,Fin,Financial Analyst,Mumbai,10/06/2015,Master's,"1,050,786",3,10,6,active,divya.wilson1547@company.com,7865235441
+E1182,Vikram,Johnson,female,42,Engineering,Senior Software Engineer,,2018-03-28,Bachelor's,INR 1450949,2,8,8,Active,vikram.johnson1182@company.com,+91-87039-32420
+E1185, MANISH ,Taylor,Male,49,Engineering,Engineering Manager,Mumbai,2018-07-04,PhD,"₹1,714,526",3,31,4,Resign,manish.taylor1185@company.com,+91 7465581653
+E1407,Emma,Verma,Female,8,Mktg,Content Strategist,Delhi,2013-02-06,Master's,824471,5,46,4,Act,emma.verma1407@company.com,+91 9341574355
+E1720,Sanjay,Brown,M,32,FINANCE,Accountant,Delhi,2020-01-05,Master's,-45000,5,39,2,active,sanjay.brown1720@company.com,7507879777
+E1607,Sneha,joshi,f,54,Sales ,Sales Executive,Delhi,2011-10-17,Master's,"857,073",3,30,1,Act,sneha.joshi1607@company.com,8751420555
+E1693,Vikram,Reddy,Male,56,hr,Recruiter,Hyderabad,01/07/2012,Master's,INR 876477,5,40,6,Resign,vikram.reddy1693@company.com,8564821392
+E1521,Meera,kapoor,F,37,operations,Operations Associate,Hyderabad,07-11-2019,Bachelor's,"674,691",Three,41,10,Act,meera.kapoor1521@company.com,7646825545
+E1381,Emma,Gupta,male,47,OPERATIONS,Operations Associate,Bengaluru,11-11-2014,Master's,INR 639824,4,34,6,Act,emma.gupta1381@company.com,90908 21884
+E1411,Aarav,Singh,female,46,Finance,Financial Analyst,Pune,26/09/2018,Master's,INR 905628,3,32,5,ACTIVE,aarav.singh1411@company.com,71181 84516
+E1635,Sanjay,Johnson,female,49,Engg,DevOps Engineer,Bengaluru,29/09/2015,Bachelor's,"₹981,434",3,22,6,Active,sanjay.johnson1635@company.com,9466579181
+E1370,Kavya,Patel,Female,29,Sales,Sales Manager,Delhi,2020-07-26,Bachelor's,"1,076,605",5,26,9,Resign,kavya.patel1370@company.com,7006093069
+E1867,James,Kapoor,M,40,Ops,Operations Analyst,Chennai,11-08-2015,Bachelor's,"731,555",Three,14,-,Active,james.kapoor1867@company.com,+91 8894496433
+E1893,Anjali,Taylor,,29,sales,Account Manager,Bengaluru,16/04/2018,Master's,"1,039,962",3,35,6,active,anjali.taylor1893@company.com,99160 87141
+E1808,Amit,Brown,FEMALE,40,Ops,Operations Manager,Delhi,08 Aug 2024,Master's,INR 710913,4,10,7,ACTIVE,amit.brown1808@company.com,9282273230
+E1079,Manish,Kapoor,F,43,engineering,Senior Software Engineer,Hyderabad,2022-09-14,Master's,INR 1175116,Five,43,5,TERMINATED,manish.kapoor1079@company.com,7650180012
+E1574,Daniel,Smith,Male,53,Finance,Finance Manager,Mumbai,12-25-2014,N/A,"1,230,272",4,37,6,ACTIVE,daniel.smith1574@company.com,8589126633
+E1727, SANJAY ,Nair,M,45,finance,Financial Analyst,Pune,01-11-2015,Bachelor's,INR 832153,3,7,2,Active,sanjay.nair1727@company.com,7140162753
+E1638,Kavya,Singh,male,26,H.R.,Recruiter,Delhi,27/02/2019,Bachelor's,"₹591,294",3,25,9,ACTIVE,kavya.singh1638@company.com,9505716901
+E1608,Vikram,Desai,m,51,Fin,Accountant,Bengaluru,30 Dec 2016,Master's,"₹936,622",5,28,5,active,vikram.desai1608@company.com,9338069470
+E1869,Sarah,Kapoor,female,57,sales,Sales Manager,Bengaluru,01 Dec 2011,Bachelor's,"1,153,038",3,35,6,Act,sarah.kapoor1869@company.com,7983417950
+E1069,Rahul,Sharma,M,43,Engg,Software Engineer,Hyderabad,01-23-2024,Bachelor's,INR 905644,3,43,400,Act,rahul.sharma1069@company.com,8574522931
+E1891,Priya,Patel,MALE,37,marketing,Marketing Manager,Bengaluru,07-30-2019,Bachelor's,1262077,1,24,5,Active,priya.patel1891@company.com,81420 12197
+E1991,Jessica,Kapoor,MALE,31,Sales ,Sales Manager,Chennai,05/12/2013,Bachelor's,"₹1,273,004",4,1,6,Active,jessica.kapoor1991@company.com,9494916120
+E1417,Sarah,iyer,FEMALE,26,Fin,Finance Manager,Hyderabad,21 Aug 2017,Bachelor's,"1,216,331",3,33,14,active,sarah.iyer1417@company.com,+91-87221-13689
+E1797,Isha,Desai,m,31,H.R.,HR Manager,Mumbai,2018-05-28,Master's,NA,4,30,5,Act,isha.desai1797@company.com,8489427322
+E1562,Divya,Wilson,FEMALE,44, Engineering ,Software Engineer,Chennai,08-05-2013,Bachelor's,1295954,3,25,2,Active,divya.wilson1562@company.com,8542421109
+E1068, JOHN ,Iyer,Female,34,sales,Sales Manager,Mumbai,28/11/2024,NA,815860,3,24,7,ACTIVE,john.iyer1068@company.com,7664983490
+E1537,Manish,Verma,NA,47,Operations,Operations Analyst,Hyderabad,09-25-2018,Bachelor's,"₹674,480",Two,29,12,Resign,manish.verma1537@company.com,7251759533
+E1078,Manish,Rao,FEMALE,29,Engg,QA Engineer,Pune,01-14-2018,Bachelor's,INR 1172280,4,8,5,Act,manish.rao1078@company.com,86585 99307
+E1106, MANISH ,Reddy,m,37,Fin,Accountant,Chennai,05-03-2016,Bachelor's,"924,988",4,30,6,Active,manish.reddy1106@company.com,9200788732
+E1738,ARJUN,rao,,46,sales,Sales Manager,Delhi,24 Apr 2015,Bachelor's,INR 1279042,4,26,5,ACTIVE,arjun.rao1738@company.com,9674256064
+E1837,Rahul,Nair,M,42,sales,Account Manager,Mumbai,05/07/2021,Bachelor's,INR 815196,3,26,5,Resign,rahul.nair1837@company.com,+91 9786719502
+E1639, DANIEL ,mehta,m,52,MARKETING,Marketing Manager,Mumbai,21 May 2014,Master's,INR 1324544,3,27,5,resigned,daniel.mehta1639@company.com,9306453281
+E1560,Isha,Brown,FEMALE,44,SALES,Account Manager,Delhi,17/12/2013,Bachelor's,1142516,3,NA,13,active,isha.brown1560@company.com,+91 9172222783
+E1815,Daniel,Rao,f,45,finance,Financial Analyst,Mumbai,10-02-2015,Bachelor's,925882,3,42,7,ACTIVE,daniel.rao1815@company.com,+91 8115398012
+E1691,David,Smith,Male,32,Mktg,Content Strategist,Mumbai,05/01/2022,Bachelor's,"₹707,168",3,25,16,active,david.smith1691@company.com,null
+E1930, EMILY ,Kulkarni,male,N/A,Marketing,Marketing Manager,Pune,08-22-2020,Bachelor's,1199397,N/A,48,11,active,emily.kulkarni1930@company.com,+91-98927-33896
+E1930, EMILY ,Kulkarni,male,N/A,Marketing,Marketing Manager,Pune,08-22-2020,Bachelor's,1199397,N/A,48,11,active,emily.kulkarni1930@company.com,+91-98927-33896
+E1508,Daniel,Mehta,f,32,Mktg,Marketing Manager,Bengaluru,06-30-2023,Master's,"₹1,030,991",4,31,18,ACTIVE,daniel.mehta1508@company.com,9843971029
+E1736,Kavya,Reddy,f,39,Marketing,Marketing Executive,Bengaluru,2014-06-02,Master's,INR 852110,4,33,0,active,kavya.reddy1736@company.com,8933541626
+E1834,Sarah,Rao,Male,35,FINANCE,Financial Analyst,Chennai,11/12/2022,Bachelor's,"₹754,077",3,0,6,Resigned,sarah.rao1834@company.com,9316383390
+E1491,Pooja,Sharma,f,29,sales,Sales Manager,Bengaluru,2015-02-13,Bachelor's,INR 1071713,4,21,10,ACTIVE,pooja.sharma1491@company.com,8273938370
+E1516,MEERA,Sharma,Female,42,fin,Finance Manager,Hyderabad,01-21-2018,Bachelor's,"₹1,247,388",Four,36,7,Active,meera.sharma1516@company.com,+91-91736-87317
+E1904,Aarav,reddy,female,32,H.R.,Recruiter,Hyderabad,03-10-2012,Master's,INR 777495,3,28,2,ACTIVE,aarav.reddy1904@company.com,84248 30987
+E1606,Riya,Kulkarni,F,41,Sales,Sales Executive,Pune,2013-02-16,Bachelor's,INR 1040774,4,23,6,Act,riya.kulkarni1606@company.com,7030946732
+E1364,Sarah,nair,F,52,HR,HR Manager,Delhi,08-07-2010,,"₹1,182,809",3,14,7,ACTIVE,sarah.nair1364@company.com,84698 51616
+E1070, PRIYA ,Kulkarni,male,48, Engineering ,DevOps Engineer,Mumbai,2015-10-07,Bachelor's,99999999,4,29,8,resigned,priya.kulkarni1070@company.com,8828640212
+E1549,Sarah,Kapoor,female,35,HR,Recruiter,Delhi,24 Jul 2018,Bachelor's,729991,3,36,3,active,sarah.kapoor1549@company.com,null
+E1161,Rahul,Bose,F,28,Ops,Operations Manager,Delhi,19 Dec 2021,Master's,"₹817,518",2,39,6,Terminated,rahul.bose1161@company.com,+91 9959456483
+E1012,Emily,Joshi,F,34,Mktg,Marketing Executive,Hyderabad,15/05/2021,Bachelor's,784712,2,32,6,active,emily.joshi1012@company.com,95642 30500
+E1145,Michael,Nair,Male,49,Finance,Finance Manager,,07-16-2012,Bachelor's,"1,359,616",3,29,3,active,michael.nair1145@company.com,+91 7373090688
+E1518,Manish,Kapoor,MALE,41,Finance,Finance Manager,Chennai,06-14-2011,Master's,"₹1,415,029",3,23,7,Active,manish.kapoor1518@company.com,9663070042
+E1428,Michael,Rao,male,45,Human Resources,HR Manager,N/A,2014-06-23,Master's,1009525,Five,43,9,ACTIVE,michael.rao1428@company.com,9307770309
+E1640,David,sharma,FEMALE,38,HR,Recruiter,Bengaluru,18/02/2017,Bachelor's,726814,2,28,5,Active,david.sharma1640@company.com,7435518686
+E1177,Sneha,Verma,female,47,hr,Recruiter,Delhi,03/04/2021,Master's,703207,4,37,2,Active,sneha.verma1177@company.com,9900771754
+E1441,Sanjay,Brown,Male,34,Finance,Accountant,Chennai,11/12/2019,Bachelor's,"956,029",3,34,13,ACTIVE,sanjay.brown1441@company.com,8960574437
+E1522,Arjun,Nair,other,27,Mktg,Content Strategist,Pune,20/01/2018,Bachelor's,961252,3,26,12,Act,arjun.nair1522@company.com,+91 7480681980
+E1933,Isha,Sharma,Female,24,marketing,Marketing Manager,Mumbai,08-12-2020,Master's,,3,36,9,active,isha.sharma1933@company.com,8778848755
+E1050,Jessica,Rao,Female,39,Sales ,Account Manager,Pune,2022-05-26,Bachelor's,"1,027,754",1,23,N/A,Active,jessica.rao1050@company.com,7126967249
+E1689,Amit,Smith,M,NA,FINANCE,Accountant,Mumbai,2012-03-14,Bachelor's,"1,116,333",4,32,0,active,amit.smith1689@company.com,null
+E1232, KARAN ,Joshi,FEMALE,31,Ops,Operations Analyst,Bengaluru,28/05/2012,NA,INR 790936,3,22,8,Act,karan.joshi1232@company.com,8929276984
+E1211,Pooja,Gupta,F,34,Sales,Account Manager,Chennai,03-27-2020,Master's,INR 972833,4,37,4,Act,pooja.gupta1211@company.com,81097 60322
+E1641,Rahul,Nair,MALE,39,Engineering,QA Engineer,Hyderabad,10/01/2013,,1248695,Three,29,10,Active,rahul.nair1641@company.com,8011032345
+E1144,Daniel,Desai,FEMALE,,Marketing,Marketing Executive,Pune,15/03/2021,Bachelor's,INR 764624,N/A,35,8,resigned,daniel.desai1144@company.com,79778 79929
+E1754,Aarav,Bose,female,44,Human Resources,Recruiter,Chennai,2017-11-14,PhD,718058,9,,4,resigned,aarav.bose1754@company.com,85335 55690
+E1520, RIYA ,Johnson,FEMALE,52,Operations,Operations Analyst,Mumbai,08/09/2014,Bachelor's,"₹842,151",N/A,39,7,Active,riya.johnson1520@company.com,9722288076
+E1349,Emma,Kulkarni,NA,52,Ops,Operations Associate,Pune,2010-12-04,High School,774077,5,13,,ACTIVE,emma.kulkarni1349@company.com,+91-73050-55480
+E1299,Pooja,Nair,male,28,Sales,Sales Executive,Bengaluru,2015-01-18,Bachelor's,"743,738",4,23,4,active,pooja.nair1299@company.com,9145087521
+E1823,John,Joshi,Male,44,MARKETING,Marketing Executive,Pune,05-08-2013,Bachelor's,"₹1,055,977",4,20,0,active,john.joshi1823@company.com,
+E1767, VIKRAM ,Rao,male,30,hr,HR Executive,Delhi,07 Oct 2019,Bachelor's,719224,,25,0,ACTIVE,vikram.rao1767@company.com,8762447653
+E1429,John,Smith,M,27,operations,Operations Manager,Hyderabad,04/08/2022,Bachelor's,"811,676",3,10,8,resigned,john.smith1429@company.com,+91-93459-35966
+E1613,Michael,Brown,male,41,operations,Operations Manager,Pune,2021-11-24,High School,"₹699,506",5,28,4,Resigned,michael.brown1613@company.com,7762925701
+E1996,Vikram,Gupta,f,29,hr,Recruiter,Delhi,01/10/2020,Bachelor's,"709,143",4,25,1,ACTIVE,vikram.gupta1996@company.com,7789954536
+E1243,Manish,Bose,Female,20,Sales,Account Manager,Mumbai,2023-02-01,Bachelor's,"992,486",3,22,12,Act,manish.bose1243@company.com,7936157374
+E1009,John,Iyer,m,34,MARKETING,Marketing Executive,Chennai,05 Aug 2011,Bachelor's,926553,4,37,5,active,john.iyer1009@company.com,9961348553
+E1157,Sneha,Reddy,NA,30,HR,HR Manager,Pune,17 Jul 2019,Bachelor's,915456,5,8,7,Active,sneha.reddy1157@company.com,9773181068
+E1540,Michael,Patel,female,57, Engineering ,Engineering Manager,Bengaluru,2010-12-13,Master's,1976937,4,43,5,Act,michael.patel1540@company.com,7474595901
+E1507,Rahul,Taylor,f,40,Human Resources,Recruiter,Mumbai,2019-05-24,null,677999,3,27,2,Active,rahul.taylor1507@company.com,9638831358
+E1437,David,joshi,m,49,Mktg,Marketing Executive,Hyderabad,07 Feb 2011,Bachelor's,961208,3,31,9,Resigned,david.joshi1437@company.com,+91-82297-94114
+E1267, MEERA ,Sharma,female,48,sales,Sales Manager,Hyderabad,2013-02-12,Bachelor's,1265804,2,37,7,active,meera.sharma1267@company.com,7725847845
+E1827,Emily,Kulkarni,FEMALE,41,finance,Accountant,Delhi,17/12/2020,Master's,922513,4,NA,2,active,emily.kulkarni1827@company.com,
+E1462,Divya,Desai,female,31,sales,Account Manager,Pune,03-14-2020,Bachelor's,INR 1225993,Four,18,10,active,divya.desai1462@company.com,9314489782
+E1577,Aarav,Kapoor,M,28,Fin,Financial Analyst,Hyderabad,05/06/2016,-,"₹1,001,051",2,44,,TERMINATED,aarav.kapoor1577@company.com,7549174757
+E1339,Sanjay,Reddy,female,-,sales,Sales Executive,Pune,19/12/2018,Master's,"₹857,421",4,27,11,Resign,sanjay.reddy1339@company.com,8404543190
+E1256,David,Taylor,f,51,Human Resources,HR Executive,Bengaluru,2012-06-27,Master's,INR 824934,4,28,2,active,david.taylor1256@company.com,null
+E1861,Neha,Rao,F,32,MARKETING,Marketing Executive,Chennai,04/10/2024,Bachelor's,"₹721,546",4,45,5,Terminated,neha.rao1861@company.com,+91 8482812308
+E1911,Emma,Smith,Female,53,engineering,Senior Software Engineer,Delhi,16/01/2014,-,1580613,3,27,8,Active,emma.smith1911@company.com,9538642697
+E1666,Rohan,Patel,Female,41,H.R.,HR Executive,Chennai,12-16-2012,Bachelor's,"₹880,481",4,27,5,terminated,rohan.patel1666@company.com,+91 8724551625
+E1561,Emily,Johnson,female,30,SALES,Account Manager,Mumbai,02-25-2017,PhD,-,3,34,15,Act,emily.johnson1561@company.com,+91 8258971458
+E1209,Neha,Brown,male,31,ENGINEERING,DevOps Engineer,Mumbai,07/09/2015,Bachelor's,1161986,4,21,3,ACTIVE,neha.brown1209@company.com,9780097189
+E1288,Emma,Rao,MALE,33,operations,Operations Analyst,Hyderabad,06-13-2013,Bachelor's,710054,3,29,3,Active,emma.rao1288@company.com,8890783626
+E1002,Riya,Verma,m,40,operations,Operations Associate,Bengaluru,23 Nov 2023,Bachelor's,INR 590995,3,40,5,ACTIVE,riya.verma1002@company.com,74280 64785
+E1342,Neha,Reddy,FEMALE,37,Sales ,Account Manager,Mumbai,02-24-2012,Bachelor's,INR 1166074,2,28,12,Active,neha.reddy1342@company.com,8144660202
+E1270,Karan,Brown,m,49,Sales,Sales Manager,Mumbai,05 Sep 2013,Master's,1257650,null,29,3,ACTIVE,karan.brown1270@company.com,NA
+E1266,Priya,Kapoor,male,41,Human Resources,HR Executive,Pune,05-20-2017,Bachelor's,"777,865",4,42,4,ACTIVE,priya.kapoor1266@company.com,7705150737
+E1872, EMMA ,Rao,other,44,OPERATIONS,Operations Manager,,17/09/2024,Bachelor's,"₹737,221",5,17,4,resigned,emma.rao1872@company.com,94765 30066
+E1879,David,Rao,male,29,SALES,Sales Executive,Mumbai,01-14-2024,Bachelor's,"621,613",5,25,7,Act,david.rao1879@company.com,8842736076
+E1096,Pooja,Rao,female,36, Engineering ,Software Engineer,Bengaluru,2023-10-27,Bachelor's,INR 896924,4,35,null,active,pooja.rao1096@company.com,9020854893
+E1925,SANJAY,gupta,male,39,sales,Account Manager,Bengaluru,04-10-2022,Bachelor's,"₹974,553",4,27,11,Act,sanjay.gupta1925@company.com,8803037531
+E1043, KAVYA ,Patel,Female,51,Engg,DevOps Engineer,Pune,31/10/2017,Master's,"₹1,061,984",2,41,N/A,active,kavya.patel1043@company.com,+91 9186015736
+E1860,Nikhil,Wilson,M,NA,engineering,Engineering Manager,Mumbai,05/12/2019,Bachelor's,INR 1531841,5,28,3,Terminated,nikhil.wilson1860@company.com,82354 35296
+E1399, NEHA ,nair,m,27,H.R.,Recruiter,Mumbai,28/02/2021,Bachelor's,"613,966",Three,22,8,Terminated,neha.nair1399@company.com,9158122558
+E1894,James,Kapoor,F,33,sales,Account Manager,Delhi,03-20-2015,Bachelor's,"₹1,160,009",4,21,8,Active,james.kapoor1894@company.com,90829 81833
+E1629,Rahul,verma,m,41,hr,HR Manager,Pune,11 Jun 2019,PhD,"895,236",4,24,1,Resign,rahul.verma1629@company.com,8094417174
+E1046,Riya,Gupta,Male,34,MARKETING,Marketing Manager,Bengaluru,28/02/2019,Bachelor's,INR 1145618,2,24,4,active,riya.gupta1046@company.com,8862724838
+E1162,Riya,Patel,Male,37,sales,Account Manager,Chennai,null,Bachelor's,"1,323,877",3,33,null,ACTIVE,riya.patel1162@company.com,+91 7329054713
+E1728,Sneha,Wilson,FEMALE,26,marketing,Marketing Manager,Pune,06-12-2022,Bachelor's,INR 904930,3,39,-3,Act,sneha.wilson1728@company.com,98512 60478
+E1630,Jessica,Rao,F,52,hr,HR Executive,Delhi,14 Jan 2012,Bachelor's,"₹854,392",5,47,17,Active,jessica.rao1630@company.com,7941624034
+E1289,Anjali,Iyer,f,47,MARKETING,Content Strategist,Delhi,2015-11-01,Bachelor's,815958,3,48,5,Active,anjali.iyer1289@company.com,+91 8507633528
+E1590,Amit,Kapoor,female,41,sales,Sales Manager,Bengaluru,05-20-2013,Master's,"1,084,937",3,32,0,Act,amit.kapoor1590@company.com,+91-96825-62241
+E1957,Kavya,Mehta,Male,35,SALES,Account Manager,Pune,20/08/2016,Bachelor's,"₹1,241,181",3,30,8,active,kavya.mehta1957@company.com,8954514461
+E1473,James,Iyer,male,34,Human Resources,Recruiter,null,2014-10-09,Bachelor's,768684,Three,33,3,Act,james.iyer1473@company.com,7243033065
+E1576,Arjun,Brown,Female,35,Operations,Operations Manager,Bengaluru,12-31-2021,High School,INR 859710,4,68,0,Terminated,arjun.brown1576@company.com,9290726969
+E1851, SNEHA ,Wilson,FEMALE,53,Fin,Finance Manager,Delhi,10-26-2011,Bachelor's,1680904,4,34,6,active,sneha.wilson1851@company.com,9002858592
+E1316,Rahul,Patel,M,31,HR,HR Executive,-,26 Feb 2024,,"₹606,755",3,,1,Act,rahul.patel1316@company.com,9784424567
+E1954,Vikram,Bose,male,39,Sales ,Sales Manager,Delhi,06-08-2022,Bachelor's,803029,4,7,6,Active,vikram.bose1954@company.com,+91-89480-81084
+E1231, ARJUN ,Joshi,F,38,Engineering,Engineering Manager,Mumbai,16 May 2023,Bachelor's,1178078,-,43,5,TERMINATED,arjun.joshi1231@company.com,8879616447
+E1810,Divya,taylor,female,38,Sales,Account Manager,Bengaluru,03-24-2016,Master's,1099694,3,23,3,Act,divya.taylor1810@company.com,+91 9458788397
+E1699,Karan,Sharma,MALE,31,Marketing,Marketing Executive,Mumbai,25 Jun 2017,Master's,"₹883,838",3,28,2,terminated,karan.sharma1699@company.com,9034716938
+E1886,Michael,Nair,Female,26,hr,Recruiter,Delhi,08/09/2017,Master's,"₹722,305",4,31,12,Active,michael.nair1886@company.com,7946145909
+E1712,Anjali,Smith,MALE,N/A,Mktg,Marketing Manager,Pune,09-28-2015,High School,INR 1053687,4,46,-,Resign,anjali.smith1712@company.com,9974975634
+E1077,Sneha,Wilson,m,37,finance,Finance Manager,Chennai,26 Nov 2010,PhD,"1,522,969",4,30,6,Resign,sneha.wilson1077@company.com,+91-80232-73163
+E1634,Arjun,kulkarni,f,50,FINANCE,Financial Analyst,Hyderabad,15/11/2016,Bachelor's,"₹937,598",4,42,4,active,arjun.kulkarni1634@company.com,+91-83962-57100
+E1296,RAHUL,Taylor,Male,54,finance,Finance Manager,Mumbai,21 Jan 2014,Bachelor's,"1,450,641",4,18,2,ACTIVE,rahul.taylor1296@company.com,9828519523
+E1248,Arjun,Patel,-,34,engineering,Engineering Manager,Mumbai,13/04/2022,Bachelor's,INR 1439133,5,47,7,resigned,arjun.patel1248@company.com,7416138159
+E1820,Rohan,Kapoor,m,22,OPERATIONS,Operations Associate,Chennai,2023-05-01,Bachelor's,"580,213",4,34,3,ACTIVE,rohan.kapoor1820@company.com,+91 9812665289
+E1825,John,Verma,female,39,Sales,Account Manager,Chennai,28 Jul 2022,Bachelor's,INR 921302,3,24,12,ACTIVE,john.verma1825@company.com,+91-72266-26916
+E1477,James,Smith,m,26,Mktg,Marketing Manager,Mumbai,02/07/2021,Bachelor's,1031137,4,14,0,ACTIVE,james.smith1477@company.com,7794061907
+E1876,Sanjay,Kulkarni,FEMALE,43,FINANCE,Accountant,Pune,16/11/2015,Master's,0,3,18,7,resigned,sanjay.kulkarni1876@company.com,7301954346
+E1671,Manish,iyer,MALE,37,MARKETING,Marketing Manager,Pune,08-28-2023,High School,"₹934,211",4,29,2,ACTIVE,manish.iyer1671@company.com,+91-93997-14545
+E1086,Priya,Patel,f,33,operations,Operations Analyst,Chennai,21 Nov 2013,Bachelor's,"682,346",2,29,5,ACTIVE,priya.patel1086@company.com,9391427633
+E1470,Neha,sharma,MALE,35,SALES,Account Manager,Bengaluru,27/08/2013,High School,INR 1205794,N/A,30,4,Active,neha.sharma1470@company.com,NA
+E1226,John,Patel,male,42,Sales ,Account Manager,Mumbai,01-03-2012,High School,0,3,31,17,Act,john.patel1226@company.com,89821 44998
+E1889,Daniel,Brown,,47,Sales ,Sales Manager,Chennai,14 Jan 2013,Master's,1333159,3,26,9,Act,daniel.brown1889@company.com,7035017353
+E1775,Meera,Kulkarni,m,39,Engineering,QA Engineer,Mumbai,11-18-2020,PhD,"1,063,755",6,20,5,ACTIVE,meera.kulkarni1775@company.com,9358719646
+E1332,Aarav,Wilson,Female,35,Fin,Finance Manager,Delhi,21 Jul 2018,Bachelor's,"₹1,215,178",4,34,8,Resign,aarav.wilson1332@company.com,+91 9454748403
+E1234,Isha,Sharma,f,42,Human Resources,HR Executive,Delhi,10 May 2011,Bachelor's,"753,373",3,22,NA,Resigned,isha.sharma1234@company.com,7361333849
+E1589,Riya,Singh,M,36,SALES,Account Manager,Pune,09-13-2010,Bachelor's,1313994,2,20,0,active,riya.singh1589@company.com,9675496096
+E1476,Pooja,Verma,Male,38,Operations,Operations Manager,Pune,08 Jul 2016,Master's,"859,336",4,34,1,Act,pooja.verma1476@company.com,71421 47316
+E1974,Neha,Kulkarni,FEMALE,40,Operations,Operations Manager,Hyderabad,2024-10-19,Master's,"₹629,200",3,31,15,Active,neha.kulkarni1974@company.com,7827374767
+E1934,Amit,Bose,male,39, Engineering ,DevOps Engineer,Chennai,2013-01-13,Bachelor's,INR 1471055,5,38,8,Resign,amit.bose1934@company.com,8246930711
+E1600,Laura,Joshi,M,45,Fin,Financial Analyst,Bengaluru,01/02/2023,Bachelor's,"₹785,691",,14,5,resigned,laura.joshi1600@company.com,N/A
+E1422,Amit,Bose,m,32,Human Resources,HR Executive,Hyderabad,11-30-2017,Master's,"₹733,045",4,25,4,Terminated,amit.bose1422@company.com,82879 82663
+E1688,Emily,Patel,FEMALE,51,HR,HR Manager,Bengaluru,08-03-2013,N/A,"₹1,107,084",2,36,10,Active,emily.patel1688@company.com,+91 7454096255
+E1183,Sneha,Nair,F,27,finance,Financial Analyst,Bengaluru,05/02/2021,Bachelor's,"₹885,770",4,17,6,Active,sneha.nair1183@company.com,+91-85374-48661
+E1618, SNEHA ,Sharma,Female,43,Engineering,QA Engineer,Hyderabad,28 Jul 2012,Master's,"1,333,501",2,,7,Active,sneha.sharma1618@company.com,9550670136
+E1333,Meera,Taylor,FEMALE,57,HR,HR Manager,Chennai,2011-11-11,Bachelor's,-,3,31,4,resigned,meera.taylor1333@company.com,8800165536
+E1439,James,Patel,m,33,Human Resources,HR Executive,Pune,12-31-2017,Bachelor's,"₹736,960",5,12,5,Active,james.patel1439@company.com,9404479086
+E1050,Jessica,Rao,Female,39,Sales ,Account Manager,Pune,2022-05-26,Bachelor's,"1,027,754",1,23,N/A,Active,jessica.rao1050@company.com,7126967249
+E1007, ROHAN ,Desai,Male,41,Engg,DevOps Engineer,Hyderabad,12 Aug 2018,Bachelor's,INR 1220601,4,27,0,Act,rohan.desai1007@company.com,7563282711
+E1006, EMILY ,Desai,Female,36,sales,Sales Manager,Bengaluru,2019-12-20,Bachelor's,INR 979707,5,19,9,Active,emily.desai1006@company.com,+91-88198-15691
+E1530,Laura,Gupta,male,41,Human Resources,HR Executive,Hyderabad,2019-07-01,Bachelor's,720007,4,26,,ACTIVE,laura.gupta1530@company.com,7860968677
+E1235,Pooja,Patel,male,41,engineering,DevOps Engineer,Bengaluru,19 Jul 2015,,"₹1,434,563",3,29,13,ACTIVE,pooja.patel1235@company.com,9114441953
+E1487,Neha,Joshi,F,33,engineering,QA Engineer,Pune,29 May 2018,Bachelor's,"1,275,958",3,27,9,Act,neha.joshi1487@company.com,82099 20556
+E1970,Sanjay,Smith,F,26,FINANCE,Accountant,Chennai,04-25-2023,PhD,"₹774,663",3,10,3,Act,sanjay.smith1970@company.com,98120 73316
+E1498,Sanjay,Wilson,female,48,Engineering,Senior Software Engineer,Hyderabad,04/05/2016,Bachelor's,NA,,0,4,active,sanjay.wilson1498@company.com,9107227413
+E1885,Anjali,joshi,other,41,Finance,Financial Analyst,Pune,2020-03-22,Bachelor's,INR 897652,4,24,2,ACTIVE,anjali.joshi1885@company.com,79333 78134
+E1964,Aarav,Nair,F,46,MARKETING,Marketing Executive,Pune,2017-01-25,Bachelor's,INR 862767,3,36,4,active,aarav.nair1964@company.com,8199434876
+E1107,Vikram,Kulkarni,Female,44,Mktg,Marketing Executive,Mumbai,2020-08-28,Master's,"830,106",4,22,10,Active,vikram.kulkarni1107@company.com,8754955941
+E1444,Rahul,Kulkarni,female,28,OPERATIONS,Operations Associate,Chennai,03-20-2015,Bachelor's,740746,1,24,9,Act,rahul.kulkarni1444@company.com,+91 8056554425
+E1489,Pooja,Rao,m,30,Human Resources,HR Executive,Mumbai,01-04-2023,Bachelor's,634300,Two,17,5,Resign,pooja.rao1489@company.com,82482 39444
+E1647,Neha,Kapoor,MALE,50,hr,HR Manager,Hyderabad,2011-06-07,Bachelor's,INR 1362518,4,51,400,active,neha.kapoor1647@company.com,79384 99451
+E1013, ANJALI ,Desai,m,27,Sales ,Sales Executive,Mumbai,2019-11-26,Bachelor's,"₹833,701",2,37,5,resigned,anjali.desai1013@company.com,7911952524
+E1739,Nikhil,Joshi,f,30,Finance,Finance Manager,Bengaluru,25/01/2019,PhD,INR 1236829,2,25,4,active,nikhil.joshi1739@company.com,+91 8518687381
+E1727, SANJAY ,Nair,M,45,Finance,Financial Analyst,Pune,01-11-2015,Bachelor's,INR 832153,3,7,2,Active,sanjay.nair1727@company.com,7140162753
+E1191,Sneha,Sharma,male,32,SALES,Sales Executive,Bengaluru,22 Jan 2014,Bachelor's,834468,4,27,4,ACTIVE,sneha.sharma1191@company.com,+91 7227440175
+E1134,Emily,Singh,FEMALE,23,OPERATIONS,Operations Manager,Chennai,01-01-2023,Master's,"664,338",3,34,8,Act,emily.singh1134@company.com,+91 7008911581
+E1833, NEHA ,Taylor,F,22,Sales,Account Manager,Chennai,10-10-2021,PhD,INR 1009452,5,13,4,ACTIVE,neha.taylor1833@company.com,8887355814
+E1283,Michael,Patel,F,46,hr,HR Manager,Mumbai,08-12-2012,Bachelor's,INR 1172637,4,21,6,Act,michael.patel1283@company.com,72816 14641
+E1030,Neha,Kulkarni,m,30,engineering,DevOps Engineer,Bengaluru,2019-08-03,Bachelor's,"₹1,097,187",Two,40,4,active,neha.kulkarni1030@company.com,8532862571
+E1170,Jessica,Brown,m,39,Fin,Finance Manager,Delhi,04-14-2020,Bachelor's,"₹1,107,394",3,22,3,Active,jessica.brown1170@company.com,9523368028
+E1181,Karan,Kulkarni,MALE,36,Engineering,Engineering Manager,Bengaluru,07-16-2011,Master's,INR 1703490,4,31,5,Resigned,karan.kulkarni1181@company.com,7343836470
+E1101,Isha,kapoor,Male,43,Ops,Operations Analyst,Mumbai,03-09-2018,Bachelor's,"637,142",4,32,3,ACTIVE,isha.kapoor1101@company.com,+91-86852-57749
+E1198,Anjali,Nair,m,35,Operations,Operations Manager,Mumbai,12 Mar 2020,Bachelor's,"₹765,596",5,20,0,Resigned,anjali.nair1198@company.com,8792133342
+E1496,Sneha,Kapoor,m,41,Finance,Finance Manager,Hyderabad,10-05-2012,Bachelor's,"1,513,077",Four,32,0,active,sneha.kapoor1496@company.com,7586869156
+E1722,Sneha,Bose,Female,34,operations,Operations Analyst,Bengaluru,08-25-2018,Bachelor's,INR 647423,2,26,7,active,sneha.bose1722@company.com,8458433377
+E1648,Sanjay,Sharma,m,35,sales,Account Manager,Bengaluru,19/08/2020,Bachelor's,"962,752",5,51,5,Resigned,sanjay.sharma1648@company.com,8667414897
+E1045,Meera,Verma,Male,51,sales,Account Manager,Chennai,2016-08-20,Bachelor's,"₹1,147,523",3,31,10,active,meera.verma1045@company.com,8852464652
+E1453,James,Brown,MALE,45,Operations,Operations Manager,Delhi,17 Apr 2013,Bachelor's,"₹1,082,841",3,36,6,active,james.brown1453@company.com,8310051013
+E1711,Daniel,Patel,m,29,marketing,Marketing Manager,Pune,2023-08-28,Bachelor's,INR 947721,2,15,8,Active,daniel.patel1711@company.com,8563686500
+E1374,Karan,Brown,Male,28,engineering,Senior Software Engineer,Chennai,03-21-2023,Bachelor's,"1,044,423",2,38,1,ACTIVE,karan.brown1374@company.com,7538554268
+E1679,Meera,Reddy,MALE,42,Ops,Operations Manager,Bengaluru,12 Sep 2024,Bachelor's,INR 669256,2,25,5,active,meera.reddy1679@company.com,7174735815
+E1847,KARAN,Bose,female,,sales,Sales Manager,Hyderabad,2020-03-03,Bachelor's,INR 827931,2,29,13,active,karan.bose1847@company.com,7521213157
+E1649,Pooja,Nair,m,40,Mktg,Marketing Executive,Delhi,2011-04-24,Bachelor's,N/A,4,20,12,active,pooja.nair1649@company.com,9926084316
+E1798, JAMES ,Rao,MALE,32,ENGINEERING,Senior Software Engineer,Delhi,2021-12-21,Bachelor's,"₹1,241,228",4,47,6,Active,james.rao1798@company.com,8392851297
+E1848,Anjali,Kulkarni,FEMALE,31,ENGINEERING,DevOps Engineer,Mumbai,12 Jul 2015,Bachelor's,INR 1282645,5,30,10,active,anjali.kulkarni1848@company.com,8469974894
+E1461,Laura,Kapoor,MALE,34,Human Resources,HR Executive,null,22 Dec 2015,Master's,INR 823981,Three,32,9,Active,laura.kapoor1461@company.com,8676282430
+E1909,Karan,Nair,female,44,Mktg,Content Strategist,Mumbai,29 Apr 2012,Bachelor's,"1,220,972",5,18,3,Act,karan.nair1909@company.com,99259 25322
+E1414,Sneha,Patel,NA,51,Finance,Accountant,Pune,04-04-2014,Bachelor's,INR 1013640,5,34,N/A,ACTIVE,sneha.patel1414@company.com,70021 58873
+E1132,Pooja,Nair,Female,37,Marketing,Marketing Executive,Pune,31/07/2020,Master's,INR 783967,4,52,7,ACTIVE,pooja.nair1132@company.com,7351555685
+E1040,Neha,brown,m,39,Sales,Sales Manager,Delhi,2010-06-08,Master's,1295410,Four,26,5,active,neha.brown1040@company.com,9959954697
+E1435, PRIYA ,Mehta,MALE,32,Ops,Operations Associate,Pune,25 Jan 2023,Bachelor's,"511,699",N/A,18,7,Act,priya.mehta1435@company.com,95477 71758
+E1216,Daniel,Patel,Male,34,H.R.,Recruiter,Hyderabad,2022-08-18,Master's,635845,Four,35,1,Active,daniel.patel1216@company.com,7167619161
+E1556,Vikram,Singh,Female,44,Finance,Financial Analyst,Bengaluru,16 Oct 2011,Bachelor's,"1,155,943",4,37,8,active,vikram.singh1556@company.com,9313539418
+E1567,Arjun,Bose,female,31,hr,HR Manager,Bengaluru,17 Apr 2024,Bachelor's,"₹834,311",3,43,11,Resigned,arjun.bose1567@company.com,+91 8030023167
+E1763, ANJALI ,Verma,male,55,OPERATIONS,Operations Associate,Bengaluru,07 Dec 2013,PhD,INR 716919,4,30,12,TERMINATED,anjali.verma1763@company.com,+91 7455915152
+E1475,Arjun,Kapoor,Male,34,ENGINEERING,Senior Software Engineer,Hyderabad,2022-11-05,Master's,"₹1,222,888",3,30,6,Active,arjun.kapoor1475@company.com,+91-84448-17342
+E1457,Emma,Kulkarni,Female,39,OPERATIONS,Operations Analyst,Delhi,2014-06-05,Bachelor's,"684,249",3,22,12,ACTIVE,emma.kulkarni1457@company.com,7889939548
+E1812,Vikram,desai,-,40,Engg,QA Engineer,Bengaluru,05 Jun 2015,Bachelor's,"₹1,429,889",4,48,7,Active,vikram.desai1812@company.com,9728585462
+E1261,Priya,Rao,Female,19,Fin,Financial Analyst,Pune,03 Nov 2024,Master's,"807,828",3,,9,Active,priya.rao1261@company.com,88225 91522
+E1817,Sneha,Reddy,Non-binary,46,Finance,Financial Analyst,Mumbai,2031-05-14,Bachelor's,INR 1127502,4,28,2,Act,sneha.reddy1817@company.com,+91-99709-61544
+E1036,Rahul,Verma,M,38,H.R.,HR Manager,Mumbai,06/06/2021,Bachelor's,"817,557",4,17,,active,rahul.verma1036@company.com,9729053754
+E1828,Vikram,Mehta,male,29,OPERATIONS,Operations Associate,Mumbai,06 Jun 2022,Bachelor's,654753,4,46,1,Active,vikram.mehta1828@company.com,7166383766
+E1912,Vikram,Wilson,female,27,Sales ,Sales Manager,Pune,2020-11-08,Bachelor's,"₹958,948",3,29,1,Active,vikram.wilson1912@company.com,9941111434
+E1310,Anjali,Joshi,m,42,ENGINEERING,Software Engineer,Chennai,06-02-2013,PhD,"₹1,362,230",2,27,10,Active,anjali.joshi1310@company.com,+91 7603571518
+E1277, RAHUL ,Rao,Other,52,Fin,Accountant,Hyderabad,2013-10-29,,"₹1,061,096",3,19,0,Active,rahul.rao1277@company.com,8398978613
+E1637,Karan,Smith,male,N/A,Human Resources,HR Manager,Mumbai,10/02/2012,Bachelor's,"₹1,040,202",3,29,8,Active,karan.smith1637@company.com,8117168418
+E1655,Sneha,Joshi,Non-binary,34,Sales ,Sales Executive,Delhi,09/02/2015,Master's,895079,4,25,4,Active,sneha.joshi1655@company.com,+91 8945222345
+E1623,Michael,Bose,Male,42,operations,Operations Manager,Mumbai,05/12/2014,PhD,"970,123",2,44,4,Active,michael.bose1623@company.com,-
+E1836,Anjali,Sharma,male,47,H.R.,HR Executive,Mumbai,2020-12-17,Bachelor's,"₹716,224",4,33,3,ACTIVE,anjali.sharma1836@company.com,-
+E1845,Manish,Johnson,FEMALE,36,Operations,Operations Associate,Chennai,23/03/2010,High School,"₹877,888",Two,-,5,active,manish.johnson1845@company.com,9130289786
+E1394,Rohan,mehta,FEMALE,20,SALES,Account Manager,Mumbai,08-10-2023,Bachelor's,INR 841230,3,29,5,Active,rohan.mehta1394@company.com,+91-83313-57831
+E1143,Divya,Verma,female,36,Finance,Financial Analyst,Bengaluru,24 Dec 2018,Bachelor's,"₹967,459",2,31,10,active,divya.verma1143@company.com,+91-72270-65066
+E1108,Emma,reddy,MALE,26,Human Resources,HR Manager,Bengaluru,28 Nov 2020,High School,INR 982454,4,16,8,Resigned,emma.reddy1108@company.com,-
+E1601,Daniel,Iyer,NA,39,Engineering,DevOps Engineer,Bengaluru,18 Nov 2015,Bachelor's,1320337,5,20,6,active,daniel.iyer1601@company.com,+91-79604-45781
+E1525,Isha,Reddy,other,42,Engg,QA Engineer,Delhi,08/07/2016,Master's,INR 1188190,4,26,1,active,isha.reddy1525@company.com,7185542560
+E1785, ISHA ,Iyer,female,41,OPERATIONS,Operations Manager,Delhi,19 Mar 2012,Master's,"945,972",4,0,,resigned,isha.iyer1785@company.com,8688583164
+E1048,Kavya,Desai,female,53,hr,Recruiter,Chennai,2015-05-29,Bachelor's,"872,821",3,20,7,Resign,kavya.desai1048@company.com,9359299093
+E1955,Meera,Wilson,FEMALE,22,operations,Operations Manager,Bengaluru,2024-05-15,Master's,"605,258",4,-,4,Resigned,meera.wilson1955@company.com,+91-89208-82663
+E1204,Sarah,Reddy,Male,14,Mktg,Marketing Manager,NA,2024-11-26,Master's,"₹790,310",3,,1,Active,sarah.reddy1204@company.com,+91 7208812720
+E1999,Emily,Johnson,M,40,Finance,Financial Analyst,Mumbai,16 Feb 2014,Bachelor's,INR 1101076,3,20,5,ACTIVE,emily.johnson1999@company.com,+91 9610544447
+E1632,Karan,Sharma,f,35,Operations,Operations Associate,Chennai,2031-05-14,Bachelor's,"532,312",4,42,8,Resigned,karan.sharma1632@company.com,8090189848
+E1022,Rahul,Iyer,female,32,ENGINEERING,Senior Software Engineer,Pune,29/04/2024,Bachelor's,"1,042,775",2,31,6,terminated,rahul.iyer1022@company.com,8489243602
+E1403,Aarav,Johnson,male,35,sales,Sales Executive,Chennai,2012-04-17,Bachelor's,INR 955778,2,36,0,Resigned,aarav.johnson1403@company.com,8313599897
+E1947,Laura,Singh,f,36, Engineering ,Software Engineer,Hyderabad,22 May 2011,Bachelor's,1351931,4,null,7,ACTIVE,laura.singh1947@company.com,
+E1084,Manish,Verma,male,27,FINANCE,Financial Analyst,Bengaluru,2016-02-19,Bachelor's,"₹947,947",4,30,7,ACTIVE,manish.verma1084@company.com,7345326183
+E1131,Daniel,Kapoor,M,41,Sales,Sales Executive,Pune,09-25-2018,High School,"₹942,324",3,17,15,Active,daniel.kapoor1131@company.com,9080136617
+E1416,Kavya,Sharma,male,28,operations,Operations Associate,Bengaluru,05-25-2021,Bachelor's,"571,118",3,35,4,ACTIVE,kavya.sharma1416@company.com,7546882253
+E1896,Rohan,Smith,male,48,Operations,Operations Analyst,Pune,19 Jan 2020,PhD,615853,4,30,11,Active,rohan.smith1896@company.com,8666066141
+E1978,Aarav,Sharma,female,38,Operations,Operations Analyst,Bengaluru,2024-08-16,Bachelor's,"₹447,086",4,57,1,ACTIVE,aarav.sharma1978@company.com,7344749731
+E1842,Laura,Bose,Female,41,Mktg,Marketing Executive,Bengaluru,30/10/2012,-,INR 956818,3,44,0,ACTIVE,laura.bose1842@company.com,7872985129
+E1742,Rahul,Taylor,MALE,32,finance,Finance Manager,Mumbai,08-10-2011,Master's,"₹1,493,054",Three,NA,3,ACTIVE,rahul.taylor1742@company.com,7293672281
+E1698,Amit,Kapoor,FEMALE,,Human Resources,Recruiter,Bengaluru,05-20-2016,High School,"794,285",5,,3,ACTIVE,amit.kapoor1698@company.com,8404755152
+E1287,Sanjay,Singh,male,46,hr,Recruiter,Chennai,10/09/2011,Bachelor's,INR 901527,3,33,3,Active,sanjay.singh1287@company.com,+91-96980-23235
+E1124,Michael,Verma,F,44,Marketing,Marketing Manager,Delhi,06-08-2018,Bachelor's,"₹1,132,458",4,48,11,Act,michael.verma1124@company.com,8775468099
+E1034,Manish,Singh,F,45,H.R.,HR Executive,Hyderabad,2011-06-05,Bachelor's,825185,,30,7,Active,manish.singh1034@company.com,-
+E1788,Isha,Reddy,FEMALE,50,Finance,Finance Manager,Delhi,16/03/2011,Bachelor's,INR 1581852,4,48,8,Act,isha.reddy1788@company.com,+91 9447221595
+E1517,Manish,Singh,m,32,Mktg,Marketing Executive,Delhi,01-03-2012,High School,1103238,4,,6,Act,manish.singh1517@company.com,+91-86449-18497
+E1924,John,Brown,FEMALE,34,ENGINEERING,Engineering Manager,Bengaluru,10-10-2019,Master's,INR 1637193,3,37,10,Act,john.brown1924@company.com,9686187382
+E1020,Vikram,gupta,M,37,SALES,Account Manager,Mumbai,04/07/2017,Master's,INR 1114473,2,null,2,active,vikram.gupta1020@company.com,9494148866
+E2000,Sarah,Patel,m,33,operations,Operations Analyst,Mumbai,27 Feb 2020,Master's,"₹658,188",4,,0,ACTIVE,sarah.patel2000@company.com,9806887906
+E1220,Anjali,johnson,female,36,Ops,Operations Associate,Bengaluru,23/04/2014,High School,721233,2,37,9,active,anjali.johnson1220@company.com,+91 8218359507
+E1892,Jessica,Rao,Female,32,HR,HR Executive,Mumbai,2020-04-28,Bachelor's,"598,627",Four,23,4,Act,jessica.rao1892@company.com,9268723758
+E1580,Nikhil,Singh,Female,57,marketing,Marketing Manager,Mumbai,01-30-2010,Master's,"₹1,151,414",4,24,0,Resign,nikhil.singh1580@company.com,8666084486
+E1482,Sanjay,Johnson,Male,50, Engineering ,Engineering Manager,Bengaluru,10/05/2014,,"₹1,755,527",3,22,6,resigned,sanjay.johnson1482@company.com,7989190864
+E1932,Sneha,Taylor,F,43,Marketing,Marketing Manager,Hyderabad,05-16-2012,Bachelor's,"1,558,612",3,36,5,Active,sneha.taylor1932@company.com,8489998744
+E1357,Jessica,Verma,male,22,Sales ,Sales Executive,Mumbai,15 Jan 2022,Bachelor's,"656,819",-,17,7,ACTIVE,jessica.verma1357@company.com,+91-77979-93630
+E1662,Michael,Verma,FEMALE,32,H.R.,Recruiter,Hyderabad,14 Feb 2021,Master's,"₹636,278",4,16,7,active,michael.verma1662@company.com,9807031316
+E1225,Neha,Iyer,m,42,finance,Financial Analyst,Delhi,02 Dec 2010,Bachelor's,"₹1,097,966",1,36,0,active,neha.iyer1225@company.com,8895994209
+E1760,Rohan,Desai,MALE,50,marketing,Marketing Executive,Mumbai,18/05/2017,Master's,INR 943743,4,37,10,ACTIVE,rohan.desai1760@company.com,7813772699
+E1093,Emma,kulkarni,Female,35,ENGINEERING,Senior Software Engineer,Hyderabad,2023-09-21,PhD,"1,237,745",4,0,0,active,emma.kulkarni1093@company.com,70030 77510
+E1152,David,Taylor,Male,36, Engineering ,DevOps Engineer,Chennai,18 Aug 2012,Master's,"₹1,365,168",2,18,3,Terminated,david.taylor1152@company.com,8191642514
+E1881,LAURA,Desai,Male,37,finance,Accountant,Mumbai,01-23-2020,Master's,INR 862982,3,35,8,Act,laura.desai1881@company.com,71468 76090
+E1318,Priya,Mehta,MALE,55,FINANCE,Financial Analyst,Bengaluru,28/09/2011,Bachelor's,"₹1,183,762",5,39,3,Active,priya.mehta1318@company.com,9060346268
+E1449,Amit,Reddy,m,38,H.R.,HR Executive,Mumbai,07 Apr 2010,Bachelor's,"924,013",2,11,2,ACTIVE,amit.reddy1449@company.com,9565657760
+E1804,Sarah,Brown,Female,55,H.R.,HR Manager,Hyderabad,2010-04-11,Bachelor's,1166940,4,,8,resigned,sarah.brown1804@company.com,9034225145
+E1746, RIYA ,Iyer,M,35,sales,Sales Executive,Chennai,2020-08-02,Bachelor's,"700,072",3,25,13,Act,riya.iyer1746@company.com,9767664686
+E1523,Priya,Reddy,FEMALE,41,SALES,Sales Executive,Chennai,23 Mar 2013,Bachelor's,"846,502",4,44,0,resigned,priya.reddy1523@company.com,7721150510
+E1280,Daniel,Patel,Male,35,Finance,Accountant,Delhi,2024-05-10,Master's,INR 764106,Three,,7,ACTIVE,daniel.patel1280@company.com,8205259124
+E1584,Sanjay,Smith,Male,29,H.R.,Recruiter,Bengaluru,14 Sep 2024,PhD,582609,4,49,11,Active,sanjay.smith1584@company.com,74212 75497
+E1765,Sneha,Reddy,Other,39,sales,Sales Executive,Bengaluru,26 Feb 2012,,"991,659",4,23,3,Resigned,sneha.reddy1765@company.com,79354 97025
+E1605,Nikhil,Johnson,male,31,marketing,Marketing Manager,Mumbai,13 Dec 2016,High School,"₹1,069,223",3,44,12,TERMINATED,nikhil.johnson1605@company.com,8703641828
+E1287,SANJAY,Singh,male,46,hr,Recruiter,Chennai,10/09/2011,Bachelor's,INR 901527,3,33,3,Active,sanjay.singh1287@company.com,+91-96980-23235
+E1350,Manish,Smith,f,39,sales,Sales Manager,Hyderabad,08-02-2010,Bachelor's,"1,463,203",3,23,4,Act,manish.smith1350@company.com,9621245012
+E1928,Pooja,Bose,Male,42,Fin,Accountant,Hyderabad,07-05-2021,PhD,"821,795",3,35,5,active,pooja.bose1928@company.com,9771662594
+E1375,John,Singh,MALE,55,engineering,QA Engineer,Bengaluru,09/01/2013,Bachelor's,"1,412,734",2,24,1,ACTIVE,john.singh1375@company.com,+91-80898-98886
+E1401,Arjun,rao,Female,47,Mktg,Marketing Executive,Delhi,,Bachelor's,"₹737,844",3,71,7,ACTIVE,arjun.rao1401@company.com,+91-96863-29947
+E1705,Kavya,Rao,f,47,engineering,DevOps Engineer,Chennai,29 Dec 2020,Master's,"1,119,942",3,43,2,Resign,kavya.rao1705@company.com,N/A
+E1258,Aarav,verma,FEMALE,29,Ops,Operations Analyst,Hyderabad,08/11/2024,Bachelor's,-,3,25,0,active,aarav.verma1258@company.com,7380731980
+E1945, DIVYA ,Nair,male,33,Marketing,Content Strategist,Pune,21 May 2019,Bachelor's,"809,157",1,34,0,Active,divya.nair1945@company.com,85769 64207
+E1495,Amit,gupta,male,22,Finance,Financial Analyst,Chennai,09 Jan 2024,Master's,INR 757557,4,27,5,active,amit.gupta1495@company.com,9037677768
+E1773,John,Kapoor,F,32,sales,Account Manager,Delhi,11-26-2012,Bachelor's,null,3,29,5,Act,john.kapoor1773@company.com,8441493044
+E1551,Arjun,Rao,male,44,Sales,Account Manager,Bengaluru,26/07/2017,Bachelor's,997105,6,51,4,ACTIVE,arjun.rao1551@company.com,+91-76868-93690
+E1202,Pooja,Kapoor,male,36,sales,Sales Manager,Pune,31 Jan 2015,Master's,1201586,4,39,5,active,pooja.kapoor1202@company.com,-
+E1313,Sneha,Sharma,F,31,MARKETING,Marketing Manager,Bengaluru,04/05/2024,null,"₹797,686",4,12,4,active,sneha.sharma1313@company.com,7929478507
+E1291,Riya,Gupta,Female,43,sales,Account Manager,Pune,24/01/2011,High School,INR 1214555,5,38,13,Resign,riya.gupta1291@company.com,+91-77078-60693
+E1764,Karan,Joshi,female,34,Mktg,Content Strategist,Pune,10-29-2024,Bachelor's,"605,092",3,25,3,Active,karan.joshi1764@company.com,+91 8705348282
+E1950,Riya,Wilson,female,44,Human Resources,HR Manager,Chennai,01-24-2017,High School,1053002,Three,17,4,Resign,riya.wilson1950@company.com,+91-71593-19500
+E1184,Sneha,Kapoor,M,24,Engineering,Senior Software Engineer,Hyderabad,01/09/2020,High School,"1,177,012",3,11,7,ACTIVE,sneha.kapoor1184@company.com,8744482064
+E1038,ISHA,Verma,m,44,operations,Operations Associate,Pune,30 Oct 2011,,754736,2,10,2,ACTIVE,isha.verma1038@company.com,8785091688
+E1251,David,Brown,f,51,Operations,Operations Analyst,Chennai,2014-04-20,Master's,"₹792,363",3,55,7,Active,david.brown1251@company.com,72539 17068
+E1824,Sarah,Nair,M,42,MARKETING,Content Strategist,Pune,2011-12-20,,"895,521",Three,26,3,active,sarah.nair1824@company.com,7952756155
+E1941,Amit,Johnson,MALE,19,sales,Account Manager,Mumbai,17 Jul 2024,Bachelor's,,2,28,10,Act,amit.johnson1941@company.com,70680 81266
+E1392,Kavya,Smith,Female,36,Operations,Operations Analyst,Delhi,2010-04-22,Bachelor's,"719,885",3,27,6,active,kavya.smith1392@company.com,9121350597
+E1905,John,Johnson,Male,33,Fin,Financial Analyst,Pune,28/11/2024,Bachelor's,INR 823422,3,26,1,Active,john.johnson1905@company.com,7033076297
+E1731,Jessica,Kulkarni,M,31,OPERATIONS,Operations Analyst,Hyderabad,27 Jun 2015,Master's,687391,3,39,7,Active,jessica.kulkarni1731@company.com,9800430009
+E1555,Emma,Bose,Male,NA,H.R.,HR Executive,Bengaluru,2014-04-23,Master's,696739,3,46,6,Active,emma.bose1555@company.com,71847 25348
+E1367,David,singh,Other,26,engineering,Senior Software Engineer,Hyderabad,08-20-2022,High School,INR 1301286,5,24,4,Active,david.singh1367@company.com,99631 94445
+E1346,Jessica,Taylor,Male,41,finance,Accountant,Mumbai,14/09/2013,Bachelor's,"1,104,208",4,39,7,ACTIVE,jessica.taylor1346@company.com,7420233206
+E1536,Aarav,singh,M,40,Sales,Sales Manager,Pune,2031-05-14,Master's,"1,104,592",3,31,-3,Resign,aarav.singh1536@company.com,8910191068
+E1920,Neha,Nair,F,, Engineering ,Engineering Manager,Hyderabad,2022-01-23,Bachelor's,INR 1405179,Three,43,7,Active,neha.nair1920@company.com,+91-94041-89705
+E1212,Rohan,Brown,f,35,sales,Account Manager,Delhi,2019-10-29,N/A,929038,3,54,8,active,rohan.brown1212@company.com,93580 26489
+E1503,Rahul,Kapoor,Male,25,marketing,Content Strategist,Pune,29 Nov 2024,High School,INR 719105,Four,36,11,Act,rahul.kapoor1503@company.com,8504863136
+E1538,Anjali,Brown,m,50,Operations,Operations Analyst,Bengaluru,05 Aug 2015,High School,"651,191",3,27,6,ACTIVE,anjali.brown1538@company.com,7962470872
+E1176,Laura,Gupta,female,36,Sales,Sales Executive,Delhi,16/06/2013,PhD,900969,Two,33,5,Act,laura.gupta1176@company.com,8820326675

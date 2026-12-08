@@ -1,0 +1,98 @@
+==============================================================
+VALIDATION RESULTS
+==============================================================
+[PASS] No duplicate EmployeeID  (0 duplicates)
+[PASS] No fully duplicated rows
+[PASS] Age within 18-70  (min=19, max=58)
+[PASS] Salary > 0 and <= 5,000,000  (min=447,086, max=2,098,047)
+[PASS] PerformanceRating in 1-5
+[PASS] TrainingHours >= 0
+[PASS] AbsenceDays in 0-365
+[PASS] No future hire dates
+[PASS] Gender in allowed set
+[PASS] Department in allowed set
+[PASS] EmploymentStatus in allowed set
+[PASS] Phone format +91-XXXXX-XXXXX (when present)
+[PASS] Email lower-case and well-formed
+[PASS] Names have no stray whitespace
+[PASS] Age at hire >= 16 (age vs hire-date consistent)  (0 conflicts)
+[PASS] JobTitle consistent with Department  (0 mismatches)
+[PASS] Tenure never negative
+
+17/17 checks passed
+
+==============================================================
+REMAINING MISSING VALUES (by design)
+==============================================================
+HireDate       20
+TenureYears    20
+Phone          60
+
+==============================================================
+IMPUTATION FLAGS (rows where a value was imputed)
+==============================================================
+Age_Imputed                  60
+Salary_Imputed               50
+PerformanceRating_Imputed    72
+TrainingHours_Imputed        70
+AbsenceDays_Imputed          59
+
+==============================================================
+NUMERIC SUMMARY STATISTICS
+==============================================================
+          Age  TenureYears     Salary  PerformanceRating  TrainingHours  AbsenceDays
+count  1000.0        980.0     1000.0             1000.0         1000.0       1000.0
+mean     38.3          8.3   976879.3                3.4           29.7          5.7
+std       8.3          4.4   270037.2                0.9           11.2          3.6
+min      19.0          1.0   447086.0                1.0            0.0          0.0
+25%      32.0          4.5   774721.5                3.0           23.0          3.0
+50%      38.0          8.2   930382.0                3.0           30.0          6.0
+75%      44.0         12.0  1153144.2                4.0           36.0          8.0
+max      58.0         15.9  2098047.0                5.0           71.0         18.0
+
+==============================================================
+HEADCOUNT & AVERAGE SALARY BY DEPARTMENT
+==============================================================
+             Headcount  AvgSalary  AvgRating
+Department                                  
+Engineering        176  1315965.8        3.4
+Finance            161  1046921.7        3.4
+HR                 182   810031.4        3.5
+Marketing          142   952170.2        3.3
+Operations         168   742757.9        3.3
+Sales              171   990045.2        3.4
+
+==============================================================
+CATEGORY DISTRIBUTIONS (%)
+==============================================================
+
+Gender:
+Gender
+Male       49.2
+Female     45.8
+Other       3.0
+Unknown     2.0
+
+EmploymentStatus:
+EmploymentStatus
+Active        80.6
+Resigned      15.3
+Terminated     4.1
+
+Education:
+Education
+Bachelor's     54.1
+Master's       27.2
+High School     9.5
+Unknown         5.0
+PhD             4.2
+
+Location:
+Location
+Bengaluru    17.2
+Delhi        16.6
+Pune         16.4
+Mumbai       16.2
+Hyderabad    16.1
+Chennai      14.5
+Unknown       3.0

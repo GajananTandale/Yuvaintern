@@ -1,0 +1,26 @@
+Step,Issue,Action,RowsAffected
+1,Leading/trailing whitespace,str.strip() on all columns,190
+2,"Missing tokens ('', N/A, NA, null, -)",converted to NaN,455
+3,Duplicate employee records (exact + near-duplicates),drop_duplicates on EmployeeID (of which 33 exact copies),50
+4a,Inconsistent labels in Gender,mapped to canonical values,769
+4b,Inconsistent labels in Department,mapped to canonical values,672
+4c,Inconsistent labels in EmploymentStatus,mapped to canonical values,703
+5a,"Salary stored as text with symbols/commas (₹, INR, ,)","stripped symbols, cast to numeric",736
+5b,Performance rating written as words,mapped One..Five to 1..5,73
+5c,Numeric columns stored as text (count = columns),"cast Age, Rating, Training, Absence to numeric",4
+5d,Four different date formats in HireDate,parsed by pattern to ISO dates (0 unparseable),743
+6,Phone numbers in mixed formats,normalised to +91-XXXXX-XXXXX,940
+7,Invalid Age (out of plausible range),set to NaN for imputation,10
+7,Invalid Salary (out of plausible range),set to NaN for imputation,10
+7,Invalid PerformanceRating (out of plausible range),set to NaN for imputation,15
+7,Invalid AbsenceDays (out of plausible range),set to NaN for imputation,10
+7,Invalid HireDate (out of plausible range),set to NaN for imputation,10
+7b,Hired before age 16 (age/hire-date conflict),flagged only (kept; reported in validation),0
+8,Missing Age,filled with Department median (flag column added),60
+8,Missing Salary,filled with Department median (flag column added),50
+8,Missing PerformanceRating,filled with Department median (flag column added),72
+8,Missing TrainingHours,filled with Department median (flag column added),70
+8,Missing AbsenceDays,filled with Department median (flag column added),59
+8,Missing Education,filled with 'Unknown',50
+8,Missing Location,filled with 'Unknown',30
+8,Missing Gender,filled with 'Unknown',20
