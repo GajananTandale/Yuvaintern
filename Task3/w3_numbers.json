@@ -1,0 +1,88 @@
+{
+ "headcount": 1000,
+ "median_salary": 930382,
+ "mean_rating": 3.4,
+ "attrition_pct": 19.4,
+ "median_tenure": 8.2,
+ "avg_training": 29.7,
+ "avg_absence": 5.7,
+ "dept": {
+  "Engineering": {
+   "headcount": 176,
+   "median_salary": 1297656,
+   "attrition_pct": 20.5,
+   "rating": 3.44
+  },
+  "Finance": {
+   "headcount": 161,
+   "median_salary": 1026862,
+   "attrition_pct": 13.0,
+   "rating": 3.37
+  },
+  "Sales": {
+   "headcount": 171,
+   "median_salary": 967789,
+   "attrition_pct": 19.9,
+   "rating": 3.39
+  },
+  "Marketing": {
+   "headcount": 142,
+   "median_salary": 930382,
+   "attrition_pct": 19.7,
+   "rating": 3.27
+  },
+  "HR": {
+   "headcount": 182,
+   "median_salary": 785897,
+   "attrition_pct": 19.2,
+   "rating": 3.53
+  },
+  "Operations": {
+   "headcount": 168,
+   "median_salary": 719885,
+   "attrition_pct": 23.8,
+   "rating": 3.34
+  }
+ },
+ "eng_vs_ops": 1.8,
+ "eng_ops_gap": 577771,
+ "tenure_band_median_lakh": {
+  "0-3": 7.7,
+  "3-6": 8.2,
+  "6-9": 9.0,
+  "9-12": 10.0,
+  "12-16": 11.0
+ },
+ "tenure_band_n": {
+  "0-3": 130,
+  "3-6": 198,
+  "6-9": 172,
+  "9-12": 195,
+  "12-16": 236
+ },
+ "training_band_rating": {
+  "0-20": 3.38,
+  "21-30": 3.44,
+  "31-40": 3.38,
+  "41+": 3.51
+ },
+ "training_band_n": {
+  "0-20": 176,
+  "21-30": 284,
+  "31-40": 252,
+  "41+": 150
+ },
+ "rating_counts": {
+  "1": 11,
+  "2": 132,
+  "3": 412,
+  "4": 339,
+  "5": 106
+ },
+ "rating_34_pct": 75.1,
+ "salary_p10_p90_lakh": [
+  6.7,
+  13.4
+ ],
+ "share_below_12_lakh": 79.1
+}
