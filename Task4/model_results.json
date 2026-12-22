@@ -1,0 +1,197 @@
+{
+ "n_rows": 1000,
+ "n_left": 194,
+ "left_rate_pct": 19.4,
+ "features_numeric": [
+  "TenureYears",
+  "Salary",
+  "CompaRatio",
+  "PerformanceRating",
+  "TrainingHours",
+  "AbsenceDays",
+  "IsManager",
+  "IsSenior"
+ ],
+ "features_categorical": [
+  "Department",
+  "Education",
+  "Location"
+ ],
+ "n_train": 800,
+ "n_test": 200,
+ "left_train": 155,
+ "left_test": 39,
+ "tuning": [
+  {
+   "Model": "Baseline (always predict 'stayed')",
+   "BestParams": {},
+   "TuningCV_AUC": 0.5
+  },
+  {
+   "Model": "Logistic regression",
+   "BestParams": {
+    "C": 0.01
+   },
+   "TuningCV_AUC": 0.543
+  },
+  {
+   "Model": "Decision tree",
+   "BestParams": {
+    "max_depth": 2,
+    "min_samples_leaf": 60
+   },
+   "TuningCV_AUC": 0.56
+  },
+  {
+   "Model": "Random forest",
+   "BestParams": {
+    "max_depth": 3,
+    "min_samples_leaf": 20
+   },
+   "TuningCV_AUC": 0.567
+  }
+ ],
+ "cv_auc": {
+  "Baseline (always predict 'stayed')": {
+   "mean": 0.5,
+   "std": 0.0
+  },
+  "Logistic regression": {
+   "mean": 0.537,
+   "std": 0.046
+  },
+  "Decision tree": {
+   "mean": 0.54,
+   "std": 0.067
+  },
+  "Random forest": {
+   "mean": 0.565,
+   "std": 0.053
+  }
+ },
+ "test_metrics": [
+  {
+   "Model": "Baseline (always predict 'stayed')",
+   "Accuracy": 0.805,
+   "Precision": 0.0,
+   "Recall": 0.0,
+   "F1": 0.0,
+   "ROC_AUC": 0.5,
+   "PR_AUC": 0.195
+  },
+  {
+   "Model": "Logistic regression",
+   "Accuracy": 0.55,
+   "Precision": 0.16,
+   "Recall": 0.308,
+   "F1": 0.211,
+   "ROC_AUC": 0.493,
+   "PR_AUC": 0.215
+  },
+  {
+   "Model": "Decision tree",
+   "Accuracy": 0.62,
+   "Precision": 0.164,
+   "Recall": 0.231,
+   "F1": 0.191,
+   "ROC_AUC": 0.473,
+   "PR_AUC": 0.188
+  },
+  {
+   "Model": "Random forest",
+   "Accuracy": 0.63,
+   "Precision": 0.157,
+   "Recall": 0.205,
+   "F1": 0.178,
+   "ROC_AUC": 0.451,
+   "PR_AUC": 0.172
+  }
+ ],
+ "final_model": "Random forest",
+ "final_params": {
+  "max_depth": 3,
+  "min_samples_leaf": 20
+ },
+ "confusion": {
+  "TN": 118,
+  "FP": 43,
+  "FN": 31,
+  "TP": 8
+ },
+ "baseline_accuracy_pct": 80.5,
+ "test_auc_ci95": [
+  0.359,
+  0.55
+ ],
+ "permutation": {
+  "cv_auc": 0.567,
+  "null_mean": 0.503,
+  "p_value": 0.02
+ },
+ "sanity_check_auc": 0.87,
+ "importance": [
+  {
+   "Feature": "PerformanceRating",
+   "Drop_in_AUC": 0.0267,
+   "Std": 0.0125
+  },
+  {
+   "Feature": "Department",
+   "Drop_in_AUC": 0.0124,
+   "Std": 0.0189
+  },
+  {
+   "Feature": "Education",
+   "Drop_in_AUC": 0.0031,
+   "Std": 0.005
+  },
+  {
+   "Feature": "Location",
+   "Drop_in_AUC": -0.0002,
+   "Std": 0.0055
+  },
+  {
+   "Feature": "AbsenceDays",
+   "Drop_in_AUC": -0.001,
+   "Std": 0.0062
+  },
+  {
+   "Feature": "TenureYears",
+   "Drop_in_AUC": -0.0013,
+   "Std": 0.0141
+  },
+  {
+   "Feature": "IsSenior",
+   "Drop_in_AUC": -0.0018,
+   "Std": 0.0013
+  },
+  {
+   "Feature": "Salary",
+   "Drop_in_AUC": -0.0122,
+   "Std": 0.0084
+  },
+  {
+   "Feature": "TrainingHours",
+   "Drop_in_AUC": -0.0296,
+   "Std": 0.0207
+  },
+  {
+   "Feature": "CompaRatio",
+   "Drop_in_AUC": -0.0301,
+   "Std": 0.0244
+  },
+  {
+   "Feature": "IsManager",
+   "Drop_in_AUC": -0.0369,
+   "Std": 0.0257
+  }
+ ],
+ "lr_coef_top": {
+  "IsManager": 0.15,
+  "Department_Finance": -0.101,
+  "TenureYears": -0.084,
+  "PerformanceRating": 0.08,
+  "CompaRatio": 0.074,
+  "Education_High School": 0.046
+ }
+}
